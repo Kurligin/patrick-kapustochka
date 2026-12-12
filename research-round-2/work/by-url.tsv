@@ -1,0 +1,380 @@
+S001	https://ledokol.voltix.biz/api/event/site	Организаторы · site
+S002	https://support.zendesk.com/hc/en-us/articles/4408886739098-About-ticket-fields	Zendesk · About ticket fields
+S003	https://support.zendesk.com/hc/en-us/articles/4408889282458-Adding-the-On-hold-ticket-status-to-Zendesk-Support	Zendesk · Adding the On-hold ticket status
+S004	https://support.zendesk.com/hc/en-us/articles/4408832151834-Updating-and-solving-tickets	Zendesk · Updating and solving tickets
+S005	https://support.zendesk.com/hc/en-us/articles/4412575861018-Creating-custom-ticket-statuses	Zendesk · Creating custom ticket statuses
+S006	https://api.ies.ed.gov/eric/?search=id%3AEJ1000186&format=json	Alfieri, Nokes-Malach, Schunn (2013) · Learning through Case Comparisons
+S007	https://link.springer.com/article/10.1007/s11251-020-09504-7	Loibl, Tillema, Rummel, van Gog (2020) · Contrasting Cases
+S008	https://eric.ed.gov/?id=EJ1075745	Roelle, Berthold (2015) · Subsequent Explanations
+S009	https://link.springer.com/article/10.1007/s11251-024-09696-2	DeCaro и соавт. (2025) · Increasing contrasting cases
+S010	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1037/bul0000151&format=json&resultType=core	Pan, Rickard (2018) · Transfer of test-enhanced learning
+S011	https://api.ies.ed.gov/eric/?search=id%3AEJ1504545&format=json	Ardondi и соавт. (2026) · Workplace Training Transfer
+S012	https://arxiv.org/pdf/2403.09168	Choi, Lee, Lee, Kim (CHI 2024) · VIVID
+S013	https://arxiv.org/pdf/2509.13348	LearnLM Team (2025) · Towards an AI-Augmented Textbook
+S014	https://research.google/blog/learn-your-way-reimagining-textbooks-with-generative-ai/	Google Research · Learn Your Way
+S015	https://support.google.com/gemininotebook/answer/16212820?hl=en	Google · Audio Overview
+S016	https://h5p.org/branching-scenario	H5P · Branching Scenario
+S017	https://library.serviceinnovation.org/KCS/KCS_v6/KCS_v6_Practices_Guide/030/030/040/030	Consortium for Service Innovation · KCS 4.2
+S018	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12232635/fullTextXML	Bastani и соавт. (2025) · Generative AI without guardrails
+S019	https://docs.livekit.io/agents/logic/turns/	LiveKit · Turns overview
+S020	https://developers.openai.com/api/docs/guides/realtime-conversations	OpenAI · Realtime conversations
+S021	https://developer.mozilla.org/en-US/docs/Web/API/AudioScheduledSourceNode/stop	MDN · AudioScheduledSourceNode.stop
+S022	https://raw.githubusercontent.com/fastapi/fastapi/master/LICENSE	FastAPI · LICENSE
+S023	https://www.postgresql.org/about/licence/	PostgreSQL · Licence
+S024	https://raw.githubusercontent.com/Kludex/uvicorn/main/LICENSE.md	Uvicorn · LICENSE
+S025	https://raw.githubusercontent.com/MagicStack/asyncpg/master/LICENSE	asyncpg · LICENSE
+S026	https://alphacephei.com/vosk/models	Vosk · Models
+S027	https://raw.githubusercontent.com/alphacep/vosk-api/master/COPYING	Vosk API · COPYING
+S028	https://raw.githubusercontent.com/python-websockets/websockets/main/LICENSE	websockets · LICENSE
+S029	https://raw.githubusercontent.com/python/cpython/3.12/LICENSE	CPython 3.12 · LICENSE
+S030	https://www.postgresql.org/docs/current/ddl-rowsecurity.html	PostgreSQL · Row Security Policies
+S031	https://raw.githubusercontent.com/salute-developers/GigaAM/main/README.md	Salute Developers · GigaAM
+S032	https://huggingface.co/ai-sage/GigaAM-v4/raw/main/README.md	ai-sage · GigaAM v4
+S033	https://huggingface.co/livekit/turn-detector/raw/main/LICENSE	LiveKit Model License
+S034	https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia	MDN · getUserMedia
+S035	https://raw.githubusercontent.com/THU-MAIC/OpenMAIC/v1.6.1/README.md	OpenMAIC v1.6.1 · THU-MAIC
+S036	https://raw.githubusercontent.com/THU-MAIC/OpenMAIC/v1.6.1/LICENSE	OpenMAIC v1.6.1 · LICENSE
+S037	https://raw.githubusercontent.com/THU-MAIC/OpenMAIC/v1.6.1/package.json	OpenMAIC v1.6.1 · package.json
+S038	https://raw.githubusercontent.com/THU-MAIC/OpenMAIC/v1.6.1/lib/playback/engine.ts	OpenMAIC v1.6.1 · lib/playback/engine.ts
+S039	https://api.ies.ed.gov/eric/?search=id:EJ1054492&format=json	Muldner, Lam, Chi (2014) · Observing and Human Tutoring
+S040	https://education.asu.edu/sites/default/files/lcl/why_students_learn_more_from_dialogue.pdf	Chi, Kang, Yaghmourian (2017) · Dialogue vs Monologue Videos
+S041	https://files.eric.ed.gov/fulltext/ED586945.pdf	Graesser, Forsyth, Lehman (2017) · Two Heads May Be Better Than One
+S042	https://raw.githubusercontent.com/benseddikismail/PODSAGE-framework/main/README.md	PODSAGE-framework · README
+S043	https://raw.githubusercontent.com/benseddikismail/PODSAGE-framework/main/podsage/agents/podcast.py	PODSAGE · podcast.py
+S044	https://www.studyfetch.com/features/audio-recap	StudyFetch · AI Audio Recap
+S045	https://www.d-id.com/blog/agentic-videos/	D-ID · Agentic Videos
+S046	https://raw.githubusercontent.com/AkankshaRaj07/LiveContext/main/App.tsx	LiveContext · App.tsx
+S047	https://link.springer.com/article/10.1007/s10648-024-09871-4	Kobayashi (2024) · Interactive Learning Effects of Preparing to Teach and Teaching
+S048	https://repository.isls.org/bitstream/1/528/1/207.pdf	Ding и соавт. (2018) · Failure to Replicate Using Dialogue Videos
+S049	https://arxiv.org/pdf/2409.04645	Do и соавт. · PAIGE, доступная версия 2024
+S050	https://link.springer.com/article/10.1007/s10648-018-9434-x	Bisra и соавт. (2018) · Inducing Self-Explanation
+S051	https://sellter.ru/features/trainer	Sellter · Тренажёры
+S052	https://sellter.ru/features/courses	Sellter · Курсы
+S053	https://www.mindsmith.ai/conversations	Mindsmith · Conversations
+S054	https://www.d-id.com/agentic-videos/	D-ID · Agentic Videos
+S055	https://teachbase.ru/ai-assistant/	Teachbase · ИИ-ассистент
+S056	https://link.springer.com/content/pdf/10.1007/s40593-019-00190-2.pdf	Matsuda, Weng, Wall (2020) · Teachable Agent
+S057	https://link.springer.com/content/pdf/10.1007/s40593-014-0016-x.pdf	Lenat, Durlach (2014) · BELLA
+S058	https://link.springer.com/article/10.1007/s41237-026-00294-9	Ameen и соавт. (2026) · Beyond prior knowledge
+S059	https://developers.sber.ru/docs/ru/gigachat/tariffs/legal-tariffs	Сбер · GigaChat API для юридических лиц
+S060	https://developers.openai.com/api/docs/pricing	OpenAI · Pricing
+S061	https://developers.openai.com/api/docs/supported-countries	OpenAI · Supported countries and territories
+S062	https://developers.openai.com/api/docs/guides/realtime-costs	OpenAI · Cost optimization
+S063	https://cloud.ru/products/evolution-ai-factory/catalog-foundation-models	Cloud.ru · Evolution Foundation Models
+S064	https://timeweb.cloud/services/vds-vps	Timeweb Cloud · VDS MSK Ultra 50
+S065	https://timeweb.cloud/services/s3-storage	Timeweb Cloud · S3
+S066	https://timeweb.cloud/docs/s3-storage/tariffication	Timeweb Cloud · Тарификация S3
+S067	https://timeweb.cloud/docs/service-payments/oplata-po-schetu-s-raznym-nds	Timeweb Cloud · Оплата по счёту
+S068	https://selectel.ru/services/token-factory/	Selectel · Token Factory
+S069	https://docs.selectel.ru/token-factory/about/payment/	Selectel · Оплата
+S070	https://zvukogram.com/node/tokeny/	Звукограм · Токены
+S071	https://zvukogram.com/index.php?r=site/offers	Звукограм · Тарифы
+S072	https://zvukogram.com/node/privacy/	Звукограм · Условия
+S073	https://www.cbr.ru/currency_base/daily/?UniDbQuery.Posted=True&UniDbQuery.To=12.12.2026	Банк России · Курс на 12.12.26
+S074	https://developers.sber.ru/docs/ru/salutespeech/tariffs/legal-tariffs	Сбер · Корпоративный SaluteSpeech
+S075	https://selectel.ru/prices/	Selectel · Цены
+S076	https://www.pochta.ru/support/post-rules/sendings-storage	Почта России · Хранение отправлений
+S077	https://yandex.ru/support/market/ru/order/period-storage	Яндекс Маркет · Срок хранения заказа
+S078	https://v8.1c.ru/news/1s-naparnik-polzovatelya-vash-lichnyy-konsultant-v-1s-unf.htm	1С · Напарник пользователя в 1С:УНФ
+S079	https://yandex.ru/support/market/ru/order/delivery	Яндекс Маркет · Доставка
+S080	https://arxiv.org/pdf/2304.11771	[S05] E. Brynjolfsson, D. Li, L. Raymond — Generative AI at Work
+S081	https://support.google.com/gemininotebook/answer/16958963?hl=en	[S08] Google — Generate Flashcards or Quizzes in Gemini Notebook
+S082	https://h5p.org/interactive-video	[S10] H5P — Interactive Video
+S083	https://yoodli.ai/our-partnerships/how-ringcentral-cut-customer-support-mock-call-certification-time-by-90-using-yoodli-ai-roleplays	[S12] Yoodli и RingCentral — Customer Support Mock Call Certification
+S084	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=32317122&retmode=xml	[S13] M. Weinstock и соавт. — Effect of Interpolated Questions on Podcast Knowledge Acquisition and Retention
+S085	https://link.springer.com/article/10.1007/s10956-020-09847-3	[S14] M. E. Haagsman и соавт. — Pop-up Questions Within Educational Videos
+S086	https://eric.ed.gov/?id=EJ896338	[S15] A. C. Butler — Repeated Testing Produces Superior Transfer of Learning Relative to Repeated Studying
+S087	https://api.ies.ed.gov/eric/?search=id%3AEJ1007933&format=json	[S16] A. C. Butler, N. Godbole, E. J. Marsh — Explanation Feedback Is Better than Correct Answer Feedback
+S088	https://groups.psych.northwestern.edu/gentner/papers/GentnerLoewensteinThompson03.pdf	[S17] D. Gentner, J. Loewenstein, L. Thompson — Learning and Transfer: A General Role for Analogical Encoding
+S089	https://api.ies.ed.gov/eric/?search=id%3AEJ746449&format=json	[S18] S. D. Craig и соавт. — The Deep-Level-Reasoning-Question Effect
+S090	https://pjms.org.pk/index.php/pjms/article/download/12332/3181/87900	[S19] Z. Kamal и соавт. — A comparative analysis of descriptive podcasts vs. interview-based podcasts
+S091	https://www.scielo.br/j/reben/a/QDK7prNHyB7Rpkb6wB6skWQ/?lang=en	[S20] G. Cabral da Silva и соавт. — Clinical simulation and deliberate practice in rapid-cycle deliberate practice
+S092	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=23294345&retmode=xml	[S21] E. M. Altmann, J. G. Trafton, D. Z. Hambrick — Momentary interruptions can derail the train of thought
+S093	https://arxiv.org/pdf/2304.09848	[S22] N. F. Liu, T. Zhang, P. Liang — Evaluating Verifiability in Generative Search Engines
+S094	https://www.englishclub.com/pronunciation/minimal-pairs.php	[S23] EnglishClub — Minimal Pairs
+S095	https://www.pimsleur.com/the-pimsleur-method/	[S24] Pimsleur — Our Language Learning Method
+S096	https://blog.duolingo.com/video-call/	[S25] Duolingo — Video Call with Lily
+S097	https://www.healthliteracyplace.org.uk/toolkit/techniques/teach-back/	[S26] The Health Literacy Place — Teach Back
+S098	https://totalmayhemgames.com/games/we-were-here/	[S27] Total Mayhem Games — We Were Here
+S099	https://www.herstorygame.com/	[S28] Sam Barlow — Her Story
+S100	https://www.inklestudios.com/overboard/	[S29] inkle — Overboard!
+S101	https://www.inklestudios.com/inklewriter/	[S30] inkle — inklewriter
+S102	https://www.w3.org/WAI/media/av/	[S31] W3C WAI — Making Audio and Video Media Accessible
+S103	https://docs.python.org/3/license.html	[S32] Python Software Foundation — History and License
+S104	https://docs.aiohttp.org/en/stable/	[S33] aiohttp — Welcome to AIOHTTP
+S105	https://sqlite.org/copyright.html	[S34] SQLite — Copyright
+S106	https://alphacephei.com/vosk/	[S35] Alpha Cephei — VOSK Offline Speech Recognition API
+S107	https://pypi.org/pypi/vosk/json	[S36] Vosk — метаданные пакета Python
+S108	https://support.google.com/gemininotebook/answer/16454555?hl=en&ref_topic=16164070	[G3] Google — Generate Video Overviews
+S109	https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/overview	[G4] Google Cloud — Gemini Notebook for business
+S110	https://support.microsoft.com/en-us/microsoft-copilot/podcasts-in-microsoft-copilot	[M1] Microsoft — Podcasts in Microsoft Copilot
+S111	https://support.microsoft.com/en-us/microsoft-365-copilot/get-an-audio-overview-of-your-microsoft-365-copilot-notebook	[M2] Microsoft — Get an audio overview of your Microsoft Copilot Notebook
+S112	https://www.studyfetch.com/enterprise/institution	[F2] StudyFetch — AI for Educational Institutions
+S113	https://www.studyfetch.com/features/roleplay	[F3] StudyFetch — AI Roleplay
+S114	https://raw.githubusercontent.com/dmsers/study-reader/main/FEATURES.md	[P1] dmsers — Study Reader, Feature Guide
+S115	https://raw.githubusercontent.com/dmsers/study-reader/main/README.md	[P2] dmsers — Study Reader, README
+S116	https://raw.githubusercontent.com/dmsers/study-reader/main/manifest.json	[P3] dmsers — manifest Study Reader
+S117	https://raw.githubusercontent.com/dmsers/study-reader/main/LICENSE	[P4] dmsers — LICENSE
+S118	https://raw.githubusercontent.com/pushkal1234/PaperPod/main/README.md	[P5] pushkal1234 — PaperPod
+S119	https://raw.githubusercontent.com/AkankshaRaj07/LiveContext/main/constants.ts	[L2] LiveContext — constants.ts
+S120	https://raw.githubusercontent.com/AkankshaRaj07/LiveContext/main/services/geminiService.ts	[L3] LiveContext — geminiService.ts
+S121	https://raw.githubusercontent.com/benseddikismail/PODSAGE-framework/main/podsage/agents/learner.py	[B3] PODSAGE — learner.py
+S122	https://raw.githubusercontent.com/benseddikismail/PODSAGE-framework/main/podsage/agents/council.py	[B4] PODSAGE — council.py
+S123	https://raw.githubusercontent.com/benseddikismail/PODSAGE-framework/main/LICENSE	[B5] PODSAGE — LICENSE
+S124	https://raw.githubusercontent.com/THU-MAIC/OpenMAIC/v1.6.1/components/agent/agent-avatar.tsx	[O2] OpenMAIC v1.6.1 — AgentAvatar
+S125	https://raw.githubusercontent.com/THU-MAIC/OpenMAIC/v1.6.1/components/edit/PlaybackChromeRoot.tsx	[O4] OpenMAIC v1.6.1 — PlaybackChromeRoot
+S126	https://raw.githubusercontent.com/THU-MAIC/OpenMAIC/v1.6.1/lib/playback/auto-resume.ts	[O5] OpenMAIC v1.6.1 — auto-resume
+S127	https://raw.githubusercontent.com/THU-MAIC/OpenMAIC/v1.6.1/lib/hooks/use-discussion-tts.ts	[O6] OpenMAIC v1.6.1 — useDiscussionTTS
+S128	https://raw.githubusercontent.com/THU-MAIC/OpenMAIC/v1.6.1/lib/hooks/use-audio-recorder.ts	[O7] OpenMAIC v1.6.1 — useAudioRecorder
+S129	https://raw.githubusercontent.com/THU-MAIC/OpenMAIC/v1.6.1/packages/docs/content/docs/deployment.mdx	[O8] OpenMAIC v1.6.1 — Deployment
+S130	https://arxiv.org/html/2409.03512v1	[A1] Yu и др. — From MOOC to MAIC, arXiv:2409.03512v1
+S131	https://arxiv.org/html/2604.25806v1	[A2] MAIC-UI — arXiv:2604.25806v1
+S132	https://www.studyfetch.com/features/tutor-me	[F4] StudyFetch — Tutor Me
+S133	https://raw.githubusercontent.com/THU-MAIC/OpenMAIC/v1.6.1/lib/classroom/complete-summary.ts	[O10] OpenMAIC v1.6.1 — complete-summary.ts
+S134	https://www.d-id.com/ai-agents/	[V3] D-ID — AI Avatar Agent
+S135	https://www.d-id.com/de/self-hosting-realtime-avatare/	[V4] D-ID — Self-Hosting, немецкая редакция
+S136	https://www.aistudios.com/features/ai-podcast-video	[V5] DeepBrain AI Studios — AI Podcast Video
+S137	https://www.aistudios.com/features/multi-avatar-scenes	[V6] AI Studios — Multi-Avatar Scenes
+S138	https://www.aistudios.com/enterprise/interactive-avatar	[V7] AI Studios — Interactive Avatar
+S139	https://www.aistudios.com/pricing	[V8] AI Studios — Pricing
+S140	https://www.jellypod.com/	[J1] Jellypod — AI Video and Podcast Generator
+S141	https://docs.jellypod.com/podcast-agent/how-the-podcast-agent-works	[J2] Jellypod — Podcast Agent
+S142	https://docs.jellypod.com/api/analytics/get-podcast-analytics	[J3] Jellypod — Get streaming analytics for a podcast
+S143	https://www.jellypod.com/pricing	[J4] Jellypod — Pricing
+S144	https://www.jellypod.com/enterprise	[J5] Jellypod — Enterprise
+S145	https://docs.jellypod.com/characters-and-voices/using-accents-and-languages	[J6] Jellypod — Languages and accents
+S146	https://raw.githubusercontent.com/elevenlabs/elevenlabs-python/main/reference.md	[E1] ElevenLabs — Python SDK, reference.md
+S147	https://raw.githubusercontent.com/elevenlabs/elevenlabs-python/main/src/elevenlabs/conversational_ai/conversation.py	[E2] ElevenLabs — Python SDK, conversation.py
+S148	https://raw.githubusercontent.com/elevenlabs/elevenlabs-python/main/src/elevenlabs/conversational_ai/default_audio_interface.py	[E3] ElevenLabs — default_audio_interface.py
+S149	https://geo-restriction.elevenlabs.io/	[E4] ElevenLabs — Access restricted
+S150	https://docs.tavus.io/sections/conversational-video-interface/overview-cvi.md	[T1] Tavus — What Is CVI?
+S151	https://docs.tavus.io/sections/conversational-video-interface/pal/conversational-flow.md	[T2] Tavus — Conversational Flow
+S152	https://docs.tavus.io/sections/conversational-video-interface/language-support.md	[T3] Tavus — Language Support
+S153	https://docs.tavus.io/sections/conversational-video-interface/knowledge-base.md	[T4] Tavus — Knowledge Base
+S154	https://docs.tavus.io/sections/conversational-video-interface/skills/presentation.md	[T5] Tavus — Presentation
+S155	https://docs.tavus.io/sections/conversational-video-interface/magic-canvas/components/question.md	[T6] Tavus — Magic Canvas question
+S156	https://docs.tavus.io/sections/conversational-video-interface/memories.md	[T7] Tavus — Memories
+S157	https://www.tavus.io/pricing	[T8] Tavus — Pricing
+S158	https://docs.liveavatar.com/docs/faq/lite-or-full.md	[H1] HeyGen LiveAvatar — LITE or FULL Mode?
+S159	https://docs.liveavatar.com/docs/lite-mode/events.md	[H2] LiveAvatar — LITE Events
+S160	https://docs.liveavatar.com/docs/full-mode/events.md	[H3] LiveAvatar — FULL Events
+S161	https://docs.liveavatar.com/docs/faq/credits.md	[H4] LiveAvatar — Credits and Subscriptions
+S162	https://docs.livekit.io/agents/logic/turns/adaptive-interruption-handling/	[K2] LiveKit — Adaptive interruption handling
+S163	https://help.synthesia.io/en/articles/15895217-what-are-roleplay-sessions	[S1] Synthesia — What are Roleplay Sessions?
+S164	https://help.synthesia.io/en/articles/16778802-what-are-the-roleplay-session-caps-for-each-plan	[S2] Synthesia — Roleplay Session caps
+S165	https://www.synthesia.io/sessions/roleplays	[S3] Synthesia — Roleplay Sessions
+S166	https://help.synthesia.io/en/articles/12369465-how-do-i-add-interactive-questions-to-my-studio-videos	[S4] Synthesia — Interactive questions in Studio videos
+S167	https://secondnature.ai/blog/introducing-multi-persona-role-play/	[N1] Second Nature — Introducing Multi-Persona Role-Play
+S168	https://secondnature.ai/blog/your-ai-role-play-got-more-real-with-video-avatars/	[N2] Second Nature — Video Avatars
+S169	https://secondnature.ai/resources/case-study-zoom-sales-certification/	[N3] Second Nature — Zoom sales certifications
+S170	https://yoodli.ai/solutions/sales-roleplay	[Y1] Yoodli — AI Sales Roleplays
+S171	https://yoodli.ai/case-studies/google-cloud-gtm-pitch-certification	[Y2] Yoodli — Google Cloud GTM pitch certification
+S172	https://yoodli.ai/pricing	[Y3] Yoodli — Pricing and Plans
+S173	https://www.ycombinator.com/companies/hyperbound	[Y4] Hyperbound — профиль и запуск в Y Combinator
+S174	https://www.mindsmith.ai/ai-course-creator	[D2] Mindsmith — AI Course Creator
+S175	https://www.mindsmith.ai/pricing	[D3] Mindsmith — Pricing
+S176	https://360learning.com/product/ai-roleplay/	[C1] 360Learning — AI Roleplay
+S177	https://360learning.com/pricing/	[C2] 360Learning — Pricing
+S178	https://ispringhelpdocs.com/itm11/ispring-talkmaster-guide-62857417.html	[C3] iSpring — TalkMaster Guide, ветка itm11
+S179	https://www.ucop.edu/electronic-accessibility/standards-and-best-practices/rise.html	[C4] University of California, Office of the President — Articulate Rise
+S180	https://github.com/josh-stoner/rise-demo-ew-s1	[C5] Josh Stoner — демопакет Rise 360, Email Writing
+S181	https://raw.githubusercontent.com/h5p/h5p-branching-scenario/master/library.json	[C6] H5P — Branching Scenario, library.json
+S182	https://raw.githubusercontent.com/h5p/h5p-branching-scenario/master/semantics.json	[C7] H5P — Branching Scenario, semantics.json
+S183	https://raw.githubusercontent.com/h5p/h5p-branching-scenario/master/src/scripts/h5p-branching-scenario.js	[C8] H5P — h5p-branching-scenario.js
+S184	https://raw.githubusercontent.com/h5p/h5p-branching-scenario/master/language/ru.json	[C9] H5P — локализация ru.json
+S185	https://www.khanmigo.ai/	[U1] Khan Academy — Khanmigo
+S186	https://www.aleks.com/about_aleks	[U2] ALEKS — About ALEKS
+S187	https://uplimit.com:443/	[U3] Uplimit — AI Skills Instructor
+S188	https://www.glean.com/ai-assistant	[U4] Glean — Enterprise AI Assistant
+S189	https://sellter.ru/	[R1] Sellter — AI-тренажёры и обучение продажам
+S190	https://sellter.ru/features/analytics	[R4] Sellter — Аналитика
+S191	https://sellter.ru/for-teams	[R5] Sellter — Для команд
+S192	https://teachbase.ru/tarify/	[R7] Teachbase — Тарифы
+S193	https://just-ai.com/ai-baza-znaniy/	[R8] Just AI — Jay Knowledge Hub
+S194	https://360.yandex.ru/business/alice-business/	[R9] Яндекс 360 — Алиса AI для бизнеса
+S195	https://www.synthesia.io/case-studies/northumbria-nhs-trust	[EU] Synthesia — Northumbria Healthcare NHS Foundation Trust
+S196	https://teachbase.ru/cases/shokoladnica-obuchayut-bolshe-5000-sotrudnikov-po-vsej-strane/	[RU] Teachbase — «Шоколадница»
+S197	https://www.mindsmith.ai/case-studies/van-den-bosch-mindsmith	[VA] Mindsmith — Van den Bosch
+S198	https://api.ies.ed.gov/eric/?search=id:EJ773559&format=json	[D2] Driscoll et al. (2003), Vicarious Learning: Effects of Overhearing Dialog, 10.2190/Q8CM-FH7L-6HJU-DT9W
+S199	https://api.crossref.org/works/10.14742/ajet.6239	[D7] Ding, Cooper, Stephens, Chi & Brownell (2021), Learning from Error Episodes in Dialogue-Videos, 10.14742/ajet.6239
+S200	https://api.openalex.org/works/https://doi.org/10.1111/j.1365-2729.2007.00248.x	[D8] Muller, Bewes, Sharma & Reimann (2008), Saying the Wrong Thing, 10.1111/j.1365-2729.2007.00248.x
+S201	https://api.ies.ed.gov/eric/?search=id:EJ1190004&format=json	[D9] Lehman et al. (2013), Inducing and Tracking Confusion with Contradictions, 10.3233/JAI-130025
+S202	https://api.ies.ed.gov/eric/?search=id:EJ955359&format=json	[D10] Craig et al. (2012), Promoting Vicarious Learning of Physics, 10.1016/j.compedu.2011.11.018
+S203	https://carleton.scholaris.ca/bitstreams/d6f05ad0-d3be-4b66-ba99-6db12e870082/download	[D11] Bridjet Lee (2019), An Eye Tracking Comparison of Instructional Videos, 10.22215/etd/2019-13787
+S204	https://doi.org/10.1007/978-3-032-32115-2_12	[D12] Tsai & Yen (2026), Fostering Scientific Literacy via Vicarious Learning, 10.1007/978-3-032-32115-2_12
+S205	https://link.springer.com/article/10.1007/bf00891973	[D13] Cox et al. (1999), Vicarious Learning From Dialogue and Discourse, 10.1007/BF00891973
+S206	https://api.openalex.org/works/https://doi.org/10.1145/3706598.3713460	[G1] Do, Bin Shafqat, Ling & Sarda (CHI 2025), PAIGE, 10.1145/3706598.3713460
+S207	https://arxiv.org/pdf/2309.14534	[G3] Jin, Lee, Shin & Kim (CHI 2024), Teach AI How to Code / TeachYou, 10.1145/3613904.3642349
+S208	https://repository.isls.org/bitstream/1/11365/1/ICLS2025_1789-1793.pdf	[G4] Hao et al. (ICLS 2025), AI as Learning Partners, 10.22318/icls2025.935562
+S209	https://api.openalex.org/works/https://doi.org/10.30191/ets.202604_29(2).sp05	[G5] Zhang, Ma, Zhang & Cao (2026), Multi-agent vs. single-agent AI for EFL Speaking Practice, 10.30191/ETS.202604_29(2).SP05
+S210	https://api.ies.ed.gov/eric/?search=id:EJ1513350&format=json	[G6] Suo, Yin, Wang & Guo (2026), Generative AI-Powered Conversational Agents, 10.1177/07356331261433396
+S211	https://www.nature.com/articles/s41598-025-97652-6	[G7] Kestin et al. (2025), AI Tutoring Outperforms In-Class Active Learning, 10.1038/s41598-025-97652-6
+S212	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12403119/fullTextXML	[G9] PNAS (2025), Correction for Bastani et al., 10.1073/pnas.2518204122
+S213	https://api.openalex.org/works/https://doi.org/10.1080/10447318.2026.2739744	[G10] H. Yang et al. (2026), Direct-Answer Versus Socratic Generative AI Support, 10.1080/10447318.2026.2739744
+S214	https://link.springer.com/article/10.1007/s10648-015-9348-9	[T1] Fiorella & Mayer (2016), Eight Ways to Promote Generative Learning, 10.1007/s10648-015-9348-9
+S215	https://doi.org/10.1007/s10956-009-9180-4	[T4] Chase, Chin, Oppezzo & Schwartz (2009), Teachable Agents and the Protégé Effect, 10.1007/s10956-009-9180-4
+S216	https://api.openalex.org/works/https://doi.org/10.1002/acp.3410	[T5] Koh, Lee & Lim (2018), The Learning Benefits of Teaching, 10.1002/acp.3410
+S217	https://doi.org/10.3389/fpsyg.2022.842668	[T6] Kobayashi (2022), The Retrieval Practice Hypothesis in Research on Learning by Teaching, 10.3389/fpsyg.2022.842668
+S218	https://api.ies.ed.gov/eric/?search=id:EJ1230984&format=json	[T7] Tärning & Silvervarg (2019), How Design of a Digital Tutee’s Self-Efficacy Affects Conversation, ERIC EJ1230984
+S219	https://api.crossref.org/works/10.3102/00346543211019105	[S1] Sinha & Kapur (2021), When Problem Solving Followed by Instruction Works, 10.3102/00346543211019105
+S220	https://api.crossref.org/works/10.3102/00346543251390901	[S2] Alemdağ, Eichelmann & Narciss (2025 online), A Framework for Learning From Erroneous Examples, 10.3102/00346543251390901
+S221	https://link.springer.com/article/10.1007/s10648-021-09656-z	[S3] Schroeder & Kucera (2022), Refutation Text Facilitates Learning, 10.1007/s10648-021-09656-z
+S222	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3046888/fullTextXML	[S4] Smith, Wood, Krauter & Knight (2011), Combining Peer Discussion With Instructor Explanation, 10.1187/cbe.10-08-0101
+S223	https://api.openalex.org/works/https://doi.org/10.1145/3408877.3432423	[S5] Tamang et al. (2021), Free Self-Explanations and Socratic Tutoring Explanations, 10.1145/3408877.3432423
+S224	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5347356/fullTextXML	[S6] Belland, Walker, Kim & Lefler (2017), Computer-Based Scaffolding in STEM, 10.3102/0034654316670999
+S225	https://api.openalex.org/works/https://doi.org/10.1037/a0037123	[S7] Ma, Adesope, Nesbit & Liu (2014), Intelligent Tutoring Systems and Learning Outcomes, 10.1037/a0037123
+S226	https://doi.org/10.1007/978-3-319-39583-8_29	[S8] Martin et al. (2016), Are There Benefits of Using Multiple Pedagogical Agents?, 10.1007/978-3-319-39583-8_29
+S227	https://link.springer.com/article/10.1007/s10648-020-09587-1	[P1] Castro-Alonso et al. (2021), Effectiveness of Multimedia Pedagogical Agents, 10.1007/s10648-020-09587-1
+S228	https://api.crossref.org/works/10.1177/07356331241288476	[P2] Schroeder, Davis & Yang (2025), Designing and Learning With Pedagogical Agents, 10.1177/07356331241288476
+S229	https://api.openalex.org/works/https://doi.org/10.1002/acp.1787	[P3] Leahy & Sweller (2011), Cognitive Load Theory and the Transient Information Effect, 10.1002/acp.1787
+S230	https://link.springer.com/article/10.1007/s10648-018-9456-4	[P4] Rey et al. (2019), A Meta-analysis of the Segmenting Effect, 10.1007/s10648-018-9456-4
+S231	https://link.springer.com/article/10.1007/s10648-020-09522-4	[P5] Sundararajan & Adesope (2020), Keep It Coherent, 10.1007/s10648-020-09522-4
+S232	https://api.openalex.org/works/https://doi.org/10.1037/bul0000309	[R1] C. Yang et al. (2021), Testing (Quizzing) Boosts Classroom Learning, 10.1037/bul0000309
+S233	https://link.springer.com/article/10.1007/s10648-020-09572-8	[R3] Latimier, Peyre & Ramus (2021), Spacing Out Retrieval Practice, 10.1007/s10648-020-09572-8
+S234	https://dash.harvard.edu/server/api/core/bitstreams/f3608457-a87d-4171-8f75-b068482e8233/content	[R4] Szpunar, Khan & Schacter (2013), Interpolated Memory Tests, 10.1073/pnas.1221764110
+S235	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6765278/fullTextXML	[R5] Deslauriers et al. (2019), Measuring Actual Learning Versus Feeling of Learning, 10.1073/pnas.1821936116
+S236	https://api.openalex.org/works/https://doi.org/10.1177/0149206309352880	[R6] Blume, Ford, Baldwin & Huang (2010), Transfer of Training, 10.1177/0149206309352880
+S237	https://developer.mozilla.org/en-US/docs/Web/API/WebSocket	[DB1] MDN — WebSocket
+S238	https://www.rfc-editor.org/rfc/rfc6455.html	[Z6] IETF — RFC 6455
+S239	https://developer.mozilla.org/en-US/docs/Web/API/WebRTC_API/Protocols	[DB3] MDN — WebRTC protocols
+S240	https://developer.mozilla.org/en-US/docs/Web/API/AudioContext/getOutputTimestamp	[DB5] MDN — getOutputTimestamp
+S241	https://developer.mozilla.org/en-US/docs/Web/API/MediaTrackConstraints/echoCancellation	[DB7] MDN — echoCancellation
+S242	https://docs.python.org/3/library/asyncio-task.html	[DB9] Python — asyncio tasks
+S243	https://grpc.io/docs/guides/cancellation/	[DB10] gRPC — Cancellation
+S244	https://docs.livekit.io/agents/logic/turns/turn-detector/	[L2] LiveKit — Turn detector
+S245	https://docs.livekit.io/agents/logic/sessions/	[L3] LiveKit — Agent session
+S246	https://docs.livekit.io/transport/self-hosting/deployment/	[L4] LiveKit — Deploying LiveKit
+S247	https://raw.githubusercontent.com/livekit/agents/main/LICENSE	[L5] LiveKit Agents — LICENSE
+S248	https://raw.githubusercontent.com/livekit/agents/main/examples/voice_agents/basic_agent.py	[L6] LiveKit Agents — basic_agent.py
+S249	https://raw.githubusercontent.com/livekit/livekit/master/LICENSE	[DB16] LiveKit Server — LICENSE
+S250	https://raw.githubusercontent.com/livekit/agents/main/livekit-agents/livekit/agents/voice/agent_activity.py	[Z4] LiveKit — agent_activity.py
+S251	https://docs.livekit.io/testing/observability/	[Z10] LiveKit — Observability overview
+S252	https://docs.pipecat.ai/pipecat/fundamentals/interruptions.md	[P1] Pipecat — Interruptions
+S253	https://raw.githubusercontent.com/pipecat-ai/pipecat/main/LICENSE	[P4] Pipecat — LICENSE
+S254	https://raw.githubusercontent.com/pipecat-ai/smart-turn/main/README.md	[P5] Pipecat — Smart Turn v3.2
+S255	https://docs.pipecat.ai/pipecat/get-started/quickstart.md	[P7] Pipecat — Quickstart
+S256	https://docs.pipecat.ai/pipecat/learn/transports.md	[P10] Pipecat — Transports
+S257	https://raw.githubusercontent.com/pipecat-ai/pipecat/main/src/pipecat/processors/frame_processor.py	[Z5] Pipecat — frame_processor.py
+S258	https://raw.githubusercontent.com/alphacep/vosk-api/master/python/example/test_microphone.py	[V3] Vosk — test_microphone.py
+S259	https://raw.githubusercontent.com/salute-developers/GigaAM/main/LICENSE	[A4] GigaAM — LICENSE
+S260	https://raw.githubusercontent.com/voicekit-team/T-one/main/README.md	[A2] VoiceKit — T-one
+S261	https://raw.githubusercontent.com/openai/whisper/main/README.md	[W1] OpenAI — Whisper
+S262	https://raw.githubusercontent.com/SYSTRAN/faster-whisper/master/README.md	[W2] SYSTRAN — faster-whisper
+S263	https://raw.githubusercontent.com/SYSTRAN/faster-whisper/master/LICENSE	[W3] faster-whisper — LICENSE
+S264	https://raw.githubusercontent.com/ufal/whisper_streaming/master/README.md	[W4] ÚFAL — Whisper-Streaming
+S265	https://arxiv.org/abs/2307.14743	[B8] Macháček, Dabre, Bojar — Turning Whisper into Real-Time Transcription System
+S266	https://raw.githubusercontent.com/snakers4/silero-vad/master/README.md	[A3] Silero — VAD
+S267	https://raw.githubusercontent.com/snakers4/silero-vad/master/LICENSE	[A7] Silero VAD — LICENSE
+S268	https://raw.githubusercontent.com/snakers4/silero-models/master/README.md	[T3] Silero Models — TTS
+S269	https://raw.githubusercontent.com/snakers4/silero-models/master/LICENSE_CIS	[T7] Silero Models — LICENSE_CIS
+S270	https://raw.githubusercontent.com/snakers4/silero-models/master/LICENSE	[T8] Silero Models — LICENSE
+S271	https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md	[T5] OHF Piper — Python API
+S272	https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/COPYING	[T13] OHF Piper — COPYING
+S273	https://huggingface.co/rhasspy/piper-voices/raw/main/ru/ru_RU/irina/medium/MODEL_CARD	[T2] Piper Voices — ru_RU irina medium
+S274	https://raw.githubusercontent.com/QwenLM/Qwen3-TTS/main/README.md	[TB] Qwen — Qwen3-TTS
+S275	https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/raw/main/README.md	[TC] Qwen3-TTS-12Hz-0.6B-CustomVoice — карточка
+S276	https://raw.githubusercontent.com/QwenLM/Qwen3-TTS/main/qwen_tts/inference/qwen3_tts_model.py	[T16] Qwen — qwen3_tts_model.py
+S277	https://raw.githubusercontent.com/QwenLM/Qwen3-TTS/main/LICENSE	[D25] Qwen3-TTS — LICENSE
+S278	https://raw.githubusercontent.com/yandex-cloud/cloudapi/master/yandex/cloud/ai/stt/v3/stt_service.proto	[Y13] Яндекс — SpeechKit stt_service.proto
+S279	https://raw.githubusercontent.com/yandex-cloud/cloudapi/master/yandex/cloud/ai/stt/v3/stt.proto	[Y5] Яндекс — SpeechKit stt.proto
+S280	https://raw.githubusercontent.com/yandex-cloud/cloudapi/master/yandex/cloud/ai/tts/v3/tts_service.proto	[Y12] Яндекс — SpeechKit tts_service.proto
+S281	https://raw.githubusercontent.com/yandex-cloud/cloudapi/master/yandex/cloud/ai/tts/v3/tts.proto	[Y6] Яндекс — SpeechKit tts.proto
+S282	https://yandex.ru/legal/cloud_terms_speechkit/ru/	[Y17] Яндекс — Условия SpeechKit
+S283	https://raw.githubusercontent.com/yandex-cloud-examples/yc-speechkit-streams-recognizer/main/README.md	[Y24] Yandex Cloud Examples — SpeechKit Stream Recognizer
+S284	https://raw.githubusercontent.com/yandex-cloud-examples/yc-speechkit-hybrid-deployment/main/README.md	[Y25] Yandex Cloud Examples — SpeechKit Hybrid
+S285	https://developers.sber.ru/docs/ru/salutespeech/guides/recognition/recognition-ways	[R4] Сбер — способы распознавания SaluteSpeech
+S286	https://developers.sber.ru/docs/ru/salutespeech/guides/synthesis/synthesis-ways	[R5] Сбер — способы синтеза SaluteSpeech
+S287	https://developers.sber.ru/docs/ru/gigachat/guides/functions/overview	[GI] Сбер — работа с функциями GigaChat
+S288	https://raw.githubusercontent.com/ai-forever/gigachat/main/README.md	[YD] AI Forever — GigaChat Python SDK
+S289	https://developers.openai.com/api/docs/guides/realtime-vad	[O6] OpenAI — Voice activity detection
+S290	https://developers.openai.com/api/docs/models/gpt-realtime-2.1	[O10] OpenAI — GPT-Realtime-2.1
+S291	https://developers.openai.com/api/docs/guides/voice-latency-cost?voice-api=realtime	[O1] OpenAI — Voice latency and costs
+S292	https://developers.openai.com/api/docs/guides/structured-outputs	[O2] OpenAI — Structured Outputs
+S293	https://developers.openai.com/api/docs/guides/live-delegation	[O11] OpenAI — Delegation and tools in GPT-Live
+S294	https://ai.google.dev/gemini-api/docs/live-guide	[G] Google — Live API capabilities
+S295	https://ai.google.dev/gemini-api/docs/live-session	[G1] Google — Live API session management
+S296	https://ai.google.dev/gemini-api/docs/models/gemini-4-live	[G5] Google — Gemini 4 Live
+S297	https://ai.google.dev/gemini-api/docs/available-regions	[G3] Google — Available regions
+S298	https://raw.githubusercontent.com/google-gemini/cookbook/main/quickstarts/Get_started_LiveAPI.py	[Z12] Google Gemini Cookbook — Get_started_LiveAPI.py
+S299	https://raw.githubusercontent.com/elevenlabs/elevenlabs-python/main/README.md	[X9] ElevenLabs — Python Library
+S300	https://raw.githubusercontent.com/livekit/agents/main/livekit-plugins/livekit-plugins-elevenlabs/livekit/plugins/elevenlabs/tts.py	[X11] LiveKit — плагин ElevenLabs tts.py
+S301	https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct/raw/main/README.md	[TD] Qwen3-Omni-30B-A3B-Instruct — карточка
+S302	https://raw.githubusercontent.com/QwenLM/Qwen3-Omni/main/LICENSE	[T15] Qwen3-Omni — LICENSE
+S303	https://arxiv.org/abs/2005.11401	[B6] Lewis и соавт. — Retrieval-Augmented Generation
+S304	https://aclanthology.org/2023.emnlp-main.398/	[B1] Gao и соавт. — ALCE
+S305	https://aclanthology.org/2024.tacl-1.9/	[B2] Liu и соавт. — Lost in the Middle
+S306	https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/raw/main/README.md	[M1] Qwen3-4B-Instruct-2507 — карточка
+S307	https://raw.githubusercontent.com/ggml-org/llama.cpp/master/LICENSE	[M3] llama.cpp — LICENSE
+S308	https://raw.githubusercontent.com/ggml-org/llama.cpp/master/tools/server/README.md	[M4] llama.cpp — HTTP Server
+S309	https://raw.githubusercontent.com/ggml-org/llama.cpp/master/grammars/README.md	[M2] llama.cpp — GBNF Guide
+S310	https://www.postgresql.org/docs/current/textsearch-controls.html	[F5] PostgreSQL — Controlling Text Search
+S311	https://raw.githubusercontent.com/pgvector/pgvector/master/README.md	[F6] pgvector — README
+S312	https://raw.githubusercontent.com/pgvector/pgvector/master/LICENSE	[M5] pgvector — LICENSE
+S313	https://fastapi.tiangolo.com/advanced/websockets/	[F2] FastAPI — WebSockets
+S314	https://docs.djangoproject.com/en/6.1/topics/async/	[F7] Django — Asynchronous support
+S315	https://raw.githubusercontent.com/django/django/main/LICENSE	[F8] Django — LICENSE
+S316	https://raw.githubusercontent.com/django/channels/main/README.rst	[F9] Django — Channels README
+S317	https://raw.githubusercontent.com/django/channels/main/LICENSE	[F12] Channels — LICENSE
+S318	https://raw.githubusercontent.com/encode/uvicorn/main/LICENSE.md	[DB13] Uvicorn — LICENSE
+S319	https://raw.githubusercontent.com/pydantic/pydantic/main/LICENSE	[DB14] Pydantic — LICENSE
+S320	https://raw.githubusercontent.com/encode/starlette/master/LICENSE.md	[D21] Starlette — LICENSE
+S321	https://raw.githubusercontent.com/aiortc/aiortc/main/README.rst	[DB19] aiortc — README
+S322	https://raw.githubusercontent.com/aiortc/aiortc/main/LICENSE	[F10] aiortc — LICENSE
+S323	https://opentelemetry.io/docs/concepts/signals/traces/	[DB12] OpenTelemetry — Traces
+S324	https://raw.githubusercontent.com/open-telemetry/opentelemetry-python/main/LICENSE	[DB11] OpenTelemetry Python — LICENSE
+S325	https://raw.githubusercontent.com/grpc/grpc/master/LICENSE	[D22] gRPC — LICENSE
+S326	https://raw.githubusercontent.com/protocolbuffers/protobuf/main/LICENSE	[D24] Protocol Buffers — LICENSE
+S327	https://support.google.com/gemininotebook/answer/16179559?hl=en	[П2] Google · Gemini Notebook — Use chat
+S328	https://support.google.com/gemininotebook/answer/16215270?hl=en	[П3] Google · Gemini Notebook — Add or discover new sources
+S329	https://help.openai.com/en/articles/11780217-using-study-mode-in-chatgpt	[П4] OpenAI · ChatGPT — Using study mode
+S330	https://help.stepik.org/article/54737	[П6] Stepik — Адаптивные курсы
+S331	https://support.360learning.com/hc/en-us/articles/18756214814228-Create-a-course-using-AI	[А1] 360Learning — Create a course using AI
+S332	https://help.descript.com/script-editing/speaker-labels	[А2] Descript — Speaker labels
+S333	https://docs.openedx.org/en/latest/educators/how-tos/preview_content.html	[А3] Open edX Studio — Preview Draft Content
+S334	https://docs.openedx.org/en/latest/educators/how-tos/course_development/sync_a_library_update_to_your_course.html	[А4] Open edX Studio — Sync a Library update to your course
+S335	https://support.360learning.com/hc/en-us/articles/36368237265300-Create-a-new-version-of-a-course	[А5] 360Learning — Create a new version of a course
+S336	https://help.stepik.org/article/54813	[А6] Stepik — Доступ к курсу и уроку
+S337	https://docs.openedx.org/en/latest/educators/how-tos/course_development/publish_from_outline.html	[А7] Open edX Studio — Publish Content from the Course Outline
+S338	https://support.360learning.com/hc/en-us/articles/360061571032-Track-questions-statistics	[Р1] 360Learning — Track questions statistics
+S339	https://support.360learning.com/hc/en-us/articles/360056263611-Track-course-reaction-scores	[Р2] 360Learning — Track course reaction scores
+S340	https://help.stepik.org/article/54814	[Р3] Stepik — Статистика по курсу
+S341	https://help.stepik.org/article/54810	[Р4] Stepik — Поддержка курса
+S342	https://www.microsoft.com/en-us/research/wp-content/uploads/2019/01/Guidelines-for-Human-AI-Interaction-camera-ready.pdf	[И1] Amershi и др. — Guidelines for Human-AI Interaction
+S343	https://strathprints.strath.ac.uk/89541/1/Algjamdi-etal-CUI-2024-System-and-user-strategies-to-repair-conversational-breakdowns-of-spoken-dialogue.pdf	[И2] Alghamdi, Halvey, Nicol — System and User Strategies to Repair Conversational Breakdowns
+S344	https://interruptions.net/literature/Altmann-CogSci04.pdf	[И3] Altmann, Trafton — Task Interruption: Resumption Lag and the Role of Cues
+S345	https://kclpure.kcl.ac.uk/ws/files/363720010/chi26-1143-final.pdf	[И4] Bircanin и др. — A Sound Understanding
+S346	https://link.springer.com/content/pdf/10.1007/s10639-022-11532-4.pdf	[И5] Polat — Instructors’ presence in instructional videos: A systematic review
+S347	https://arxiv.org/pdf/2410.15023	[И7] Yahagi и др. — PaperWave
+S348	https://livrepository.liverpool.ac.uk/3199988/1/1-s2.0-S2211695826000760-main.pdf	[И8] Musi, Harris, Yates — The fallacy of AI-generated podcasts
+S349	https://aclanthology.org/2023.findings-emnlp.467.pdf	[И9] Liu, Zhang, Liang — Evaluating Verifiability in Generative Search Engines
+S350	https://arxiv.org/pdf/2408.01102	[И10] Fan и др. — LessonPlanner
+S351	https://arxiv.org/pdf/2602.22186	[И11] Cui и др. — Codesigning Ripplet
+S352	https://arxiv.org/pdf/2507.00456	[И12] Dennison и др. — Shiksha Copilot
+S353	https://www.w3.org/WAI/media/av/player/	[Д1] W3C WAI — Media Players
+S354	https://www.w3.org/TR/WCAG22/	[Д2] W3C — Web Content Accessibility Guidelines 2.2
+S355	https://e-queo.com/case/horeca/one-plus-coffee/	[R1] Эквио × One Plus Coffee — адаптация бариста
+S356	https://e-queo.com/case/telekom/platforma-megafon-draiv/	[R2] Эквио × МегаФон — Драйв
+S357	https://www.synthesia.io/case-studies/mondelez	[V1] Synthesia × Mondelēz — supply chain training
+S358	https://www.synthesia.io/case-studies/darktrace	[V2] Synthesia × Darktrace — sales enablement
+S359	https://www.synthesia.io/case-studies/wellpath	[V3] Synthesia × Wellpath — обучение в ПО
+S360	https://arxiv.org/pdf/2601.20245	[P2] Shen, Tamkin — How AI Impacts Skill Formation, v3
+S361	https://api.crossref.org/works/10.1287/mnsc.2024.07524	[P3] Sandvik и соавт. — Should Human Capital Development Programs be Mandatory or Voluntary?
+S362	https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic	[P4] Anthropic — How AI is transforming work at Anthropic
+S363	https://www.andershumlum.com/s/chatgpt_072624.pdf	[P5] Humlum, Vestergaard — The Adoption of ChatGPT
+S364	https://www.andershumlum.com/s/chatbots_260313.pdf	[P6] Humlum, Vestergaard — Still Waters, Rapid Currents
+S365	https://www.gov.uk/government/publications/microsoft-365-copilot-experiment-cross-government-findings-report/microsoft-365-copilot-experiment-cross-government-findings-report-html	[P7] Government Digital Service — Microsoft 365 Copilot Experiment
+S366	https://zvukogram.com/node/api/	[T3] Звукограм — API синтеза
+S367	https://aws.amazon.com/transcribe/pricing/	[S1] Amazon Transcribe — pricing
+S368	https://aws.amazon.com/agreement/	[S2] AWS — Customer Agreement
+S369	https://openai.com/policies/services-agreement/	[O4] OpenAI — Services Agreement
+S370	https://raw.githubusercontent.com/moodle/moodle/MOODLE_405_STABLE/mod/lesson/pagetypes/shortanswer.php	[MO] Moodle — Lesson, shortanswer.php (MOODLE_405_STABLE)
+S371	https://aclanthology.org/2023.emnlp-main.398.pdf	[ALCE] Gao и соавт. — Enabling Large Language Models to Generate Text with Citations
+S372	https://api.ies.ed.gov/eric/?search=id:EJ1034262&format=json	[MC] Karich, Burns, Maki — Updated Meta-Analysis of Learner Control
+S373	https://api.ies.ed.gov/eric/?search=id:EJ1091255&format=json	[SK] Aleven и соавт. — Help Helps, but Only so Much
+S374	https://files.eric.ed.gov/fulltext/EJ1298438.pdf	[HP] Maniktala и соавт. — Extending the Hint Factory
+S375	https://bmjopen.bmj.com/content/9/8/e025252	[FO] Fontaine и соавт. — Efficacy of adaptive e-learning for health professionals and students
+S376	https://www.w3.org/TR/webaudio-1.0/	[WA] W3C — Web Audio API 1.0
+S377	https://www.postgresql.org/docs/current/transaction-iso.html	[CP] PostgreSQL — Transaction Isolation
+S378	https://www.postgresql.org/docs/current/explicit-locking.html	[LK] PostgreSQL — Explicit Locking
+S379	https://alphacephei.com/vosk/install	[VI] Alpha Cephei — Vosk Installation
+S380	https://pypi.org/project/vosk/0.3.45/	[VW] PyPI — vosk 0.3.45

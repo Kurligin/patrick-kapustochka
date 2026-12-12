@@ -1,0 +1,13 @@
+{
+  "id":"A01", "name":"Google NotebookLM / Gemini Notebook — Interactive Audio Overview", "stream":"Аналоги",
+  "scope":"Google (США), продукт для пользователей с собственными источниками; анонс интерактивного режима 13.12.2024, актуальная справка проверена 11.12.2026.",
+  "design":"Deep Dive: два ведущих обсуждают загруженные источники. В Interactive mode пользователь нажимает Join, задаёт голосовой вопрос, получает персонализированный ответ по источникам, после чего воспроизводится исходный обзор.",
+  "comparator":"Обычный Audio Overview без участия слушателя. Сравнительного измерения знания, времени или стоимости в документации нет.",
+  "findings":"Русский входит в список языков генерации обзоров; интерактивный режим в справке описан только для английского и новых обзоров. Интерактивность не доступна по обычной ссылке шеринга; возможны задержки, артефакты и ошибки.",
+  "provenance":"Самоописание функций и ограничений Google, не независимая оценка.",
+  "status":"Функция документированного продукта; анонс 2024 года обозначал экспериментальный rollout (beta).",
+  "applicability":"Прозрачный паттерн Join / «Задать вопрос», две роли. Отличие предложенного подхода — русская интерактивность, визуальные состояния, управляемое переключение следующего учебного шага и проверяемый ответ.",
+  "limitations":"Справка не показывает изменение плана для исходного аудио, визуальных говорящих ведущих или эффекта на корпоративное обучение. Не утверждаем, что у Google нет других функций вне Audio Overview.",
+  "sources":[{"title":"Generate Audio Overview in Gemini Notebook","url":"https://support.google.com/gemininotebook/answer/16212820?hl=en","locator":"Generate an Audio Overview → Deep Dive; Learn about interactive mode; Supported languages for Audio Overview → Russian"},{"title":"NotebookLM announces NotebookLM Plus and other new features","url":"https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-new-features-december-2024/","locator":"13.12.2024; Join the conversation with Interactive mode"}],
+  "evidence_decision":"Функциональный ориентир, не доказательство технической работы нашего стека или эффекта.", "uncertain":[]
+}

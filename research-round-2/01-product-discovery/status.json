@@ -1,0 +1,14 @@
+{
+  "model": "gpt-6.3-astra",
+  "effort": "max",
+  "speed": "default",
+  "start": "2026-12-12T15:16:48+03:00",
+  "status": "reviewed",
+  "pid": 95722,
+  "exit": 0,
+  "end": "2026-12-12T15:44:48+03:00",
+  "characters": 45866,
+  "sources": true,
+  "review": "2026-12-12T15:44:53+03:00",
+  "urls": 37
+}

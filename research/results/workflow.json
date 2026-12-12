@@ -1,0 +1,19 @@
+{
+  "name": "Point-of-work guidance",
+  "question": "What does a person do when stuck at a decision, and when would a second interface add friction?",
+  "findings": [
+    {
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9102809/",
+      "finding": "Leiß, Rausch and Seifried 2022, Study 2 survey of 652 ERP users, convenience sample mainly in Germany. Consulting colleagues was among the most frequently available and used ways of resolving ERP problems; data are self-reported, not direct observations. In the separate Study 1 survey, HR participants cited content maintenance effort and competing LMSs as perceived obstacles."
+    },
+    {
+      "source": "https://www.nber.org/system/files/working_papers/w31161/w31161.pdf",
+      "finding": "Brynjolfsson, Li and Raymond, NBER working paper revised November 2023; staggered introduction of agent-facing text assistance for technical customer support. The console offered suggestions that agents could accept or ignore; the research looked at issues resolved per hour as an outcome."
+    }
+  ],
+  "limits": "A convenience sample on ERP and one support setting do not establish this team’s target employees use the same workaround, or would open an audio portal while working.",
+  "implication": "B may be worth prioritizing if people already have a pending, repeatable decision and can reach the needed rule faster than asking someone; test from the actual entry point, not just once the player is open.",
+  "disconfirming_signal": "The real escalation gets authorization or current context not available in approved materials, or lookup and escalation are already quicker than the simulated portal.",
+  "baseline_or_counterexample": "Compare with the current choice of scanning the source or asking a colleague. Record access time, missing context and correct escalation.",
+  "uncertain": []
+}

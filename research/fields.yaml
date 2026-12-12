@@ -1,0 +1,25 @@
+fields:
+  Evidence:
+  - name: name
+    description: Research branch
+    detail_level: brief
+  - name: question
+    description: Question that could change the decision
+    detail_level: brief
+  - name: findings
+    description: Specific documented findings and direct source references
+    detail_level: detailed
+  - name: limits
+    description: Study or documentation limits and transfer boundaries
+    detail_level: moderate
+  Decision:
+  - name: implication
+    description: Consequence for the product choice
+    detail_level: moderate
+  - name: disconfirming_signal
+    description: Observation that would weaken the inference
+    detail_level: moderate
+  - name: baseline_or_counterexample
+    description: The simpler baseline, operational alternative or limiting comparator supported by the evidence
+    detail_level: moderate
+uncertain: []

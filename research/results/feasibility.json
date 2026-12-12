@@ -1,0 +1,27 @@
+{
+  "name": "Interruption and verifiable evidence",
+  "question": "Which technical behaviors need to be controlled by the product rather than the language model?",
+  "findings": [
+    {
+      "source": "https://aclanthology.org/2023.findings-emnlp.467/",
+      "finding": "Liu, Zhang and Liang: 2023 human audit of four generative search engines, testing whether citations back all sentences and individually support claims. Presence of an inline source does not establish support."
+    },
+    {
+      "source": "https://docs.livekit.io/agents/logic/turns/#false-interruptions",
+      "finding": "LiveKit documents real and false interruptions with optional resumed speech. This supports separating playback control and actual question capture; does not implement course versioning or adaptation."
+    },
+    {
+      "source": "https://alphacephei.com/vosk/models",
+      "finding": "Local Russian model vosk-model-small-ru-0.22 Apache-2.0. Vosk API Apache-2.0. Russian recognition quality with the chosen domain vocabulary and device was not benchmarked."
+    },
+    {
+      "source": "https://github.com/fastapi/fastapi/blob/master/LICENSE",
+      "finding": "FastAPI MIT; PostgreSQL uses the PostgreSQL License (https://www.postgresql.org/about/licence/)."
+    }
+  ],
+  "limits": "No latency, cancellation reliability, costs or citation correctness have been measured for the proposed product.",
+  "implication": "Start with explicit voice interruption and a deterministic plan, keep a session version bound to audio and control packets, and release only approved excerpts and claims or ask/refuse.",
+  "disconfirming_signal": "Source-version checks, late chunk rejection, interruption/ASR quality, or safe access are not achievable in the semester with selected components; narrow the course and replace the relevant adapter.",
+  "baseline_or_counterexample": "Recorded approved dialogue can be canceled and replaced by another node without dynamic TTS or generative narration. Physical playback and server plan invalidation are distinct tests.",
+  "uncertain": []
+}

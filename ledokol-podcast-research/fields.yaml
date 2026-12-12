@@ -1,0 +1,47 @@
+fields:
+  basic_info:
+  - name: id
+    description: Stable short ID; matches outline and result filename
+    detail_level: brief
+  - name: name
+    description: Evidence object / exact study title
+    detail_level: brief
+  - name: stream
+    description: Passport, A analogs, B metrics, C science
+    detail_level: brief
+  - name: scope
+    description: Region, measured period vs. publication date, user, setting and sample
+      if known
+    detail_level: detailed
+  technical_features:
+  - name: design
+    description: Mechanism, study design / method or type of launch
+    detail_level: detailed
+  - name: comparator
+    description: Comparison or why unavailable
+    detail_level: moderate
+  performance_metrics:
+  - name: findings
+    description: Read evidence only; include units, denominator and effect when applicable
+    detail_level: detailed
+  - name: provenance
+    description: Requirements, independent measurement, supplier claim or team scenario;
+      possible conflicts
+    detail_level: moderate
+  milestone_significance:
+  - name: status
+    description: Evidence stage and full text / abstract / docs accessibility
+    detail_level: moderate
+  - name: applicability
+    description: Transfer to this case and associated implementation or pilot decision
+    detail_level: detailed
+  - name: limitations
+    description: What it fails to establish; missing inputs and counterevidence
+    detail_level: detailed
+  - name: sources
+    description: Primary URL(s) or file and exact locator per claim
+    detail_level: detailed
+  - name: evidence_decision
+    description: What may be stated defensibly; what to withhold or test locally
+    detail_level: detailed
+uncertain: []

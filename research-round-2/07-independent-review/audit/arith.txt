@@ -1,0 +1,30 @@
+06 table cells within displayed rounding: 105 /105
+Per eq. {'F': (0, 0), 'A': (0, 0), 'B': (0.26866, 1.4849999999999999), 'C2': (2.193625, 9.9), 'C1': (109.844057664, 0)} B before cancels 0.213885
+100 T/K=F at q_F=.4, A,B; B vs A@.4 0.9572 1.0913 0.4561 delta BF AF BA 173345.62 139710.87 33634.75 Δm/tutor per P 57.7819 cost_extra2 2080.0
+B per completion incl. assumed development in year 1 17160.76 Api B 334.747 Δq for price=600/K 2.8891
+1000 T/K=F at q_F=.4, A,B; B vs A@.4 0.6191 0.6735 0.4352 delta BF AF BA 174413.93 139711.54 34702.39 Δm/tutor per P 5.8138 cost_extra2 20800.0
+B per completion incl. assumed development in year 1 1975.86 Api B 1402.391 Δq for price=600/K 0.2907
+10000 T/K=F at q_F=.4, A,B; B vs A@.4 0.4456 0.4557 0.4091 delta BF AF BA 251157.06 205478.23 45678.83 Δm/tutor per P 0.8372 cost_extra2 208000.0
+B per completion incl. assumed development in year 1 468.38 Api B 12378.829 Δq for price=600/K 0.0419
+B, P=1000: allocation of 25% instead of full node per year 49320.0 savings/complete 82.2
+F,A,B 255100.0 394811.53912000003 429513.9296533333
+at 10k ΔB-F + wait 0 251157.06
+at 10k ΔB-F + wait 1.5 407157.06
+at 10k ΔB-F + wait 2 459157.06
+B-F at 10000: break-even time if +5pp x 600 28.178618969244262 s slack
+B vs A: added successes needed at 600 58
+Successes needed B at p=1000 to match F at .4 674
+adverse: two extra minutes, p before and after new node 6346.154 5439.56
+C1 history sensitivity: if 30 turns alternating, each own previous output in full only, 440 tokens/turn 92400 not 12000; no-cache effect vs prior 228.70931688000002
+A B at qF=.4, adoption thresholds at 1k 0.2738368073696591 0.3418540369528289
+F vs A vs B at 1k if nonstarters never affected: no effect on others + outcome cannot exceed 0.6 when K limited to D. q req per starter 0.8418540369528289
+Cloud v1 2.3154600000000003 1.3578299999999999
+02 one, two streams 1000 392.0 397.0 99.0 184.5
+02 one, two streams 2000 762.0 637.0 184.5 374.5
+04 envelope, ASCII bytes, 120/88, total static/dynamic at high other 640.0 1.3636363636363635 2.3436363636363637 2.993636363636363
+F tail and balanced-cell sensitivity in PAIGE 03
+2.27 0.06368716184105333
+2.1746108591094226 0.07387223933270046
+Bastani relative -0.16822429906542055 upper zero 20,60,100 n 0.13910834066826516 0.04870291331009746 0.029513049607039932 03 margin 0.27718585822512665 paired 3-0 0.25
+conditional N if p=.4/.45, z=.975,.8 1534
+R-7 intersections [('>', '?'), ('?', 'yes')]

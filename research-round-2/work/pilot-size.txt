@@ -1,0 +1,13 @@
+p=45% q=50% delta=5pp n/arm≈1565
+p=45% q=55% delta=10pp n/arm≈392
+p=45% q=60% delta=15pp n/arm≈173
+p=60% q=65% delta=5pp n/arm≈1471
+p=60% q=70% delta=10pp n/arm≈356
+p=60% q=75% delta=15pp n/arm≈152
+p=75% q=80% delta=5pp n/arm≈1094
+p=75% q=85% delta=10pp n/arm≈250
+p=75% q=90% delta=15pp n/arm≈100
+30 error-free independent trials: exact one-sided 95% upper limit 9.5%
+50 error-free independent trials: exact one-sided 95% upper limit 5.8%
+100 error-free independent trials: exact one-sided 95% upper limit 3.0%
+F(4,171)=2.27, upper-tail p: 0.06368716184105333

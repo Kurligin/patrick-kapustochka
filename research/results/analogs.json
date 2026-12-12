@@ -1,0 +1,23 @@
+{
+  "name": "Direct and component precedents",
+  "question": "What mechanism already exists and what would be worth copying?",
+  "findings": [
+    {
+      "source": "https://support.google.com/notebooklm/answer/16212820?hl=ru",
+      "finding": "Google documents Audio Overview with two hosts in Deep Dive and Interactive mode with Join and voice questions. It answers from sources and resumes the original Audio Overview. Interactive mode is documented as English-only, distinct from multilingual pre-rendered audio. This is a product description, not a comparative evaluation."
+    },
+    {
+      "source": "https://h5p.org/branching-scenario",
+      "finding": "H5P documents author-built trees with choices that select the next content and configurable feedback/endings. Use it as a component precedent, not a compliant out-of-the-box solution."
+    },
+    {
+      "source": "https://www.ispring.ru/ispring-suite",
+      "finding": "Vendor documents dialogue simulations with characters and voice-over for practising work conversations. No outcome measurement inferred from commercial material."
+    }
+  ],
+  "limits": "No hands-on testing or exhaustive competitive analysis. Language availability is time-sensitive and is not a moat.",
+  "implication": "A distinct choice is visible plan revision linked to a work decision; authoring focus can be portable without a full generative conversation.",
+  "disconfirming_signal": "User questions are not covered by a small number of routes and a validated broad voice model can demonstrably serve them well without delaying or sacrificing accuracy.",
+  "baseline_or_counterexample": "Two-host audio with optional voice joining is already available in a widely used service. Compare plan changes, not realism or number of voices.",
+  "uncertain": []
+}

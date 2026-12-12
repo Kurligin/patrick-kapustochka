@@ -1,0 +1,23 @@
+{
+  "name": "Scope and rules",
+  "question": "What is compulsory in the case and what does the official event add?",
+  "findings": [
+    {
+      "source": "Attached case brief, §§01–04 (full extracted text and OOXML checked; no tables, drawings, or external links)",
+      "finding": "A concept and high-level architecture now, a semester MVP plan, a presentation of solutions/architecture/five-person division. Required in the product design: Russian, two or more visual hosts, trusted materials, speaking-time interruption, obsolete continuation cancellation, lesson plan adaptation, voice and text, roles and publishing, isolated sessions, pause/resume, progress, comprehension, grounding, limiting model cost, unknowns, replaceable providers. Application backend and participant logic in Python."
+    },
+    {
+      "source": "https://ledokol.voltix.biz/help",
+      "finding": "Exactly five, including captain; case choice deadline December 13 at 15:00 Moscow time. No public judging rubric observed here."
+    },
+    {
+      "source": "https://ledokol.voltix.biz/journey",
+      "finding": "Selection meetup December 14 2026 at 14:00 Moscow time; in-person final December 17 at 10:00. No weights or pitch length seen in the public program."
+    }
+  ],
+  "limits": "No private team cabinet or unprovided organiser playbook was checked. Written product constraints should not become claims about judging weights.",
+  "implication": "Use the required medium and interactive behaviors but vary the mechanism; arrive at selection with a small comparison, not a platform.",
+  "disconfirming_signal": "An additional official team-cabinet rubric or case clarification about voice mode, live generation or pitch timing may change scope.",
+  "baseline_or_counterexample": "Webinars and corporate video courses motivate the problem but do not mandate video as input; photoreal avatars, cloned voices, compulsory 1C integration and a specific LLM are not stated requirements.",
+  "uncertain": []
+}

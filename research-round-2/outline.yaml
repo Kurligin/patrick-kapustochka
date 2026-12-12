@@ -1,0 +1,16 @@
+topic: Ледокол 2026 — развилки, способные изменить решение по кейсу 1
+items:
+  - {name: scope, focus: Граница обязательного}
+  - {name: content, focus: Проверяемое противоречие для демо}
+  - {name: pedagogy, focus: Сравнение примеров против хорошего контроля}
+  - {name: buy, focus: Купить или собрать}
+  - {name: agent, focus: Зачем второй голос}
+  - {name: architecture, focus: Где заканчивается генерация}
+  - {name: cost, focus: Полная стоимость и цена альтернативы}
+  - {name: adoption, focus: Фальсификатор локальной ценности}
+execution:
+  batch_size: 3
+  items_per_agent: 1
+  output_dir: results
+  research_groups: [[2, 3, 4], [1, 5, 6], [7]]
+  integration: Оркестратор заполняет карточки решений поперёк отчётов. Это не второй поиск.

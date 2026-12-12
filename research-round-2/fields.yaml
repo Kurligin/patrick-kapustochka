@@ -1,0 +1,18 @@
+fields:
+  decision:
+    - name: claim
+      description: What can be asserted
+      detail_level: moderate
+    - name: sources
+      description: Registry keys or local files
+      detail_level: brief
+    - name: evidence
+      description: Evidence class and strength
+      detail_level: brief
+    - name: challenge
+      description: Best counterevidence or boundary
+      detail_level: moderate
+    - name: action
+      description: Reversible decision and check
+      detail_level: moderate
+uncertain: []

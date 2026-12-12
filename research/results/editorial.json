@@ -1,0 +1,19 @@
+{
+  "name": "Editorial operating loop",
+  "question": "Can recurring unknowns be resolved and published by a named owner?",
+  "findings": [
+    {
+      "source": "https://library.serviceinnovation.org/KCS/KCS_v6/KCS_v6_Practices_Guide/030/030/040/030",
+      "finding": "Knowledge-Centered Service Flag It or Fix It: people change sources only within their permission and confidence, otherwise flag for a subject expert through a workflow."
+    },
+    {
+      "source": "https://library.serviceinnovation.org/KCS/KCS_v6/KCS_v6_Practices_Guide/030/040/010/060",
+      "finding": "KCS Knowledge Domain Analysis uses recurring usage patterns and source gaps to improve articles or change the underlying policy/process."
+    }
+  ],
+  "limits": "KCS is a documented practice in support, not a causal test of a two-speaker course. Employees learning a policy are not expert support agents, and cannot approve new policy themselves.",
+  "implication": "Known answer can be voiced; missing rule is a safe handoff and a potential editorial ticket, not a prompt to improvise. Build D only if gaps recur and someone is paid to close them; otherwise keep a light manual handoff.",
+  "disconfirming_signal": "No source owner, no review time or no recurrent questions beyond a small FAQ.",
+  "baseline_or_counterexample": "FAQ by a subject expert, update a single guide, or fix the policy itself rather than add more responses.",
+  "uncertain": []
+}

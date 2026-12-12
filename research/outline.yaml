@@ -1,0 +1,54 @@
+topic: Product bets for Ledokol case 1 — interactive corporate learning podcast
+initial_observations_date: 2026-12-11
+brief:
+  source: 01_Интерактивный_учебный_подкаст.docx, §§01–04
+  scope: Russian corporate learning, two or more visual hosts, interrupt and adapt from verified materials, Python
+    application backend, concept at ideathon and a semester MVP.
+initial_readings_before_prior_art:
+- id: C
+  reading: The obvious comparator is a live two-host podcast synthesized on demand from the approved corpus; value
+    comes from being able to ask almost anything without leaving the narrative.
+- id: A
+  reading: One teaching failure matters more than dialogue breadth; let a learner attempt a job decision, hear a
+    vetted explanation and take a different short branch according to the mistake.
+- id: B
+  reading: The pain may be at application time rather than course time; let the employee bring a case and use the
+    hosts to clarify inputs and ground the next action, then explicitly replan the episode.
+- id: D
+  reading: Repeated questions that the source cannot answer may be a bottleneck for the course owner; route coverage
+    gaps into a review-and-republish loop, with a working adaptive lesson on the employee side.
+- id: null
+  reading: A recorded two-host episode plus a searchable source may already solve enough to make adaptation unjustifiable
+    for a topic; use as a comparison rather than as a compliant proposal.
+items:
+- slug: rules
+  name: Scope and rules
+  question: What is compulsory in the case and what does the official event add?
+- slug: learning
+  name: Decision practice and transfer
+  question: Does interrupting exposition to retrieve or decide improve actual transfer rather than just satisfaction?
+- slug: workflow
+  name: Point-of-work guidance and source gaps
+  question: When is an employee better served by a next action or by a human handoff instead of an explanation?
+- slug: analogs
+  name: Direct and component precedents
+  question: Is two-host interactivity already implemented and can curated branching substitute for open generation
+    as the lesson mechanism?
+- slug: feasibility
+  name: Interruption and trustworthy evidence
+  question: Which technical behaviors cannot be outsourced to the model and which are already supported by components?
+- slug: editorial
+  name: Editorial operating loop
+  question: Can recurring unknowns be resolved and published by a named owner rather than automatically explained
+    away?
+execution:
+  mode: solo
+  batch_size: 1
+  items_per_agent: null
+  output_dir: ./results
+  note: No agent-spawning tool available; the assistant performs the research itself.
+revisions:
+- trigger: Verified existing two-host voice interaction and found field evidence separating supported performance
+    from unassisted learning.
+  change: Separate learning and point-of-work outcomes; compare to the static-plus-source baseline. Explore an editorial
+    workflow for when the source itself is missing.

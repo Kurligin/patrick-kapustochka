@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.3-astra",
+  "effort": "max",
+  "speed": "default",
+  "start": "2026-12-12T15:12:35+03:00",
+  "status": "reviewed",
+  "pid": 94508,
+  "exit": 0,
+  "end": "2026-12-12T15:35:53+03:00",
+  "characters": 46190,
+  "sources": true,
+  "review": "2026-12-12T15:36:07+03:00",
+  "urls": 34,
+  "editorial_note": "После критики оркестратор раскрыл 34 ключа источников прямыми ссылками без изменения выводов. Вход критика сохранён в 07-independent-review/05.md. characters — исходный объём.",
+  "published_characters": 49122,
+  "original_sha256": "9b2656bf41a7083d7acbee7113f28796e13610f71d61ad65a7208deeef2f696f"
+}

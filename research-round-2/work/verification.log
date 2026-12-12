@@ -1,0 +1,12 @@
+V1 and DOCX checksums: 41 OK
+7 reports and session packets, max concurrency 3, input copies and 4 Mermaid blocks OK
+517 rows; 380 source IDs; 7 TSV fully indexed
+Decision cards checked: 8 ================================
+Summary
+============================================================
+Validation passed: 8/8
+Average coverage: 100.0%
+OK: профиль 04, тарифная арифметика, пакеты, ступень мощности, балансы, нулевые знаменатели, все сценарии
+Calendar and labour model: 88 numbers consistent.
+PDF: 24 A4 pages, 86 unique external URLs, 94 working internal link targets. Min. gap before footer (mm) 9.9
+Text on correct PDF page: 537 blocks including 310 table cells; 4 schemes; 39 embedded font subsets with Unicode. OK

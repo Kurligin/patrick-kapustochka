@@ -1,0 +1,23 @@
+{
+  "name": "Decision practice and transfer",
+  "question": "Can a short active branch change an unassisted decision instead of making the current task feel easier?",
+  "findings": [
+    {
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/#t01",
+      "finding": "Bastani et al., PNAS 2025, high-school math RCT in Turkey, fall 2023; nearly 1,000 students, four 90-minute sessions. GPT Base improved assisted practice, but mean unassisted normalized score was estimated to fall by 0.054 of 1 relative to control mean 0.321 (about 17% relative); GPT Tutor hints arm was not statistically distinguishable from control on the subsequent unassisted exam."
+    },
+    {
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12403119/",
+      "finding": "Correction is to an author affiliation, not the results."
+    },
+    {
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3631699/",
+      "finding": "Szpunar et al., PNAS 2013, two lab experiments, total n=80. In Exp. 1 (n=32), 84% versus 59% mean correct on questions about the fourth segment of a 21-minute statistics video for students tested after the preceding segments versus the non-tested group. Both groups were tested about segment four. The authors also examined mind wandering."
+    }
+  ],
+  "limits": "One school and short math assessments in one study; short student video learning in the other. Neither tested corporate learning, voice hosts, or the relative merits of A versus B.",
+  "implication": "Measure unassisted transfer separately; give A a first independent decision and feedback rather than a quiz appended after the episode.",
+  "disconfirming_signal": "Comparable participants show no transfer difference from a recording plus sources, or the required decisions are too heterogeneous to author useful branches.",
+  "baseline_or_counterexample": "Control practice with course books and notes, but not GPT, in Bastani, and between-segment tests versus no tests/restudy in Szpunar. Do not equate helpfulness, practice scores or answer delivery with learning.",
+  "uncertain": []
+}

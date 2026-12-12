@@ -1,0 +1,11 @@
+24 sections reviewed; 4 diagrams intact; 25 A4 pages, 86 unique external URLs, 98 valid internal links. Minimum footer gap (mm): 6.3
+Compared 555 printed blocks including 294 table cells; 21 embedded font subsets with Unicode
+Cost and labour tables match exactly; all 100 source citations retained.
+Original release and checksums:
+product-brief-v2.pdf: OK
+product-brief-v2.md: OK
+work/render.py: OK
+work/print.css: OK
+work/registry.json: OK
+work/print.html: OK
+Release manifest: 14 OK
