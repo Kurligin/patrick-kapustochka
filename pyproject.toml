@@ -1,0 +1,35 @@
+[project]
+name = "patrick-kapustochka"
+version = "0.1.0"
+description = "Интерактивный учебный видеоурок с двумя ведущими"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "httpx",
+    "python-multipart",
+    "pydantic-settings",
+    "piper-tts",
+    "onnx-asr",
+    "onnxruntime",
+    "numpy",
+    "pypdf",
+    "python-docx",
+    "python-pptx",
+]
+
+[dependency-groups]
+dev = ["pytest", "black", "ruff"]
+
+[tool.black]
+line-length = 100
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
