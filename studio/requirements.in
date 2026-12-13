@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-multipart
+pydantic>=2.10
+openai>=2
+httpx
+pyjwt[crypto]
+python-dotenv
+pypdf
+python-docx
+python-pptx
+numpy<3
+torch==2.10.0; sys_platform == 'darwin' and platform_machine == 'arm64'
+omegaconf==2.3.0
+mlx-whisper==0.4.3; sys_platform == 'darwin' and platform_machine == 'arm64'
