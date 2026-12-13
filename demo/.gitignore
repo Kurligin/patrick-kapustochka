@@ -1,0 +1,11 @@
+.venv/
+.work/
+.models/
+.data/
+node_modules/
+dist/
+*.log
+.pytest_cache/
+*.tsbuildinfo
+.env*
+.ruff_cache/

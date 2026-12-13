@@ -1,0 +1,17 @@
+{
+  "name": "Anam",
+  "category": "D C",
+  "evidence": [
+    "https://www.anam.ai/pricing",
+    "https://anam.ai/docs/javascript-sdk/examples/custom-tts.md",
+    "https://anam.ai/terms-of-service"
+  ],
+  "function": "Persona + passthrough собственной речи; один живой портрет.",
+  "fit": "Пилот 5 минут.",
+  "delivery": "SDK; Explorer 3 одновременных сеанса, но разговор до 10 минут. На 15 мин без перезапуска не подходит.",
+  "costs": "$49/мес за 250 мин, затем $0,14/мин. Отдельно права на идентичность. Пилот 5 минут.",
+  "language_audio_pair": "Внешний TTS, RU тестировать. Две сессии. Свой стоп и буфер.",
+  "uncertain": [
+    "Not benchmarked: Russian identity, latency, rights of specific account."
+  ]
+}

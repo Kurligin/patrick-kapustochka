@@ -1,0 +1,18 @@
+{
+  "name": "LiveTalking / Open-LLM-VTuber",
+  "category": "G D",
+  "evidence": [
+    "https://raw.githubusercontent.com/lipku/LiveTalking/main/README-EN.md",
+    "https://raw.githubusercontent.com/lipku/LiveTalking/main/LICENSE",
+    "https://raw.githubusercontent.com/Open-LLM-VTuber/Open-LLM-VTuber/main/README.md",
+    "https://raw.githubusercontent.com/Open-LLM-VTuber/Open-LLM-VTuber/main/LICENSE"
+  ],
+  "function": "Первый умеет включать готовое видео во время молчания, второй показывает связку живого персонажа и прерывания.",
+  "fit": "Взять идею, а не чужое лицо.",
+  "delivery": "WebRTC/виртуальная камера против Live2D. Скорость зависит от железа.",
+  "costs": "Apache-2.0 и MIT для кода соответственно; веса, образцы и SDK отдельно. Взять идею, а не чужое лицо.",
+  "language_audio_pair": "Свой аудиостек, для RU подключать отдельно. Два актёра потребуют диспетчера.",
+  "uncertain": [
+    "Not benchmarked: Russian identity, latency, rights of specific account."
+  ]
+}

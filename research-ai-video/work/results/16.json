@@ -1,0 +1,16 @@
+{
+  "name": "MiniMax Speech",
+  "category": "C H",
+  "evidence": [
+    "https://platform.minimax.io/docs/api-reference/speech-t2a-http.md",
+    "https://platform.minimax.io/docs/pricing/overview.md"
+  ],
+  "function": "Облачная TTS для двух выбранных тембров. Одна дорожка на ход, отдельная мимика.",
+  "fit": "Численный ориентир.",
+  "delivery": "API sync / async; проверить t первого звука, не считать гарантированным.",
+  "costs": "2.8 Turbo $60/млн символов. Разрешение на коммерческую передачу голоса и регион проверить. Численный ориентир.",
+  "language_audio_pair": "Russian явно назван; на вход текст. Два voice ID чередуются.",
+  "uncertain": [
+    "Not benchmarked: Russian identity, latency, rights of specific account."
+  ]
+}

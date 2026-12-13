@@ -1,0 +1,21 @@
+{
+  "name": "Higgsfield",
+  "category": "A F B E",
+  "evidence": [
+    "https://higgsfield.ai/pricing.md",
+    "https://higgsfield.ai/creator-hub/help-center/ai-models/how-do-i-use-lipsync-voiceover-and-aspect-ratios",
+    "https://higgsfield.ai/ai-podcast-generator",
+    "https://higgsfield.ai/ai-talking-avatar",
+    "https://higgsfield.ai/ai-voice-over",
+    "https://higgsfield.ai/terms-of-use-agreement",
+    "https://docs.higgsfield.ai/"
+  ],
+  "function": "Художественная постановка и подбор моделей; лицо по Soul, студия по мастер-кадру. Не единая нейросеть.",
+  "fit": "Декорации и тест.",
+  "delivery": "Задание, срок не гарантирован; API, SDK, MCP, CLI ≠ эфир.",
+  "costs": "$19 Starter / $59 Plus в месяц; коммерческий экспорт с правами на вход. Декорации и тест.",
+  "language_audio_pair": "RU явно в Voice Over; WAV проверять в выбранном режиме. Пара в тизере, раздельный sync.",
+  "uncertain": [
+    "Not benchmarked: Russian identity, latency, rights of specific account."
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "MultiTalk / InfiniteTalk",
+  "category": "G C",
+  "evidence": [
+    "https://raw.githubusercontent.com/MeiGen-AI/MultiTalk/main/README.md",
+    "https://raw.githubusercontent.com/MeiGen-AI/InfiniteTalk/main/README.md",
+    "https://arxiv.org/abs/2505.22647"
+  ],
+  "function": "Исследования двух говорящих по нескольким звуковым дорожкам и длинного video puppetry. Риск переноса мимики между лицами.",
+  "fit": "Оставить для заранее снятой сцены.",
+  "delivery": "Репозитории инференса, не контракт на задержку или произвольную отмену.",
+  "costs": "Цена GPU; условия весов, базы и данных перепроверить. Оставить для заранее снятой сцены.",
+  "language_audio_pair": "Звук размечен на актёров, RU качество не замерено. В отличие от одиночного аватара работают с общей сценой.",
+  "uncertain": [
+    "Not benchmarked: Russian identity, latency, rights of specific account."
+  ]
+}

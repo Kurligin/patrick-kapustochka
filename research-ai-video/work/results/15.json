@@ -1,0 +1,17 @@
+{
+  "name": "ElevenLabs",
+  "category": "C H",
+  "evidence": [
+    "https://elevenlabs.io/pricing/api",
+    "https://raw.githubusercontent.com/elevenlabs/elevenlabs-python/main/src/elevenlabs/text_to_dialogue/client.py",
+    "https://higgsfield.ai/ai-voice-over"
+  ],
+  "function": "Озвучка и Text to Dialogue в SDK; это аудиослой, не рендер двух лиц.",
+  "fit": "Без обходов.",
+  "delivery": "Официальное ограничение прямо перечисляет РФ; нельзя гарантировать доступ или задержку.",
+  "costs": "Свежую прямую цену и права плана здесь не подтвердить. Не завязываться на ключ. Без обходов.",
+  "language_audio_pair": "RU через Voice Over у посредника. В TTS вход текст, две роли ≠ две камеры. Пробу голосов проводить законно.",
+  "uncertain": [
+    "Not benchmarked: Russian identity, latency, rights of specific account."
+  ]
+}

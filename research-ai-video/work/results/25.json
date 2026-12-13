@@ -1,0 +1,15 @@
+{
+  "name": "Podcastfy",
+  "category": "H G",
+  "evidence": [
+    "https://raw.githubusercontent.com/souzatharsis/podcastfy/main/README.md"
+  ],
+  "function": "Из документов в сценарий и аудиовыпуск, без стабильных лиц.",
+  "fit": "Черновики для редактора.",
+  "delivery": "Python, пакетная сборка, latency и стоимость провайдеров отдельно.",
+  "costs": "Код Apache-2.0; права моделей отдельно. Черновики для редактора.",
+  "language_audio_pair": "Голоса и RU зависят от TTS, парный подкаст; не движок перебивания.",
+  "uncertain": [
+    "Not benchmarked: Russian identity, latency, rights of specific account."
+  ]
+}

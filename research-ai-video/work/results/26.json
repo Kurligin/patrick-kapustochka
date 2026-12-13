@@ -1,0 +1,15 @@
+{
+  "name": "Wondercraft",
+  "category": "H",
+  "evidence": [
+    "https://www.wondercraft.ai/pricing"
+  ],
+  "function": "Аудиопродакшн и студия редактирования ролей; не генератор постоянной телестудии.",
+  "fit": "Черновик тизера.",
+  "delivery": "Веб, пакетно; live-отмена не установлена.",
+  "costs": "Free показывает 150 бесплатных кредитов; проверить права конкретного плана. Черновик тизера.",
+  "language_audio_pair": "Сценарные роли; поддержка выбранных RU-голосов и ввода звука в API не проверена.",
+  "uncertain": [
+    "Not benchmarked: Russian identity, latency, rights of specific account."
+  ]
+}

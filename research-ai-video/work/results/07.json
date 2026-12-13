@@ -1,0 +1,16 @@
+{
+  "name": "Luma",
+  "category": "A",
+  "evidence": [
+    "https://docs.lumalabs.ai/docs/video-generation",
+    "https://lumalabs.ai/pricing"
+  ],
+  "function": "Dream Machine/Ray: кадры начала/конца и loop для движения в декорации. Привязка к кадру, не к точному скелету.",
+  "fit": "Кандидат на пустую сцену.",
+  "delivery": "API задания и проверка готовности. Страница цен — разные продукты.",
+  "costs": "Проверить цену конкретной модели и коммерческий режим до экспорта. Кандидат на пустую сцену.",
+  "language_audio_pair": "RU/собственный голос для выбранного loop не подтверждены. Два человека только в изображении.",
+  "uncertain": [
+    "Not benchmarked: Russian identity, latency, rights of specific account."
+  ]
+}

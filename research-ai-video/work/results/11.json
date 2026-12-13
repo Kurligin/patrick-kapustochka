@@ -1,0 +1,18 @@
+{
+  "name": "Synthesia",
+  "category": "B F",
+  "evidence": [
+    "https://www.synthesia.io/pricing",
+    "https://docs.synthesia.io/docs/supported-languages.md",
+    "https://docs.synthesia.io/llms.txt",
+    "https://www.synthesia.io/legal"
+  ],
+  "function": "Ведущий в учебных слайдах, reusable avatar. Нет доказательства произвольной общей геометрии.",
+  "fit": "Лучше для обычного курса.",
+  "delivery": "Веб и API генерации видео; время очереди н/д.",
+  "costs": "Starter $19/мес, акция $9 за первый месяц, API и custom проверить отдельно. Ограничения stock и согласие. Лучше для обычного курса.",
+  "language_audio_pair": "Russian подтверждён для перевода. Функции диалога в редакторе не считать двумя потоками; внешний звук в нужном API уточнить.",
+  "uncertain": [
+    "Not benchmarked: Russian identity, latency, rights of specific account."
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Runway Gen-4",
+  "category": "A F",
+  "evidence": [
+    "https://docs.dev.runwayml.com/guides/pricing/",
+    "https://docs.dev.runwayml.com/guides/models.md",
+    "https://runwayml.com/terms-of-use",
+    "https://docs.dev.runwayml.com/api.md"
+  ],
+  "function": "Предсказуемее ограничить движение одним I2V из согласованного кадра. Gen-4 Image References фиксирует признаки; не точный риг.",
+  "fit": "Выбор L2.",
+  "delivery": "Dev API, задача. Не перепутать с Characters.",
+  "costs": "Gen-4 Turbo $0,05/с, 4.5 $0,12/с. Проверить атрибуцию интеграции Powered by Runway. Выбор L2.",
+  "language_audio_pair": "В выбранном I2V RU за кадром, не загрузка WAV для губ; пара запечена в общий план.",
+  "uncertain": [
+    "Not benchmarked: Russian identity, latency, rights of specific account."
+  ]
+}

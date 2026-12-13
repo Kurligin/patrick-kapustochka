@@ -1,0 +1,1658 @@
+{
+  "led": {
+    "id": "S001",
+    "url": "https://ledokol.voltix.biz/",
+    "status": "200",
+    "checked": "2026-12-13T17:21:23",
+    "sha256": "fe2e384ad34eadceaea174d62eda1523092e2c53a2cc0c69f725aee097f3b977",
+    "final": "https://ledokol.voltix.biz/"
+  },
+  "Y": {
+    "id": "S002",
+    "url": "https://yandex.ru/support/market/ru/order/delivery",
+    "status": "200",
+    "checked": "2026-12-13T17:21:23",
+    "sha256": "f50f77e813b2c41ea07d9b8fae808ab7c35dd15c0d029ceecf7827d052bb4761",
+    "final": "https://yandex.ru/support/market/ru/order/delivery"
+  },
+  "H1": {
+    "id": "S003",
+    "url": "https://higgsfield.ai/",
+    "status": "200",
+    "checked": "2026-12-13T17:21:23",
+    "sha256": "bac869dc87a3c78ec47e92749cb270f9f8ccd591e0b3853ab04bb201b20f46be",
+    "final": "https://higgsfield.ai/"
+  },
+  "hd": {
+    "id": "S004",
+    "url": "https://docs.higgsfield.ai/",
+    "status": "200",
+    "checked": "2026-12-13T17:21:23",
+    "sha256": "15a19fcfcdda17212967e988c1a0cb65dc4f0a9308ec0f7d9f5344630fe6d4ad",
+    "final": "https://docs.higgsfield.ai/docs"
+  },
+  "H28": {
+    "id": "S005",
+    "url": "https://higgsfield.ai/ai-podcast-generator",
+    "status": "200",
+    "checked": "2026-12-13T17:23:39",
+    "sha256": "5798898c8532d86bc7c990965681cdbc38b0c149bb98f34fdb9f79bc83114dbb",
+    "final": "https://higgsfield.ai/ai-podcast-generator"
+  },
+  "H41": {
+    "id": "S006",
+    "url": "https://higgsfield.ai/creator-hub/help-center/ai-models/how-do-i-use-soul-to-generate-images",
+    "status": "200",
+    "checked": "2026-12-13T17:25:12",
+    "sha256": "733120b91a723ca31c63cfd8bff7303a9c944c770e013a6ae78a0abf24daa05b",
+    "final": "https://higgsfield.ai/creator-hub/help-center/ai-models/how-do-i-use-soul-to-generate-images"
+  },
+  "H24": {
+    "id": "S007",
+    "url": "https://higgsfield.ai/creator-hub/help-center/ai-models/how-do-i-create-and-use-a-soul-id-character",
+    "status": "200",
+    "checked": "2026-12-13T17:23:28",
+    "sha256": "55746a79786ee94c5ad3198e7e4499216ab2d7c642bbce678e3adc91991d4703",
+    "final": "https://higgsfield.ai/creator-hub/help-center/ai-models/how-do-i-create-and-use-a-soul-id-character"
+  },
+  "H25": {
+    "id": "S008",
+    "url": "https://higgsfield.ai/creator-hub/help-center/ai-models/how-do-i-use-dop",
+    "status": "200",
+    "checked": "2026-12-13T17:23:27",
+    "sha256": "11208604b3efd14380fd74237522778cf04c7c18adfba35e97f4898ce7c4dc68",
+    "final": "https://higgsfield.ai/creator-hub/help-center/ai-models/how-do-i-use-dop"
+  },
+  "H23": {
+    "id": "S009",
+    "url": "https://higgsfield.ai/creator-hub/help-center/ai-models/how-do-i-use-lipsync-voiceover-and-aspect-ratios",
+    "status": "200",
+    "checked": "2026-12-13T17:23:27",
+    "sha256": "a35db8068f335b98bce6f5e870a286b37c2040334f851d51ccecb31e3f7ac76d",
+    "final": "https://higgsfield.ai/creator-hub/help-center/ai-models/how-do-i-use-lipsync-voiceover-and-aspect-ratios"
+  },
+  "H60": {
+    "id": "S010",
+    "url": "https://docs.higgsfield.ai/docs/models/genjutsu/motion-transfer",
+    "status": "200",
+    "checked": "2026-12-13T17:29:09",
+    "sha256": "43f8dcc21b08068a51dbd31b2edeb6489ca990472f2f89a9ed3c37fa2a825579",
+    "final": "https://docs.higgsfield.ai/docs/models/genjutsu/motion-transfer"
+  },
+  "H10": {
+    "id": "S011",
+    "url": "https://higgsfield.ai/cinematic-video-generator",
+    "status": "200",
+    "checked": "2026-12-13T17:22:10",
+    "sha256": "42cfb341ec9c667871aaafe69e984d20212a31db0251a5a80cb0fa4ee2396634",
+    "final": "https://higgsfield.ai/cinematic-video-generator"
+  },
+  "H5": {
+    "id": "S012",
+    "url": "https://higgsfield.ai/pricing.md",
+    "status": "200",
+    "checked": "2026-12-13T17:22:09",
+    "sha256": "7012cabb1b4a68883fef918a5878cbe394058578b5980c5c8d5d671ed12ba834",
+    "final": "https://higgsfield.ai/pricing.md"
+  },
+  "H43": {
+    "id": "S013",
+    "url": "https://higgsfield.ai/creator-hub/help-center/ai-models/how-do-i-use-seedance",
+    "status": "200",
+    "checked": "2026-12-13T17:25:11",
+    "sha256": "e1f956609f8e74103954dd66642b84d9ce3eb1b4c2d0310ab471fcd094add84d",
+    "final": "https://higgsfield.ai/creator-hub/help-center/ai-models/how-do-i-use-seedance"
+  },
+  "H49": {
+    "id": "S014",
+    "url": "https://higgsfield.ai/ai-voice-over",
+    "status": "200",
+    "checked": "2026-12-13T17:27:02",
+    "sha256": "e82e4ca4d68333da4cca00f9dcbe87d751a6b958ba9705ef81f45144932cfafe",
+    "final": "https://higgsfield.ai/ai-voice-over"
+  },
+  "ha": {
+    "id": "S015",
+    "url": "https://higgsfield.ai/api",
+    "status": "200",
+    "checked": "2026-12-13T17:21:24",
+    "sha256": "aeae9c50da7b602326cb185048da3a400ca6f4c5b3732667f0ef08f6bbd085c5",
+    "final": "https://open.higgsfield.ai/explore"
+  },
+  "H2": {
+    "id": "S016",
+    "url": "https://higgsfield.ai/speak",
+    "status": "200",
+    "checked": "2026-12-13T17:21:23",
+    "sha256": "21850659a7f3bb0ac99446212f3e43422a9cd217d61b1ffb775d729dda375e8d",
+    "final": "https://higgsfield.ai/speak"
+  },
+  "H8": {
+    "id": "S017",
+    "url": "https://higgsfield.ai/lipsync-studio",
+    "status": "200",
+    "checked": "2026-12-13T17:22:10",
+    "sha256": "1983f414a394a0288e6d280a58b7a9df8387cb61494edc7400b79688b2eca713",
+    "final": "https://higgsfield.ai/lipsync-studio"
+  },
+  "H29": {
+    "id": "S018",
+    "url": "https://higgsfield.ai/ai-talking-avatar",
+    "status": "200",
+    "checked": "2026-12-13T17:23:30",
+    "sha256": "09cfa92a44d1ea89cb240da0beaa26b6365d6e27638e9f028c404246a237b019",
+    "final": "https://higgsfield.ai/ai-talking-avatar"
+  },
+  "H34": {
+    "id": "S019",
+    "url": "https://higgsfield.ai/blog/talking-ai-avatar-inside-claude",
+    "status": "200",
+    "checked": "2026-12-13T17:23:32",
+    "sha256": "f62bf7cf54acd7328db6d9d3a9118a913b0eddfd8cbd1d8fdc37d392c01e44ff",
+    "final": "https://higgsfield.ai/blog/talking-ai-avatar-inside-claude"
+  },
+  "H33": {
+    "id": "S020",
+    "url": "https://higgsfield.ai/camera-controls",
+    "status": "200",
+    "checked": "2026-12-13T17:23:32",
+    "sha256": "4c69b3970dee7445f8927ca6cd92ac24bffd257d66ab627f12b6d60744db5f4c",
+    "final": "https://higgsfield.ai/camera-controls"
+  },
+  "H67": {
+    "id": "S021",
+    "url": "https://higgsfield.ai/blog/cinema-studio-4-0",
+    "status": "200",
+    "checked": "2026-12-13T17:29:18",
+    "sha256": "b57e5a90e251f48af1d750c2196ea6d89d997cff16099666a712936c840f169c",
+    "final": "https://higgsfield.ai/blog/cinema-studio-4-0"
+  },
+  "H17": {
+    "id": "S022",
+    "url": "https://higgsfield.ai/kling-4-0-intro",
+    "status": "200",
+    "checked": "2026-12-13T17:22:12",
+    "sha256": "706bb376e90315abe7ae107ced95398271b030c619db420d57fd6e28522570d7",
+    "final": "https://higgsfield.ai/kling-4-0-intro"
+  },
+  "H12": {
+    "id": "S023",
+    "url": "https://open.higgsfield.ai/pricing",
+    "status": "200",
+    "checked": "2026-12-13T17:22:10",
+    "sha256": "bc8fe0edeb710676ca44be96b3e8f23534761909b1bde6f475df481e28796088",
+    "final": "https://open.higgsfield.ai/pricing"
+  },
+  "Ffm": {
+    "id": "S024",
+    "url": "https://ffmpeg.org/ffprobe.html",
+    "status": "200",
+    "checked": "2026-12-13T17:27:06",
+    "sha256": "8c1723ff8319440618100863aaf016e75d6cd306809fd85890097f32b41fefd3",
+    "final": "https://ffmpeg.org/ffprobe.html"
+  },
+  "MIX": {
+    "id": "S025",
+    "url": "https://ffmpeg.org/ffmpeg-filters.html",
+    "status": "200",
+    "checked": "2026-12-13T17:25:13",
+    "sha256": "3bfadc2c66fbd87fbdcbe94cbd836c7eb54064c65fcc496bfb6de1cd1909ea8a",
+    "final": "https://ffmpeg.org/ffmpeg-filters.html"
+  },
+  "Demo1": {
+    "id": "S026",
+    "url": "https://a.storyblok.com/f/291136904311624/31bcce0084/ai-podcast-community-3.mp4",
+    "status": "200",
+    "checked": "2026-12-13T17:25:08",
+    "sha256": "c17d8c325be69234c41aab3136ae1dfec6ab481d35efba7299c15aaab79c1c89",
+    "final": "https://a.storyblok.com/f/291136904311624/31bcce0084/ai-podcast-community-3.mp4"
+  },
+  "Demo2": {
+    "id": "S027",
+    "url": "https://d1xarpci4ikg0w.cloudfront.net/97135e11-f515-47ae-a7e8-dade01dfed15.mp4",
+    "status": "200",
+    "checked": "2026-12-13T17:25:10",
+    "sha256": "ca46a988354dde2243bb6607e55548fad2efe1b635a0f8680ca1854a62b1b6f2",
+    "final": "https://d1xarpci4ikg0w.cloudfront.net/97135e11-f515-47ae-a7e8-dade01dfed15.mp4"
+  },
+  "H26": {
+    "id": "S028",
+    "url": "https://higgsfield.ai/creator-hub/help-center/troubleshooting/generation-is-stuck-or-failed",
+    "status": "200",
+    "checked": "2026-12-13T17:23:28",
+    "sha256": "7b5b9d2dc0343c2aac3532198d33f7dcc7cb5e670b6f85cc503f65c18163f481",
+    "final": "https://higgsfield.ai/creator-hub/help-center/troubleshooting/generation-is-stuck-or-failed"
+  },
+  "H6": {
+    "id": "S029",
+    "url": "https://higgsfield.ai/terms-of-use-agreement",
+    "status": "200",
+    "checked": "2026-12-13T17:22:09",
+    "sha256": "7810bc3ab888c0d8278e006c385d892e17660bdc35c7da0d44d2d23fffdd6278",
+    "final": "https://higgsfield.ai/terms-of-use-agreement"
+  },
+  "H3": {
+    "id": "S030",
+    "url": "https://higgsfield.ai/pricing",
+    "status": "200",
+    "checked": "2026-12-13T17:21:25",
+    "sha256": "3c70235b15dbfd9a56d9771d5a53ffab81a99a5766d5978d1e3de1299b7f72ff",
+    "final": "https://higgsfield.ai/pricing"
+  },
+  "H20": {
+    "id": "S031",
+    "url": "https://higgsfield.ai/creator-hub/help-center/credits/how-credits-work",
+    "status": "200",
+    "checked": "2026-12-13T17:23:27",
+    "sha256": "bc684b3b548c670db17fce5a2beb9f01ceef65ffbb2e1b63f3a5276c4fb04a50",
+    "final": "https://higgsfield.ai/creator-hub/help-center/credits/how-credits-work"
+  },
+  "H35": {
+    "id": "S032",
+    "url": "https://higgsfield.ai/creator-hub/help-center/credits/how-credit-packs-work",
+    "status": "200",
+    "checked": "2026-12-13T17:23:32",
+    "sha256": "4219848851533fa25c9c4a0b815dd3492dbb46d7febfc922771bdeeb4259af63",
+    "final": "https://higgsfield.ai/creator-hub/help-center/credits/how-credit-packs-work"
+  },
+  "H7": {
+    "id": "S033",
+    "url": "https://higgsfield.ai/mcp",
+    "status": "200",
+    "checked": "2026-12-13T17:22:10",
+    "sha256": "022e9a1a67a1c9e13aae20934b8c5f31d3075dd873ac7b9751a11cc0b0f369b7",
+    "final": "https://higgsfield.ai/mcp"
+  },
+  "H13": {
+    "id": "S034",
+    "url": "https://docs.higgsfield.ai/docs/concepts/billing-and-retention",
+    "status": "200",
+    "checked": "2026-12-13T17:22:10",
+    "sha256": "5fdd9d414b931d5ba843a65cb5843400ca946e6649eb539dee01573b0bf68512",
+    "final": "https://docs.higgsfield.ai/docs/concepts/billing-and-retention"
+  },
+  "H59": {
+    "id": "S035",
+    "url": "https://docs.higgsfield.ai/docs/help/faq",
+    "status": "200",
+    "checked": "2026-12-13T17:28:01",
+    "sha256": "43e6475b2fab60702a7c86b59ea0cb8a988399d50cf90d3e3c07cecb037693dc",
+    "final": "https://docs.higgsfield.ai/docs/help/faq"
+  },
+  "H61": {
+    "id": "S036",
+    "url": "https://docs.higgsfield.ai/docs/how-to/sdk",
+    "status": "200",
+    "checked": "2026-12-13T17:29:09",
+    "sha256": "11c6190111e1fe2b076bdb7e8f333a9e00590449663a00a5e82b15aec37e5c84",
+    "final": "https://docs.higgsfield.ai/docs/how-to/sdk"
+  },
+  "H57": {
+    "id": "S037",
+    "url": "https://docs.higgsfield.ai/docs/concepts/requests",
+    "status": "200",
+    "checked": "2026-12-13T17:28:01",
+    "sha256": "fc6ddaa1c5d71f060146d057fc429106ad0b2257392bf412d29a586e3051d288",
+    "final": "https://docs.higgsfield.ai/docs/concepts/requests"
+  },
+  "H58": {
+    "id": "S038",
+    "url": "https://docs.higgsfield.ai/docs/concepts/idempotency",
+    "status": "200",
+    "checked": "2026-12-13T17:28:01",
+    "sha256": "e3b59d188ac99114477823558f9a7279efa8ee6b84faa0a718f1e4e8e3223b97",
+    "final": "https://docs.higgsfield.ai/docs/concepts/idempotency"
+  },
+  "H62": {
+    "id": "S039",
+    "url": "https://docs.higgsfield.ai/docs/concepts/rate-limits",
+    "status": "200",
+    "checked": "2026-12-13T17:29:09",
+    "sha256": "201568f9b59f41ce1be55c2d6580cfc09b9cdf7cf4d8615eb93f1256c28724c4",
+    "final": "https://docs.higgsfield.ai/docs/concepts/rate-limits"
+  },
+  "H27": {
+    "id": "S040",
+    "url": "https://higgsfield.ai/creator-hub/help-center/account/who-owns-my-generations-and-can-i-use-them-commercially",
+    "status": "200",
+    "checked": "2026-12-13T17:23:29",
+    "sha256": "4811a0f99b57926e5d60e4ac2d9d6a5d566de406565e16b4b91e5f93b689e49e",
+    "final": "https://higgsfield.ai/creator-hub/help-center/account/who-owns-my-generations-and-can-i-use-them-commercially"
+  },
+  "H22": {
+    "id": "S041",
+    "url": "https://higgsfield.ai/creator-hub/help-center/credits/watermark-and-how-to-remove",
+    "status": "200",
+    "checked": "2026-12-13T17:23:28",
+    "sha256": "2aa9536f9017bc34cf145d87ddf328fc8e0248b33bbed331c527c1503e8ac56f",
+    "final": "https://higgsfield.ai/creator-hub/help-center/credits/watermark-and-how-to-remove"
+  },
+  "H18": {
+    "id": "S042",
+    "url": "https://higgsfield.ai/privacy-policy",
+    "status": "200",
+    "checked": "2026-12-13T17:22:12",
+    "sha256": "5a77f00c15f45c48aeb195da74b8be7a555c46a96e90916db1d819b6ece48e2f",
+    "final": "https://higgsfield.ai/privacy-policy"
+  },
+  "Veo": {
+    "id": "S043",
+    "url": "https://ai.google.dev/gemini-api/docs/video",
+    "status": "200",
+    "checked": "2026-12-13T17:22:19",
+    "sha256": "5fae0b346c572c3592f1c273095fc90a2080a11bb5038212e5d737c536a39fb6",
+    "final": "https://aistudio.google.com/docs/video"
+  },
+  "VC": {
+    "id": "S044",
+    "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/models/veo/3-1-generate",
+    "status": "200",
+    "checked": "2026-12-13T17:23:34",
+    "sha256": "de0fbd680dc26ec05d00af7b2a5fa34302c1d73a5fb7b5dba1d9cfeb0aa62b04",
+    "final": "https://docs.cloud.google.com/gemini/platform/models/veo/3-1-generate"
+  },
+  "GUA": {
+    "id": "S045",
+    "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+    "status": "200",
+    "checked": "2026-12-13T17:28:05",
+    "sha256": "a13846e06f8523c52dcc07b50d454cd867b59c3ad228b7521a0370d80fcd1c58",
+    "final": "https://cloud.google.com/model-garden/pricing"
+  },
+  "OA2": {
+    "id": "S046",
+    "url": "https://help.openai.com/en/articles/20001152-sora-discontinuation-what-you-need-to-know",
+    "status": "200",
+    "checked": "2026-12-13T17:23:33",
+    "sha256": "0b94eafdcf2d089dc72693d64452d97c568ef9612e3482c9827d10a2268a2ada",
+    "final": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation"
+  },
+  "OA": {
+    "id": "S047",
+    "url": "https://developers.openai.com/api/docs/deprecations/",
+    "status": "200",
+    "checked": "2026-12-13T17:22:19",
+    "sha256": "889e79e34d5e760cd609612a92bac54356a82c0ee4a52b0dd6cae19f483fab7f",
+    "final": "https://developers.openai.com/api/docs/deprecations"
+  },
+  "Rt": {
+    "id": "S048",
+    "url": "https://runwayml.com/terms-of-use",
+    "status": "200",
+    "checked": "2026-12-13T17:22:21",
+    "sha256": "138d24d75de93e58858f5e5076dfcc259be3add1bc1e8d4becaa27e4127e05a2",
+    "final": "https://runway.com/terms-of-use"
+  },
+  "RAttr": {
+    "id": "S049",
+    "url": "https://docs.dev.runwayml.com/usage/attribution.md",
+    "status": "200",
+    "checked": "2026-12-13T17:58:27",
+    "sha256": "0b7d88ccd33684aeb858df33f1e59ad1eda62207ccca3a7ae9808485ae0f98a5",
+    "final": "https://docs.dev.runwayml.com/usage/attribution.md"
+  },
+  "RW": {
+    "id": "S050",
+    "url": "https://docs.dev.runwayml.com/guides/pricing/",
+    "status": "200",
+    "checked": "2026-12-13T17:22:20",
+    "sha256": "f394b253da14486082e3bb8ddde2bc8c9a7ee23ee472403aff59c68e70feed9d",
+    "final": "https://docs.dev.runwayml.com/guides/pricing/"
+  },
+  "RWD1": {
+    "id": "S051",
+    "url": "https://docs.dev.runwayml.com/guides/models.md",
+    "status": "200",
+    "checked": "2026-12-13T17:29:13",
+    "sha256": "d9fc8f59697cd3ac393aa5712fb1e316e32d7513593e4732a9147a9c3c409ff5",
+    "final": "https://docs.dev.runwayml.com/guides/models.md"
+  },
+  "RWref": {
+    "id": "S052",
+    "url": "https://docs.dev.runwayml.com/api.md",
+    "status": "200",
+    "checked": "2026-12-13T17:46:11",
+    "sha256": "73f0a2c583245fa55376109426b6a05fd8ebd1fd9b481081423fa8055865e259",
+    "final": "https://docs.dev.runwayml.com/api.md"
+  },
+  "KG": {
+    "id": "S053",
+    "url": "https://klingai.com/global/",
+    "status": "200",
+    "checked": "2026-12-13T17:22:21",
+    "sha256": "83d7b45b3e9c97a7e2eeb1e87b2117e958df084b4395ec8bbc9bb7b58fc4cb24",
+    "final": "https://kling.ai/"
+  },
+  "SD1": {
+    "id": "S054",
+    "url": "https://seed.bytedance.com/en/seedance2_5",
+    "status": "200",
+    "checked": "2026-12-13T17:27:05",
+    "sha256": "93ad2e50e6031f6d0c4b02da733fa30eca825a3c8b35f84aa60a26929a4f4a64",
+    "final": "https://seed.bytedance.com/en/seedance2_5"
+  },
+  "H32": {
+    "id": "S055",
+    "url": "https://higgsfield.ai/blog/seedance-2-5-pricing-2026",
+    "status": "200",
+    "checked": "2026-12-13T17:23:30",
+    "sha256": "5dd710993f09358088dd2a368f263d096f8d3f1feb67172c1e43bdf5f25e8242",
+    "final": "https://higgsfield.ai/blog/seedance-2-5-pricing-2026"
+  },
+  "LA": {
+    "id": "S056",
+    "url": "https://docs.lumalabs.ai/docs/video-generation",
+    "status": "200",
+    "checked": "2026-12-13T17:22:22",
+    "sha256": "4deb9ac45e42783f75308452ae168f3b504ed1a21cfeee356982e07bcacc9472",
+    "final": "https://docs.lumalabs.ai/docs/video-generation"
+  },
+  "LM": {
+    "id": "S057",
+    "url": "https://lumalabs.ai/pricing",
+    "status": "200",
+    "checked": "2026-12-13T17:22:21",
+    "sha256": "4bd44d77e2a08180f2c5e3c98e1b0e35a9ccdc902771be52d7cc47179c5f4cb8",
+    "final": "https://lumalabs.ai/pricing"
+  },
+  "PK": {
+    "id": "S058",
+    "url": "https://pika.art/pricing",
+    "status": "200",
+    "checked": "2026-12-13T17:22:22",
+    "sha256": "59a154fba736575f5ce4def3b925abb31151f7516a60f660512909e8b9b43dba",
+    "final": "https://pika.art/pricing"
+  },
+  "Pf": {
+    "id": "S059",
+    "url": "https://pika.art/faq",
+    "status": "200",
+    "checked": "2026-12-13T17:22:22",
+    "sha256": "d2ec409a2b7d2be012b33fb566c2c7adfda68fd813af41edd69010534d2ce89d",
+    "final": "https://pika.art/faq"
+  },
+  "Mini": {
+    "id": "S060",
+    "url": "https://platform.minimax.io/docs/pricing/overview.md",
+    "status": "200",
+    "checked": "2026-12-13T17:25:09",
+    "sha256": "35807cce8b483f74e0c09ce323c56a0e90435fa164893eeeb29ce9d04649592d",
+    "final": "https://platform.minimax.io/docs/pricing/overview.md"
+  },
+  "MinV": {
+    "id": "S061",
+    "url": "https://platform.minimax.io/docs/api-reference/video-generation-i2v.md",
+    "status": "200",
+    "checked": "2026-12-13T17:28:02",
+    "sha256": "9db32c0f42ea058aa3388f17b07c1618f925cb07f01bfc6893007e7d47a19ef0",
+    "final": "https://platform.minimax.io/docs/api-reference/video-generation-i2v.md"
+  },
+  "HL": {
+    "id": "S062",
+    "url": "https://hailuoai.video/",
+    "status": "200",
+    "checked": "2026-12-13T17:22:24",
+    "sha256": "80cea319ff48a0c0f7b11fc9dec1695fe1295baa6ba6ce0536867d34818fa98b",
+    "final": "https://hailuoai.video/"
+  },
+  "Hey": {
+    "id": "S063",
+    "url": "https://www.heygen.com/pricing",
+    "status": "200",
+    "checked": "2026-12-13T17:22:23",
+    "sha256": "eff6a72e6343d11cf81fea059d9d327e81a8ead4c192aa118e5a14df45256cef",
+    "final": "https://www.heygen.com/pricing"
+  },
+  "HG1": {
+    "id": "S064",
+    "url": "https://developers.heygen.com/docs/image-to-video.md",
+    "status": "200",
+    "checked": "2026-12-13T17:25:09",
+    "sha256": "a1a09a1ac40e878259ea7abafe450dcb732dddb712a9f0ac23686a898447b8ea",
+    "final": "https://developers.heygen.com/docs/image-to-video.md"
+  },
+  "Hello": {
+    "id": "S065",
+    "url": "https://www.heygen.com/terms",
+    "status": "200",
+    "checked": "2026-12-13T17:27:04",
+    "sha256": "3027dd7dfd457b958ca839c367c652ccc8bfcd4ad0ca5cdea62569cfe5a592d7",
+    "final": "https://www.heygen.com/terms"
+  },
+  "Syn": {
+    "id": "S066",
+    "url": "https://www.synthesia.io/pricing",
+    "status": "200",
+    "checked": "2026-12-13T17:22:24",
+    "sha256": "d7b793829c6053f16ef4f586cd9a6cf98522ec13cffdd906e642d216919055fd",
+    "final": "https://www.synthesia.io/pricing"
+  },
+  "SynLL": {
+    "id": "S067",
+    "url": "https://docs.synthesia.io/docs/supported-languages.md",
+    "status": "200",
+    "checked": "2026-12-13T17:27:04",
+    "sha256": "376027674c4ce20ac5251b63818358e488b19ca6cfc9e52243ecec633e062753",
+    "final": "https://docs.synthesia.io/docs/supported-languages.md"
+  },
+  "SynD": {
+    "id": "S068",
+    "url": "https://docs.synthesia.io/llms.txt",
+    "status": "200",
+    "checked": "2026-12-13T17:23:35",
+    "sha256": "434eb80e8b3a2e419c0f09d8a717397d83a66b38d510b928533758b709d179a2",
+    "final": "https://docs.synthesia.io/llms.txt"
+  },
+  "SYLH": {
+    "id": "S069",
+    "url": "https://www.synthesia.io/legal",
+    "status": "200",
+    "checked": "2026-12-13T17:34:47",
+    "sha256": "7058f46022c809b30728eba346ef0c60c24d73e8cf9e38d9b83905e7d158ec95",
+    "final": "https://www.synthesia.io/legal"
+  },
+  "Hed": {
+    "id": "S070",
+    "url": "https://www.hedra.com/pricing",
+    "status": "200",
+    "checked": "2026-12-13T17:22:25",
+    "sha256": "2886e43aca3959376567fb6a750c029f664394d581b182a0b05bd49f835be740",
+    "final": "https://www.hedra.com/pricing"
+  },
+  "Hed1": {
+    "id": "S071",
+    "url": "https://www.hedra.com/docs/api-reference/v3/run-a-model/run-omnihuman-15-omnihuman-15.md",
+    "status": "200",
+    "checked": "2026-12-13T17:27:03",
+    "sha256": "413fd3a368660549303d8c7d255d209e14e93f1e0128321a345032f7ff31348f",
+    "final": "https://www.hedra.com/docs/api-reference/v3/run-a-model/run-omnihuman-15-omnihuman-15.md"
+  },
+  "Hed2": {
+    "id": "S072",
+    "url": "https://www.hedra.com/docs/pages/developer/v3/billing.md",
+    "status": "200",
+    "checked": "2026-12-13T17:27:03",
+    "sha256": "c770f5e06b5225df417c3633fd73555ddc7d2b4e1f5e6243a6a33f4a8f55326d",
+    "final": "https://www.hedra.com/docs/pages/developer/v3/billing.md"
+  },
+  "Cap": {
+    "id": "S073",
+    "url": "https://www.captions.ai/pricing",
+    "status": "200",
+    "checked": "2026-12-13T17:22:25",
+    "sha256": "52f0f713e915e32ffed2a90b8614caf9ce4e773783d33335a09195cf7e4eb959",
+    "final": "https://captions.ai/pricing"
+  },
+  "Mir": {
+    "id": "S074",
+    "url": "https://mirage.app/",
+    "status": "200",
+    "checked": "2026-12-13T17:22:25",
+    "sha256": "c688d4f0c67db83cbbfd3898ea893adb5940519ed9012608858e9da50ac11c42",
+    "final": "https://mirage.app/"
+  },
+  "CaT": {
+    "id": "S075",
+    "url": "https://mirage.app/legal/captions-terms",
+    "status": "200",
+    "checked": "2026-12-13T17:34:47",
+    "sha256": "d864db9ae1aa5ca31bc7e8162bac8b4b52d9113dd7672e0c6cf22e4ccc33d923",
+    "final": "https://mirage.app/legal/captions-terms"
+  },
+  "SYs": {
+    "id": "S076",
+    "url": "https://sync.so/docs/developer-guides/speaker-selection.md",
+    "status": "200",
+    "checked": "2026-12-13T17:27:02",
+    "sha256": "2f85b3dbd3796d907cabd24bbc3c1bbe9435893448d7ce9582d87c02f9f6bfc6",
+    "final": "https://sync.so/docs/developer-guides/speaker-selection.md"
+  },
+  "SYg": {
+    "id": "S077",
+    "url": "https://sync.so/docs/product/generation-times.md",
+    "status": "200",
+    "checked": "2026-12-13T17:27:02",
+    "sha256": "e47c1e2dd145d43370f8825ac823f047de76542a704b5c7c5f92396d8325dcf8",
+    "final": "https://sync.so/docs/product/generation-times.md"
+  },
+  "SYb": {
+    "id": "S078",
+    "url": "https://sync.so/docs/product/billing.md",
+    "status": "200",
+    "checked": "2026-12-13T17:27:02",
+    "sha256": "5f57db6aebfcc0920293eb1e7206976ee7576fad1a205fa75ea9f75e84531ae2",
+    "final": "https://sync.so/docs/product/billing.md"
+  },
+  "SYt": {
+    "id": "S079",
+    "url": "https://sync.so/docs/free-trial.md",
+    "status": "200",
+    "checked": "2026-12-13T17:25:10",
+    "sha256": "85ad2a520da03161a72e99a5da90da050531d8a90a49ce09d8a8264d4caa6935",
+    "final": "https://sync.so/docs/free-trial.md"
+  },
+  "SYaT": {
+    "id": "S080",
+    "url": "https://sync.so/terms",
+    "status": "200",
+    "checked": "2026-12-13T17:27:02",
+    "sha256": "e7bc754fc5951b371d389d64f2b6b17c0040722e56d2830d832a4994886ca527",
+    "final": "https://sync.so/terms"
+  },
+  "EL": {
+    "id": "S081",
+    "url": "https://elevenlabs.io/pricing/api",
+    "status": "200",
+    "checked": "2026-12-13T17:22:26",
+    "sha256": "d025f6f9b5bf2c4af851cdd4621f8457d83e9bc6584f753bc6f297334569962d",
+    "final": "https://geo-restriction.elevenlabs.io/"
+  },
+  "ELD": {
+    "id": "S082",
+    "url": "https://raw.githubusercontent.com/elevenlabs/elevenlabs-python/main/src/elevenlabs/text_to_dialogue/client.py",
+    "status": "200",
+    "checked": "2026-12-13T17:23:35",
+    "sha256": "44c71eaddbd163ec13ade486a792546e5589b1b545e618b1d9eff838c8bddb02",
+    "final": "https://raw.githubusercontent.com/elevenlabs/elevenlabs-python/main/src/elevenlabs/text_to_dialogue/client.py"
+  },
+  "MTTS": {
+    "id": "S083",
+    "url": "https://platform.minimax.io/docs/api-reference/speech-t2a-http.md",
+    "status": "200",
+    "checked": "2026-12-13T17:28:02",
+    "sha256": "138e4e36d613c3e804d7b5e579fd59e8c05a65065247ed03cf02f1fa5ce2b79e",
+    "final": "https://platform.minimax.io/docs/api-reference/speech-t2a-http.md"
+  },
+  "LITE": {
+    "id": "S084",
+    "url": "https://docs.liveavatar.com/docs/lite-mode/overview.md",
+    "status": "200",
+    "checked": "2026-12-13T17:23:33",
+    "sha256": "595164710c58ed7ff8b25a1ac54943d057ff651407085a0f6cf36018750a6e43",
+    "final": "https://docs.liveavatar.com/docs/lite-mode/overview.md"
+  },
+  "LA1": {
+    "id": "S085",
+    "url": "https://docs.liveavatar.com/docs/faq/credits.md",
+    "status": "200",
+    "checked": "2026-12-13T17:25:08",
+    "sha256": "fea56e29186609f716f65c191f2c74141f625e3db81c4c3665e56f609facc1a0",
+    "final": "https://docs.liveavatar.com/docs/faq/credits.md"
+  },
+  "LA2": {
+    "id": "S086",
+    "url": "https://docs.liveavatar.com/docs/sandbox-mode.md",
+    "status": "200",
+    "checked": "2026-12-13T17:25:08",
+    "sha256": "02524e33e2535d2a798a974e658ac82a6b5d7fdf51c9c915f615ca7bac9ee8c4",
+    "final": "https://docs.liveavatar.com/docs/sandbox-mode.md"
+  },
+  "LG": {
+    "id": "S087",
+    "url": "https://docs.liveavatar.com/docs/lite-mode/events.md",
+    "status": "200",
+    "checked": "2026-12-13T17:28:04",
+    "sha256": "02b957a3cffacd28b6121b6b959014767278336f479e004cf4195774e89a405a",
+    "final": "https://docs.liveavatar.com/docs/lite-mode/events.md"
+  },
+  "LAV": {
+    "id": "S088",
+    "url": "https://www.liveavatar.com/",
+    "status": "200",
+    "checked": "2026-12-13T17:23:33",
+    "sha256": "2666af209e81a5fa4d7b9675c10c5efdf78a3f274e0b642979aa7f39b71e78b0",
+    "final": "https://www.liveavatar.com/"
+  },
+  "Tav": {
+    "id": "S089",
+    "url": "https://www.tavus.io/pricing",
+    "status": "200",
+    "checked": "2026-12-13T17:22:24",
+    "sha256": "3212950f712df9963ec041ced5341643764e08950058fccc729454b1ce3a1f17",
+    "final": "https://www.tavus.io/pricing"
+  },
+  "TP": {
+    "id": "S090",
+    "url": "https://docs.tavus.io/sections/conversational-video-interface/quickstart/pipeline-modes.md",
+    "status": "200",
+    "checked": "2026-12-13T17:25:09",
+    "sha256": "35284148480b230df96c143e8165941aa6fa5db7eca400192e0d4c08c5729d57",
+    "final": "https://docs.tavus.io/sections/conversational-video-interface/quickstart/pipeline-modes.md"
+  },
+  "TS": {
+    "id": "S091",
+    "url": "https://docs.tavus.io/sections/event-schemas/conversation-interrupt",
+    "status": "200",
+    "checked": "2026-12-13T17:25:09",
+    "sha256": "002a426bd1c62fc11c6df4d305b7a792a7b6aa27bf596474eab811b3042864ca",
+    "final": "https://docs.tavus.io/sections/event-schemas/conversation-interrupt"
+  },
+  "TavT": {
+    "id": "S092",
+    "url": "https://www.tavus.io/terms-of-service",
+    "status": "200",
+    "checked": "2026-12-13T17:27:02",
+    "sha256": "41189f434b64c71bddeb9efb756152e0a6859dda5ec80ee4c0d2f3145917889a",
+    "final": "https://www.tavus.io/terms-of-service"
+  },
+  "D2": {
+    "id": "S093",
+    "url": "https://docs.d-id.com/docs/echo-sessions-quickstart.md",
+    "status": "200",
+    "checked": "2026-12-13T17:23:35",
+    "sha256": "e36727d3f7c6cc2c7394413bb87d9206c797e8544fb4a6b6fa5300edee908c49",
+    "final": "https://docs.d-id.com/docs/echo-sessions-quickstart.md"
+  },
+  "Dpr": {
+    "id": "S094",
+    "url": "https://www.d-id.com/pricing/api/",
+    "status": "200",
+    "checked": "2026-12-13T17:27:03",
+    "sha256": "01fe9d0675dc8de18b0009279790a832c186daf4d312816b0a6216f9b71588a8",
+    "final": "https://www.d-id.com/pricing/api/"
+  },
+  "Ddoc": {
+    "id": "S095",
+    "url": "https://docs.d-id.com/llms.txt",
+    "status": "200",
+    "checked": "2026-12-13T17:22:24",
+    "sha256": "8fbb74b6afc3d56d85faafc01cdc0142702c80f88c458fa1a39ecc7c28ea7987",
+    "final": "https://docs.d-id.com/llms.txt"
+  },
+  "SI1": {
+    "id": "S096",
+    "url": "https://docs.simli.com/api-reference/javascript.md",
+    "status": "200",
+    "checked": "2026-12-13T17:25:08",
+    "sha256": "31f157f53f4ad85380bd74b61a074828e6012a2e349eea4b113049fa519f45ea",
+    "final": "https://docs.simli.com/api-reference/javascript.md"
+  },
+  "SI5": {
+    "id": "S097",
+    "url": "https://docs.simli.com/api-reference/trinity-2.md",
+    "status": "200",
+    "checked": "2026-12-13T17:25:08",
+    "sha256": "5d6887d63b8edef950b12f827b31abf42a63e3f563973ab6ea0bd30bea1d02b9",
+    "final": "https://docs.simli.com/api-reference/trinity-2.md"
+  },
+  "SI2": {
+    "id": "S098",
+    "url": "https://docs.simli.com/api-reference/javascript/trinity-2.md",
+    "status": "200",
+    "checked": "2026-12-13T17:25:08",
+    "sha256": "2302d7f16dbfa344cfd8e5ae2ad5d8b54b64713101166250053b548fc1425191",
+    "final": "https://docs.simli.com/api-reference/javascript/trinity-2.md"
+  },
+  "SI3": {
+    "id": "S099",
+    "url": "https://docs.simli.com/api-reference/trinity-2/backgrounds.md",
+    "status": "200",
+    "checked": "2026-12-13T17:25:08",
+    "sha256": "093af720c0e4881a27be2cc04c4ca5bfd5f9bfd4bbffe1ed48222d32d65023c0",
+    "final": "https://docs.simli.com/api-reference/trinity-2/backgrounds.md"
+  },
+  "Sim": {
+    "id": "S100",
+    "url": "https://www.simli.com/pricing",
+    "status": "200",
+    "checked": "2026-12-13T17:22:26",
+    "sha256": "67d6355e97fd6fa658bbb821a769f0677bd2aceeca32262270eeb0b8f5106477",
+    "final": "https://www.simli.com/pricing"
+  },
+  "SIMT": {
+    "id": "S101",
+    "url": "https://www.simli.com/legal/terms-of-service",
+    "status": "200",
+    "checked": "2026-12-13T17:27:02",
+    "sha256": "a2f6fb8b5f4b3caff0ec1590a1befa4c9f286f2b70446d1cf7b3116e92f73907",
+    "final": "https://www.simli.com/legal/terms-of-service"
+  },
+  "An": {
+    "id": "S102",
+    "url": "https://www.anam.ai/pricing",
+    "status": "200",
+    "checked": "2026-12-13T17:22:27",
+    "sha256": "bafbc1336bc7f0371b8dbcf4b3e290277084baf53e06a2a40b263f40da8b6b57",
+    "final": "https://anam.ai/pricing"
+  },
+  "Anc": {
+    "id": "S103",
+    "url": "https://anam.ai/docs/javascript-sdk/examples/custom-tts.md",
+    "status": "200",
+    "checked": "2026-12-13T17:28:01",
+    "sha256": "a2744545659d5ae035efe67912b13326d8124bb150f532b95b3c94e47d553e13",
+    "final": "https://anam.ai/docs/javascript-sdk/examples/custom-tts.md"
+  },
+  "ANT": {
+    "id": "S104",
+    "url": "https://anam.ai/terms-of-service",
+    "status": "200",
+    "checked": "2026-12-13T17:34:47",
+    "sha256": "c281a547d98e3d8a9a507c2074a0511fae8f57ce75a61d81f7bc80d4cc842fdb",
+    "final": "https://anam.ai/terms-of-service"
+  },
+  "Bey": {
+    "id": "S105",
+    "url": "https://www.beyondpresence.ai/pricing",
+    "status": "200",
+    "checked": "2026-12-13T17:22:26",
+    "sha256": "755359ddff7ead2b4b04436005eb84ea7579c0e8faed01462bb1cba7ce85967b",
+    "final": "https://www.beyondpresence.ai/pricing"
+  },
+  "Ava": {
+    "id": "S106",
+    "url": "https://docs.bey.dev/llms.txt",
+    "status": "200",
+    "checked": "2026-12-13T17:27:05",
+    "sha256": "c9eb0028b99a82747a0b1a649820b35eaaeb7dadd0b91ba09fc7023c3f9b9cde",
+    "final": "https://docs.bey.dev/llms.txt"
+  },
+  "BEI": {
+    "id": "S107",
+    "url": "https://docs.bey.dev/concepts/avatars/custom.md",
+    "status": "200",
+    "checked": "2026-12-13T17:34:47",
+    "sha256": "950dafdcbeaff3a3205baef972a0572dccc6900cf8011fc3a0fa18ad16e88438",
+    "final": "https://docs.bey.dev/concepts/avatars/custom.md"
+  },
+  "ByT": {
+    "id": "S108",
+    "url": "https://www.beyondpresence.ai/terms-of-service",
+    "status": "200",
+    "checked": "2026-12-13T17:34:47",
+    "sha256": "6b77a1a4d330c9345945ce14de59f55865376aa913de43db23cd30de7c51aad8",
+    "final": "https://www.beyondpresence.ai/terms-of-service"
+  },
+  "RM1": {
+    "id": "S109",
+    "url": "https://docs.dev.runwayml.com/characters.md",
+    "status": "200",
+    "checked": "2026-12-13T17:28:00",
+    "sha256": "82ff3cc3411a55884c08cf46ad57c3776c21c6ddb92052611b151ab8bc4352ed",
+    "final": "https://docs.dev.runwayml.com/characters.md"
+  },
+  "RM2": {
+    "id": "S110",
+    "url": "https://docs.dev.runwayml.com/characters/livekit.md",
+    "status": "200",
+    "checked": "2026-12-13T17:28:00",
+    "sha256": "7fe223192eafe98a44aba09e9712e9cc78d96df6ce0402899337bf9da6e1bc78",
+    "final": "https://docs.dev.runwayml.com/characters/livekit.md"
+  },
+  "RM5": {
+    "id": "S111",
+    "url": "https://docs.dev.runwayml.com/characters/concepts.md",
+    "status": "200",
+    "checked": "2026-12-13T17:28:01",
+    "sha256": "8bd224c9ef43284c2f49de08b6ef97e932926b487d6e3d7c7b841b051879521f",
+    "final": "https://docs.dev.runwayml.com/characters/concepts.md"
+  },
+  "NLM": {
+    "id": "S112",
+    "url": "https://support.google.com/notebooklm/answer/16212820?hl=en",
+    "status": "200",
+    "checked": "2026-12-13T17:22:27",
+    "sha256": "5e7c860c6f3cd08c4d750cefe1578df07c443885941e6c7c6e9745cfcfb6df12",
+    "final": "https://support.google.com/gemininotebook/answer/16212820?hl=en"
+  },
+  "NLMv": {
+    "id": "S113",
+    "url": "https://support.google.com/notebooklm/answer/16454555?hl=en",
+    "status": "200",
+    "checked": "2026-12-13T17:25:14",
+    "sha256": "85f7ae1bb33941d87bfa8ed40fa71ec6f6d4469d005f17e3ce4024565c4c3d76",
+    "final": "https://support.google.com/gemininotebook/answer/16454555?hl=en"
+  },
+  "Pfy": {
+    "id": "S114",
+    "url": "https://raw.githubusercontent.com/souzatharsis/podcastfy/main/README.md",
+    "status": "200",
+    "checked": "2026-12-13T17:25:14",
+    "sha256": "5854bc96f5064e39015e87518457d74a81e50fa63cb2198b1f22b5636fac51c0",
+    "final": "https://raw.githubusercontent.com/souzatharsis/podcastfy/main/README.md"
+  },
+  "Wonder": {
+    "id": "S115",
+    "url": "https://www.wondercraft.ai/pricing",
+    "status": "200",
+    "checked": "2026-12-13T17:23:37",
+    "sha256": "3cfb851acedafdd38eabe9f1646e84101bea8413cf4ba87b0fb1519025d97998",
+    "final": "https://www.wondercraft.ai/pricing"
+  },
+  "LL1": {
+    "id": "S116",
+    "url": "https://raw.githubusercontent.com/lipku/LiveTalking/main/README-EN.md",
+    "status": "200",
+    "checked": "2026-12-13T17:28:01",
+    "sha256": "6eb1af9c899e92e54c8ada9f808cb18df468b0506b2d8b6ce74c7e3829d3ab78",
+    "final": "https://raw.githubusercontent.com/lipku/LiveTalking/main/README-EN.md"
+  },
+  "LLL": {
+    "id": "S117",
+    "url": "https://raw.githubusercontent.com/lipku/LiveTalking/main/LICENSE",
+    "status": "200",
+    "checked": "2026-12-13T17:27:07",
+    "sha256": "6b934ce628eac39c44f6401b52efc0884db51c937777f1122f0b56648813f0b6",
+    "final": "https://raw.githubusercontent.com/lipku/LiveTalking/main/LICENSE"
+  },
+  "Opt": {
+    "id": "S118",
+    "url": "https://raw.githubusercontent.com/Open-LLM-VTuber/Open-LLM-VTuber/main/README.md",
+    "status": "200",
+    "checked": "2026-12-13T17:27:05",
+    "sha256": "3b6cf6adbf7c49a00e89d99c0fdb582a316054f8bb44332f7c95800fdd674140",
+    "final": "https://raw.githubusercontent.com/Open-LLM-VTuber/Open-LLM-VTuber/main/README.md"
+  },
+  "OpenL": {
+    "id": "S119",
+    "url": "https://raw.githubusercontent.com/Open-LLM-VTuber/Open-LLM-VTuber/main/LICENSE",
+    "status": "200",
+    "checked": "2026-12-13T17:29:14",
+    "sha256": "c48a8498e88fbb1e6da5438f19e919e6eb926cd7d25372b2ed35ff92b2631bd1",
+    "final": "https://raw.githubusercontent.com/Open-LLM-VTuber/Open-LLM-VTuber/main/LICENSE"
+  },
+  "OMG": {
+    "id": "S120",
+    "url": "https://raw.githubusercontent.com/MeiGen-AI/MultiTalk/main/README.md",
+    "status": "200",
+    "checked": "2026-12-13T17:22:28",
+    "sha256": "905c2124eb24ff7f0ed6d6e1854e73d29f32cb9abeb6d09fbd97495f1476039e",
+    "final": "https://raw.githubusercontent.com/MeiGen-AI/MultiTalk/main/README.md"
+  },
+  "INF": {
+    "id": "S121",
+    "url": "https://raw.githubusercontent.com/MeiGen-AI/InfiniteTalk/main/README.md",
+    "status": "200",
+    "checked": "2026-12-13T17:27:09",
+    "sha256": "6abf3f3c2c3db3b3b61937186b085b36e63446750da22355f97b8225d9fc9696",
+    "final": "https://raw.githubusercontent.com/MeiGen-AI/InfiniteTalk/main/README.md"
+  },
+  "MP3": {
+    "id": "S122",
+    "url": "https://arxiv.org/abs/2505.22647",
+    "status": "200",
+    "checked": "2026-12-13T17:25:15",
+    "sha256": "8f9ddd576b399e6c716d59bf03312bebbdb3e5140db47aaf3de016a7280ad003",
+    "final": "https://arxiv.org/abs/2505.22647"
+  },
+  "FFl": {
+    "id": "S123",
+    "url": "https://ffmpeg.org/legal.html",
+    "status": "200",
+    "checked": "2026-12-13T17:29:16",
+    "sha256": "0c0f84b347baa5edb55ad594cb9b8dc3a6ae47b652131ff4533a16b3773e89df",
+    "final": "https://ffmpeg.org/legal.html"
+  },
+  "MO": {
+    "id": "S124",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/AnalyserNode",
+    "status": "200",
+    "checked": "2026-12-13T17:27:07",
+    "sha256": "233939ca36598e48d6fd69b335ab98945f7bc14d73e8bffb9c0dc9a1d8d63d53",
+    "final": "https://developer.mozilla.org/en-US/docs/Web/API/AnalyserNode"
+  },
+  "RH": {
+    "id": "S125",
+    "url": "https://raw.githubusercontent.com/DanielSWolf/rhubarb-lip-sync/master/README.adoc",
+    "status": "200",
+    "checked": "2026-12-13T17:22:27",
+    "sha256": "3c7dcb74008ca9eb96f5f258ca4f82e9a49ed9614d93f89bc98bd27ac3a22b43",
+    "final": "https://raw.githubusercontent.com/DanielSWolf/rhubarb-lip-sync/master/README.adoc"
+  },
+  "RHf": {
+    "id": "S126",
+    "url": "https://api.github.com/repos/DanielSWolf/rhubarb-lip-sync/releases/latest",
+    "status": "200",
+    "checked": "2026-12-13T17:28:19",
+    "sha256": "65da3b59e0345f36726009b9e5f6fe5014f7a783b70883591e862801cd055686",
+    "final": "https://api.github.com/repos/DanielSWolf/rhubarb-lip-sync/releases/latest"
+  },
+  "RHL": {
+    "id": "S127",
+    "url": "https://raw.githubusercontent.com/DanielSWolf/rhubarb-lip-sync/master/LICENSE.md",
+    "status": "200",
+    "checked": "2026-12-13T17:27:08",
+    "sha256": "c9a10d99959990ec6802c5e2d519fb23665affa7ba32abbdea5b251ee5f93af6",
+    "final": "https://raw.githubusercontent.com/DanielSWolf/rhubarb-lip-sync/master/LICENSE.md"
+  },
+  "Talk": {
+    "id": "S128",
+    "url": "https://raw.githubusercontent.com/met4citizen/HeadAudio/main/README.md",
+    "status": "200",
+    "checked": "2026-12-13T17:29:14",
+    "sha256": "74b37d661e0a04ed23d718176fe58e60bee603a743764db6122eada5350f546f",
+    "final": "https://raw.githubusercontent.com/met4citizen/HeadAudio/main/README.md"
+  },
+  "THI": {
+    "id": "S129",
+    "url": "https://raw.githubusercontent.com/met4citizen/HeadAudio/main/LICENSE",
+    "status": "200",
+    "checked": "2026-12-13T17:29:16",
+    "sha256": "d45d4192f4e7502846c6b01d743eddbff20b3752e4c350a88418f59e4587a60f",
+    "final": "https://raw.githubusercontent.com/met4citizen/HeadAudio/main/LICENSE"
+  },
+  "TH": {
+    "id": "S130",
+    "url": "https://raw.githubusercontent.com/met4citizen/TalkingHead/main/README.md",
+    "status": "200",
+    "checked": "2026-12-13T17:22:29",
+    "sha256": "89a03be67743b02e251da23ae4d948dd5422cd7f0bb7ee833354e469990d7681",
+    "final": "https://raw.githubusercontent.com/met4citizen/TalkingHead/main/README.md"
+  },
+  "THL": {
+    "id": "S131",
+    "url": "https://raw.githubusercontent.com/met4citizen/TalkingHead/main/LICENSE",
+    "status": "200",
+    "checked": "2026-12-13T17:27:08",
+    "sha256": "a168d1f90b70b313fb594ddb07e03c9dea08fe2a43df2b4f607db6920ce69cfa",
+    "final": "https://raw.githubusercontent.com/met4citizen/TalkingHead/main/LICENSE"
+  },
+  "CGD": {
+    "id": "S132",
+    "url": "https://docs.blender.org/manual/en/latest/animation/shape_keys/introduction.html",
+    "status": "200",
+    "checked": "2026-12-13T17:34:51",
+    "sha256": "d4ebdf8891799a419132801f5d3f792c593d2e3beac626c2811d02a248a295c9",
+    "final": "https://docs.blender.org/manual/en/latest/animation/shape_keys/introduction.html"
+  },
+  "CG1": {
+    "id": "S133",
+    "url": "https://docs.blender.org/manual/en/latest/render/cameras.html",
+    "status": "200",
+    "checked": "2026-12-13T17:28:04",
+    "sha256": "e9bcf0d8a9a8858acc76e001279d28037eb7eb5e599a7bf2dd8d0c55f1e0398e",
+    "final": "https://docs.blender.org/manual/en/latest/render/cameras.html"
+  },
+  "GH": {
+    "id": "S134",
+    "url": "https://raw.githubusercontent.com/pixiv/three-vrm/dev/README.md",
+    "status": "200",
+    "checked": "2026-12-13T17:23:43",
+    "sha256": "13d330dae87407ecc021dea354924cfe996feb6fd5e748e8251fd73b2cb14c00",
+    "final": "https://raw.githubusercontent.com/pixiv/three-vrm/dev/README.md"
+  },
+  "VKit": {
+    "id": "S135",
+    "url": "https://raw.githubusercontent.com/vrm-c/vrm-specification/master/specification/VRMC_vrm-1.0/expressions.md",
+    "status": "200",
+    "checked": "2026-12-13T17:29:14",
+    "sha256": "e1d27d4717de6625189d01abbe77c46550ac71d4f1caed7ed5dccad1a6ebd0c9",
+    "final": "https://raw.githubusercontent.com/vrm-c/vrm-specification/master/specification/VRMC_vrm-1.0/expressions.md"
+  },
+  "Wh": {
+    "id": "S136",
+    "url": "https://raw.githubusercontent.com/ggml-org/whisper.cpp/master/README.md",
+    "status": "200",
+    "checked": "2026-12-13T17:22:29",
+    "sha256": "bcfbdb9be1973009221c74a81c016f3707868ceb8cc0d931e49be9478e1600e6",
+    "final": "https://raw.githubusercontent.com/ggml-org/whisper.cpp/master/README.md"
+  },
+  "WF": {
+    "id": "S137",
+    "url": "https://raw.githubusercontent.com/ggml-org/whisper.cpp/master/LICENSE",
+    "status": "200",
+    "checked": "2026-12-13T17:27:07",
+    "sha256": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+    "final": "https://raw.githubusercontent.com/ggml-org/whisper.cpp/master/LICENSE"
+  },
+  "SL": {
+    "id": "S138",
+    "url": "https://raw.githubusercontent.com/snakers4/silero-models/master/README.md",
+    "status": "200",
+    "checked": "2026-12-13T17:25:14",
+    "sha256": "47171b462c8c1b2d2de681d659d47dfe3ad638518c823a1b6d113f004b08882e",
+    "final": "https://raw.githubusercontent.com/snakers4/silero-models/master/README.md"
+  },
+  "SCT": {
+    "id": "S139",
+    "url": "https://raw.githubusercontent.com/snakers4/silero-models/master/LICENSE",
+    "status": "200",
+    "checked": "2026-12-13T17:29:14",
+    "sha256": "1349a4b6148492b44f629e64eed676612e234fe9a839e4f3b277c1482c8849f1",
+    "final": "https://raw.githubusercontent.com/snakers4/silero-models/master/LICENSE"
+  },
+  "PipT": {
+    "id": "S140",
+    "url": "https://github.com/OHF-Voice/piper1-gpl",
+    "status": "200",
+    "checked": "2026-12-13T17:34:50",
+    "sha256": "652e29e4e32a28ddc3729e5321effd2d64e23521d507e084dee7d6d7f81441d6",
+    "final": "https://github.com/OHF-Voice/piper1-gpl"
+  },
+  "LP": {
+    "id": "S141",
+    "url": "https://raw.githubusercontent.com/KwaiVGI/LivePortrait/main/readme.md",
+    "status": "200",
+    "checked": "2026-12-13T17:22:27",
+    "sha256": "ba9144f3a57c4acdeae3e51cdaf379b41c32ffe27ec7ff4b279265995ad01878",
+    "final": "https://raw.githubusercontent.com/KwaiVGI/LivePortrait/main/readme.md"
+  },
+  "LPHF": {
+    "id": "S142",
+    "url": "https://huggingface.co/api/models/KwaiVGI/LivePortrait?blobs=true",
+    "status": "200",
+    "checked": "2026-12-13T17:23:38",
+    "sha256": "7ec7f2ea25a777ccb53faa9e2d0dae060993989a21a2e7d86b31941c904fffdf",
+    "final": "https://huggingface.co/api/models/KlingTeam/LivePortrait?blobs=true"
+  },
+  "LPlic": {
+    "id": "S143",
+    "url": "https://raw.githubusercontent.com/KwaiVGI/LivePortrait/main/LICENSE",
+    "status": "200",
+    "checked": "2026-12-13T17:23:37",
+    "sha256": "75fcad03ad21369e9eeb369b97b73fc0bba7f7f3243d0a661f968bd1478207bb",
+    "final": "https://raw.githubusercontent.com/KwaiVGI/LivePortrait/main/LICENSE"
+  },
+  "IF": {
+    "id": "S144",
+    "url": "https://raw.githubusercontent.com/deepinsight/insightface/master/README.md",
+    "status": "200",
+    "checked": "2026-12-13T17:45:14",
+    "sha256": "1846967d19f2b19845b967e14715c162881e7598360e23ab6646a47c88667758",
+    "final": "https://raw.githubusercontent.com/deepinsight/insightface/master/README.md"
+  },
+  "Wav": {
+    "id": "S145",
+    "url": "https://raw.githubusercontent.com/Rudrabha/Wav2Lip/master/README.md",
+    "status": "200",
+    "checked": "2026-12-13T17:22:27",
+    "sha256": "8019ca16cf27529731bebed3c2f542046d6db1797cf38042cd1d27f4793ecd34",
+    "final": "https://raw.githubusercontent.com/Rudrabha/Wav2Lip/master/README.md"
+  },
+  "WAVf": {
+    "id": "S146",
+    "url": "https://raw.githubusercontent.com/Rudrabha/Wav2Lip/master/inference.py",
+    "status": "200",
+    "checked": "2026-12-13T17:29:14",
+    "sha256": "99662bfce2fdaf17c1cff8e71977ba02cb80c684058cd114c4e0648b12059fc6",
+    "final": "https://raw.githubusercontent.com/Rudrabha/Wav2Lip/master/inference.py"
+  },
+  "Sad": {
+    "id": "S147",
+    "url": "https://raw.githubusercontent.com/OpenTalker/SadTalker/main/README.md",
+    "status": "200",
+    "checked": "2026-12-13T17:22:28",
+    "sha256": "ee4a7802cc7735fdc3077d8d6f75fcda7012e84fce714b1cb4603c13b2552d4c",
+    "final": "https://raw.githubusercontent.com/OpenTalker/SadTalker/main/README.md"
+  },
+  "STF": {
+    "id": "S148",
+    "url": "https://raw.githubusercontent.com/OpenTalker/SadTalker/main/inference.py",
+    "status": "200",
+    "checked": "2026-12-13T17:29:14",
+    "sha256": "2784b5fbf279d4c3edcf5cf91bec010c255d540250118366bb96ca87ca8a2ac4",
+    "final": "https://raw.githubusercontent.com/OpenTalker/SadTalker/main/inference.py"
+  },
+  "SadF": {
+    "id": "S149",
+    "url": "https://api.github.com/repos/OpenTalker/SadTalker/releases/tags/v0.0.2-rc",
+    "status": "200",
+    "checked": "2026-12-13T17:28:03",
+    "sha256": "48cf9482de7f71f2eadeb900b8cf6e1a8fd809cb599677bd55b3b5d1cb20539a",
+    "final": "https://api.github.com/repos/OpenTalker/SadTalker/releases/tags/v0.0.2-rc"
+  },
+  "STL": {
+    "id": "S150",
+    "url": "https://raw.githubusercontent.com/OpenTalker/SadTalker/main/LICENSE",
+    "status": "200",
+    "checked": "2026-12-13T17:27:07",
+    "sha256": "135be67b37905091ad24e9237bebec44b81791dbc8949d44e48ab99e78e301e8",
+    "final": "https://raw.githubusercontent.com/OpenTalker/SadTalker/main/LICENSE"
+  },
+  "MT": {
+    "id": "S151",
+    "url": "https://raw.githubusercontent.com/TMElyralab/MuseTalk/main/README.md",
+    "status": "200",
+    "checked": "2026-12-13T17:22:27",
+    "sha256": "da8346cedf6a15400cbed7aa5fa4db7e621818fc53c53a3eff52fefa8181fadb",
+    "final": "https://raw.githubusercontent.com/TMElyralab/MuseTalk/main/README.md"
+  },
+  "MTHF": {
+    "id": "S152",
+    "url": "https://huggingface.co/api/models/TMElyralab/MuseTalk?blobs=true",
+    "status": "200",
+    "checked": "2026-12-13T17:23:38",
+    "sha256": "b02bee6af12e408ad736a133dfef562032400b1193cb2edebbb86af1566e60e2",
+    "final": "https://huggingface.co/api/models/TMElyralab/MuseTalk?blobs=true"
+  },
+  "museLic": {
+    "id": "S153",
+    "url": "https://raw.githubusercontent.com/TMElyralab/MuseTalk/main/LICENSE",
+    "status": "200",
+    "checked": "2026-12-13T17:25:15",
+    "sha256": "b3cbfe5251275eee8273e17fe22cffda6d9b5e0913bea64fd3c3f0b338cfc227",
+    "final": "https://raw.githubusercontent.com/TMElyralab/MuseTalk/main/LICENSE"
+  },
+  "LS": {
+    "id": "S154",
+    "url": "https://raw.githubusercontent.com/bytedance/LatentSync/main/README.md",
+    "status": "200",
+    "checked": "2026-12-13T17:23:37",
+    "sha256": "f4efe6ac062511b5de6ff65db110aa3d755fef662277c3bb4dd16dbfa02362b1",
+    "final": "https://raw.githubusercontent.com/bytedance/LatentSync/main/README.md"
+  },
+  "ALM": {
+    "id": "S155",
+    "url": "https://raw.githubusercontent.com/bytedance/LatentSync/main/LICENSE",
+    "status": "200",
+    "checked": "2026-12-13T17:29:13",
+    "sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1",
+    "final": "https://raw.githubusercontent.com/bytedance/LatentSync/main/LICENSE"
+  },
+  "ComM": {
+    "id": "S156",
+    "url": "https://docs.comfy.org/installation/desktop/macos",
+    "status": "200",
+    "checked": "2026-12-13T17:29:15",
+    "sha256": "c242b528a3bfdac62a92fa574a0fcb18feb6f2658a7f2ff1569479e12be39a0d",
+    "final": "https://docs.comfy.org/installation/desktop/install#install-comfy-desktop-for-your-os"
+  },
+  "Com": {
+    "id": "S157",
+    "url": "https://raw.githubusercontent.com/Comfy-Org/ComfyUI/master/README.md",
+    "status": "200",
+    "checked": "2026-12-13T17:22:28",
+    "sha256": "a791fdb06b7fd88c40ebde3081029a00a1cdba7e92431c1c10c3a8a445fac232",
+    "final": "https://raw.githubusercontent.com/Comfy-Org/ComfyUI/master/README.md"
+  },
+  "CFL": {
+    "id": "S158",
+    "url": "https://raw.githubusercontent.com/Comfy-Org/ComfyUI/master/LICENSE",
+    "status": "200",
+    "checked": "2026-12-13T17:27:08",
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "final": "https://raw.githubusercontent.com/Comfy-Org/ComfyUI/master/LICENSE"
+  },
+  "MPS": {
+    "id": "S159",
+    "url": "https://developer.apple.com/metal/pytorch/",
+    "status": "200",
+    "checked": "2026-12-13T17:22:29",
+    "sha256": "44d70da54ac46968c68219c180afdc8a3797f814a37b20483e8b93f4f364af2c",
+    "final": "https://developer.apple.com/metal/pytorch/"
+  },
+  "mlx": {
+    "id": "S160",
+    "url": "https://raw.githubusercontent.com/ml-explore/mlx/main/README.md",
+    "status": "200",
+    "checked": "2026-12-13T17:22:28",
+    "sha256": "df7d58237b57e70595c5a19b72acb4053d28a47235033bd2cbfd66eea73e1c7d",
+    "final": "https://raw.githubusercontent.com/ml-explore/mlx/main/README.md"
+  },
+  "MLL": {
+    "id": "S161",
+    "url": "https://raw.githubusercontent.com/ml-explore/mlx/main/LICENSE",
+    "status": "200",
+    "checked": "2026-12-13T17:27:07",
+    "sha256": "ccfab7ccb2ea306f71531c8ca77bb55507606cd90768b1e32b8b52ab5b48cf01",
+    "final": "https://raw.githubusercontent.com/ml-explore/mlx/main/LICENSE"
+  },
+  "MLXV": {
+    "id": "S162",
+    "url": "https://raw.githubusercontent.com/Blaizzy/mlx-video/main/README.md",
+    "status": "200",
+    "checked": "2026-12-13T17:23:38",
+    "sha256": "fdb9545db7b47a9015b54f938064b8e0e105610df130f6e5619a1ce34a53245f",
+    "final": "https://raw.githubusercontent.com/Blaizzy/mlx-video/main/README.md"
+  },
+  "MLXVI": {
+    "id": "S163",
+    "url": "https://raw.githubusercontent.com/Blaizzy/mlx-video/main/LICENSE",
+    "status": "200",
+    "checked": "2026-12-13T17:25:14",
+    "sha256": "fd330bb5d9adf9e65bfe4d8f6f90c808a4196ef5c98aad018a3344256fcb2374",
+    "final": "https://raw.githubusercontent.com/Blaizzy/mlx-video/main/LICENSE"
+  },
+  "WAV1": {
+    "id": "S164",
+    "url": "https://huggingface.co/api/models/Wan-AI/Wan2.1-T2V-1.3B?blobs=true",
+    "status": "200",
+    "checked": "2026-12-13T17:28:02",
+    "sha256": "aa6b3e2af458847a49d1bbfb61a1199819ca580fc04b34b0860be56611e7a8f4",
+    "final": "https://huggingface.co/api/models/Wan-AI/Wan2.1-T2V-1.3B?blobs=true"
+  },
+  "WAV2": {
+    "id": "S165",
+    "url": "https://raw.githubusercontent.com/Wan-Video/Wan2.1/main/README.md",
+    "status": "200",
+    "checked": "2026-12-13T17:28:02",
+    "sha256": "3bdaca69aa116222a49859dc21d4a735b60a580af7e1b81531085c87227e4486",
+    "final": "https://raw.githubusercontent.com/Wan-Video/Wan2.1/main/README.md"
+  },
+  "WAW": {
+    "id": "S166",
+    "url": "https://huggingface.co/api/models/Wan-AI/Wan2.2-TI2V-5B?blobs=true",
+    "status": "200",
+    "checked": "2026-12-13T17:27:08",
+    "sha256": "5d83de9f839081eb341f4deeb40d3cac984de9f6a4e3f3918d20b7c23f5ca39d",
+    "final": "https://huggingface.co/api/models/Wan-AI/Wan2.2-TI2V-5B?blobs=true"
+  },
+  "Wan": {
+    "id": "S167",
+    "url": "https://raw.githubusercontent.com/Wan-Video/Wan2.2/main/README.md",
+    "status": "200",
+    "checked": "2026-12-13T17:22:28",
+    "sha256": "40222cb3a66cc89aa1cd84589d1fa696806c93c09cf1c4383b3994139202dfa1",
+    "final": "https://raw.githubusercontent.com/Wan-Video/Wan2.2/main/README.md"
+  },
+  "LTXF": {
+    "id": "S168",
+    "url": "https://huggingface.co/api/models/prince-canuma/LTX-2-distilled?blobs=true",
+    "status": "200",
+    "checked": "2026-12-13T17:28:02",
+    "sha256": "78562d052ab3afb1a17c4de64edebbd63a7a4b19689c47074ec0ea53611492e8",
+    "final": "https://huggingface.co/api/models/prince-canuma/LTX-2-distilled?blobs=true"
+  },
+  "LTXL": {
+    "id": "S169",
+    "url": "https://huggingface.co/Lightricks/LTX-2/raw/main/README.md",
+    "status": "200",
+    "checked": "2026-12-13T17:28:02",
+    "sha256": "8d63508172b847ecb0fc53173f5c013f29178a19f5113d679866243ca4416f0a",
+    "final": "https://huggingface.co/Lightricks/LTX-2/raw/main/README.md"
+  },
+  "PS": {
+    "id": "S170",
+    "url": "https://arxiv.org/abs/2508.14033",
+    "status": "200",
+    "checked": "2026-12-13T17:27:09",
+    "sha256": "411eec2a91aedf3bb6263d7636e87e7e8a7a3bfc09793c5f3ecc28dc7dd48798",
+    "final": "https://arxiv.org/abs/2508.14033"
+  },
+  "UL": {
+    "id": "S171",
+    "url": "https://raw.githubusercontent.com/Soul-AILab/SoulX-FlashHead/main/README.md",
+    "status": "200",
+    "checked": "2026-12-13T17:23:38",
+    "sha256": "2a4ba4277157c4090fd0a72627a302f381fbe415492f8df5e2adf1e89726da48",
+    "final": "https://raw.githubusercontent.com/Soul-AILab/SoulX-FlashHead/main/README.md"
+  },
+  "AS": {
+    "id": "S172",
+    "url": "https://raw.githubusercontent.com/Soul-AILab/SoulX-FlashHead/main/LICENSE",
+    "status": "200",
+    "checked": "2026-12-13T17:29:13",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "final": "https://raw.githubusercontent.com/Soul-AILab/SoulX-FlashHead/main/LICENSE"
+  },
+  "ON": {
+    "id": "S173",
+    "url": "https://onnxruntime.ai/docs/execution-providers/CoreML-ExecutionProvider.html",
+    "status": "200",
+    "checked": "2026-12-13T17:22:28",
+    "sha256": "4d8c786bfa21a5f4f9e8a00ead2172aa215579f26d80468c70127e59dfefe12a",
+    "final": "https://onnxruntime.ai/docs/execution-providers/CoreML-ExecutionProvider.html"
+  },
+  "ONL": {
+    "id": "S174",
+    "url": "https://raw.githubusercontent.com/microsoft/onnxruntime/main/LICENSE",
+    "status": "200",
+    "checked": "2026-12-13T17:28:02",
+    "sha256": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c",
+    "final": "https://raw.githubusercontent.com/microsoft/onnxruntime/main/LICENSE"
+  },
+  "CAM": {
+    "id": "S175",
+    "url": "https://www.microsoft.com/en-us/research/publication/the-virtual-cinematographer-a-paradigm-for-automatic-real-time-camera-control-and-directing/",
+    "status": "200",
+    "checked": "2026-12-13T17:23:40",
+    "sha256": "b6767160faeac7c17b04534687f89e1aa8ad84461edfff6892df804194ea5a74",
+    "final": "https://www.microsoft.com/en-us/research/publication/the-virtual-cinematographer-a-paradigm-for-automatic-real-time-camera-control-and-directing/"
+  },
+  "CM": {
+    "id": "S176",
+    "url": "https://docs.unity3d.com/Packages/com.unity.cinemachine@3.1/manual/concept-camera-control-transitions.html",
+    "status": "200",
+    "checked": "2026-12-13T17:23:39",
+    "sha256": "626d9e1ff955557c863dea7817709177e7df4a02b8003f58971848f25002a54b",
+    "final": "https://docs.unity3d.com/Packages/com.unity.cinemachine@3.1/manual/concept-camera-control-transitions.html"
+  },
+  "CC": {
+    "id": "S177",
+    "url": "https://docs.unity3d.com/Packages/com.unity.cinemachine@3.1/manual/CinemachineClearShot.html",
+    "status": "200",
+    "checked": "2026-12-13T17:25:12",
+    "sha256": "d5cc01a8626c7090359069e5711b187f02b76b013b044fcd80f27fdbeb1617ff",
+    "final": "https://docs.unity3d.com/Packages/com.unity.cinemachine@3.1/manual/CinemachineClearShot.html"
+  },
+  "RE": {
+    "id": "S178",
+    "url": "https://docs.godotengine.org/en/stable/tutorials/animation/animation_tree.html",
+    "status": "200",
+    "checked": "2026-12-13T17:25:20",
+    "sha256": "4d78de5d5e0caf07173f7cb80572499edd11229318896167f29ecff84cb5abf6",
+    "final": "https://docs.godotengine.org/en/stable/tutorials/animation/animation_tree.html"
+  },
+  "R6": {
+    "id": "S179",
+    "url": "https://www.ilm.com/stagecraft/",
+    "status": "200",
+    "checked": "2026-12-13T17:25:19",
+    "sha256": "266486e0865210c462a3ece997e29d1e1633281121eec08ef8735a5c7c3f9a40",
+    "final": "https://www.ilm.com/stagecraft/"
+  },
+  "CV": {
+    "id": "S180",
+    "url": "https://www.blackmagicdesign.com/products/atemmini",
+    "status": "200",
+    "checked": "2026-12-13T17:28:04",
+    "sha256": "50d1a0a7777472414ebb549353ca11c2faaf00bdaa5ebdc392cfec675ed170ee",
+    "final": "https://www.blackmagicdesign.com/products/atemmini"
+  },
+  "OBS": {
+    "id": "S181",
+    "url": "https://raw.githubusercontent.com/obsproject/obs-websocket/master/docs/generated/protocol.md",
+    "status": "200",
+    "checked": "2026-12-13T17:23:39",
+    "sha256": "ae190056ff353161c7610fefee2f3567e02ebe994f50e08a57703318bf33826b",
+    "final": "https://raw.githubusercontent.com/obsproject/obs-websocket/master/docs/generated/protocol.md"
+  },
+  "CAS": {
+    "id": "S182",
+    "url": "https://raw.githubusercontent.com/CasparCG/server/master/README.md",
+    "status": "200",
+    "checked": "2026-12-13T17:23:40",
+    "sha256": "e3399ebe9a8c23bbcdad929beca9ed1a659b72890e8edcaf05f796cbde0d9feb",
+    "final": "https://raw.githubusercontent.com/CasparCG/server/master/README.md"
+  },
+  "Cub": {
+    "id": "S183",
+    "url": "https://docs.live2d.com/en/cubism-sdk-manual/lipsync/",
+    "status": "200",
+    "checked": "2026-12-13T17:23:42",
+    "sha256": "2a6ff3c89009ab2436896bd1e3f516ff2de072a6485ce56c509f33764b203f48",
+    "final": "https://docs.live2d.com/en/cubism-sdk-manual/lipsync/"
+  },
+  "Vt": {
+    "id": "S184",
+    "url": "https://raw.githubusercontent.com/DenchiSoft/VTubeStudio/master/README.md",
+    "status": "200",
+    "checked": "2026-12-13T17:23:39",
+    "sha256": "a81569b2cadbb19720e377ff618a06a381bfd237f19c6e89dace558f178206e8",
+    "final": "https://raw.githubusercontent.com/DenchiSoft/VTubeStudio/master/README.md"
+  },
+  "VL": {
+    "id": "S185",
+    "url": "https://www.live2d.com/en/sdk/license/",
+    "status": "200",
+    "checked": "2026-12-13T17:27:11",
+    "sha256": "0af3437a55d36c26515a0e8fe293b32c93aabebff3c2d9878e442dfa0026ea48",
+    "final": "https://www.live2d.com/en/sdk/license/"
+  },
+  "RIG": {
+    "id": "S186",
+    "url": "https://dev.epicgames.com/documentation/en-us/metahuman/audio-driven-animation",
+    "status": "200",
+    "checked": "2026-12-13T17:23:40",
+    "sha256": "188a83d3edad9d1400f4868fa33a2346f21227b829cf1e5e6955cfd2a7e66f73",
+    "final": "https://dev.epicgames.com/documentation/en-us/metahuman/audio-driven-animation"
+  },
+  "RG1": {
+    "id": "S187",
+    "url": "https://github.com/NVIDIA/Audio2Face-3D",
+    "status": "200",
+    "checked": "2026-12-13T17:28:04",
+    "sha256": "ea3c8a5d044ca6e1dd05926954509a79d808173f8b0d8f63b9acf57569368814",
+    "final": "https://github.com/NVIDIA/Audio2Face-3D"
+  },
+  "GS": {
+    "id": "S188",
+    "url": "https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/",
+    "status": "200",
+    "checked": "2026-12-13T17:23:41",
+    "sha256": "846c9743d36c7f7335f2e999e13bfded5f5cb831b53ad3eb3b2471544207fbca",
+    "final": "https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/"
+  },
+  "EE": {
+    "id": "S189",
+    "url": "https://humanaigc.github.io/emote-portrait-alive/",
+    "status": "200",
+    "checked": "2026-12-13T17:25:16",
+    "sha256": "9e575dd95d24f45071cbdf9f07b8dc53c4315a1a322d601feed063150ba1c42f",
+    "final": "https://humanaigc.github.io/emote-portrait-alive/"
+  },
+  "VT1": {
+    "id": "S190",
+    "url": "https://www.microsoft.com/en-us/research/publication/video-textures/",
+    "status": "200",
+    "checked": "2026-12-13T17:25:15",
+    "sha256": "9c3691f41adabbd2dd234e31ce2b6317589a03620fdef39a145f1f9ba7ac6953",
+    "final": "https://www.microsoft.com/en-us/research/publication/video-textures/"
+  },
+  "Ref1": {
+    "id": "S191",
+    "url": "https://www.pentagram.com/work/mit-media-lab/story",
+    "status": "200",
+    "checked": "2026-12-13T17:23:43",
+    "sha256": "a4fc62c3783aef85c9287b7a049cd15bbc172ce31fbc0a1629b41d128cae3777",
+    "final": "https://www.pentagram.com/work/mit-media-lab/story"
+  },
+  "Ref8": {
+    "id": "S192",
+    "url": "https://www.youtube.com/@waveform",
+    "status": "200",
+    "checked": "2026-12-13T17:23:43",
+    "sha256": "e95a33ccf812f6fb4bbc9bb485302910491c5e95b6b9da0e5949edb7f32afeb3",
+    "final": "https://www.youtube.com/@waveform"
+  },
+  "Ref2": {
+    "id": "S193",
+    "url": "https://www.npr.org/series/tiny-desk-concerts/",
+    "status": "200",
+    "checked": "2026-12-13T17:23:42",
+    "sha256": "6f2ac6c21a03940966072d9163212e6ae2a40d7518cfd3c77fc628b74cc0f289",
+    "final": "https://www.npr.org/series/tiny-desk-concerts/"
+  },
+  "Vox1": {
+    "id": "S194",
+    "url": "https://www.vox.com/videos",
+    "status": "200",
+    "checked": "2026-12-13T17:34:47",
+    "sha256": "ac6c50a2f1673115bff350a6d9cb9a1e2dd13290f0afd9a2b2c347eb26f0f5c6",
+    "final": "https://www.vox.com/videos"
+  },
+  "Riv": {
+    "id": "S195",
+    "url": "https://rive.app/docs/editor/state-machine/state-machine",
+    "status": "200",
+    "checked": "2026-12-13T17:23:39",
+    "sha256": "a7e3b4be20adf763eb59c8307444b9a818c3404de905620a0e6fde7c184ca93c",
+    "final": "https://rive.app/docs/editor/state-machine/state-machine"
+  },
+  "Blnd": {
+    "id": "S196",
+    "url": "https://studio.blender.org/films/sprite-fright/",
+    "status": "200",
+    "checked": "2026-12-13T17:34:48",
+    "sha256": "a7954279b1d5efa0810ad19c26a04afc13399caecfbaae02619bc5330554f12e",
+    "final": "https://studio.blender.org/projects/sprite-fright/"
+  },
+  "SFI": {
+    "id": "S197",
+    "url": "https://www.artofthetitle.com/title/severance/",
+    "status": "200",
+    "checked": "2026-12-13T17:45:13",
+    "sha256": "1401cf7e92d4b146605aa7dd0c3df91613beba9f17a3855cbf5c15c0aa024aed",
+    "final": "https://www.artofthetitle.com/title/severance/"
+  },
+  "RR": {
+    "id": "S198",
+    "url": "https://docs.dev.runwayml.com/guides/pricing.md",
+    "status": "200",
+    "checked": "2026-12-13T17:45:12",
+    "sha256": "fe80452023e5c4b581ed9250e15e02952eb4691adda95643d1e4500270fcba56",
+    "final": "https://docs.dev.runwayml.com/guides/pricing.md"
+  },
+  "RBill": {
+    "id": "S199",
+    "url": "https://docs.dev.runwayml.com/usage/autobilling.md",
+    "status": "200",
+    "checked": "2026-12-13T17:58:27",
+    "sha256": "67a6564d375b9a8cdbe856361a6036b7eb84860c09b545cd3da8bd97ae40cf36",
+    "final": "https://docs.dev.runwayml.com/usage/autobilling.md"
+  },
+  "W3vid": {
+    "id": "S200",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Video_codecs",
+    "status": "200",
+    "checked": "2026-12-13T17:45:15",
+    "sha256": "65512cac989954f1ff1ddb06bbf79c85ade1ecd6379328827545ddffbe72be62",
+    "final": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Video_codecs"
+  },
+  "OV": {
+    "id": "S201",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/HTMLVideoElement/requestVideoFrameCallback",
+    "status": "200",
+    "checked": "2026-12-13T17:22:29",
+    "sha256": "f545bda22e5e471e2d3faca0dc16a80822501b21fc0003d269714e3c2c776bbc",
+    "final": "https://developer.mozilla.org/en-US/docs/Web/API/HTMLVideoElement/requestVideoFrameCallback"
+  },
+  "FL": {
+    "id": "S202",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Autoplay",
+    "status": "200",
+    "checked": "2026-12-13T17:27:06",
+    "sha256": "81594eb6f6a066af1a3de93300dcee01384861c301e0256479eaf8a890890320",
+    "final": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Autoplay"
+  },
+  "OC": {
+    "id": "S203",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/AudioContext/getOutputTimestamp",
+    "status": "200",
+    "checked": "2026-12-13T17:22:30",
+    "sha256": "406c0ee882ca9fa26f24e3c6d94872504db5d18acc62a8bdd0ab33fe522460ab",
+    "final": "https://developer.mozilla.org/en-US/docs/Web/API/AudioContext/getOutputTimestamp"
+  },
+  "OS": {
+    "id": "S204",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/AudioScheduledSourceNode/stop",
+    "status": "200",
+    "checked": "2026-12-13T17:22:29",
+    "sha256": "603a54f61c9de625b9ffbe1ea3e7311e906c933a4d044189a8472fc6409add97",
+    "final": "https://developer.mozilla.org/en-US/docs/Web/API/AudioScheduledSourceNode/stop"
+  },
+  "OM": {
+    "id": "S205",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia",
+    "status": "200",
+    "checked": "2026-12-13T17:22:29",
+    "sha256": "fcc4e39c0356fc893a10d96f832e646260bf624fdcabda27f5e82ed781cf3dd9",
+    "final": "https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia"
+  },
+  "RM": {
+    "id": "S206",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion",
+    "status": "200",
+    "checked": "2026-12-13T17:27:06",
+    "sha256": "0436d0603085e3fd9ee9cc4ccd5026a216c85de936f39d6656af1e88481e2f8e",
+    "final": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion"
+  },
+  "W3": {
+    "id": "S207",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "status": "200",
+    "checked": "2026-12-13T17:25:12",
+    "sha256": "6e3c5fe397257cae509a2fb4752b73062cf8cbeb92c2cec618989b17e4cf7057",
+    "final": "https://www.w3.org/TR/WCAG22/"
+  }
+}

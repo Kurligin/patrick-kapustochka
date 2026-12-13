@@ -1,0 +1,17 @@
+{
+  "name": "Google Veo",
+  "category": "A F",
+  "evidence": [
+    "https://ai.google.dev/gemini-api/docs/video",
+    "https://cloud.google.com/vertex-ai/generative-ai/docs/models/veo/3-1-generate",
+    "https://cloud.google.com/vertex-ai/generative-ai/pricing"
+  ],
+  "function": "Детальная сцена и совместный звук. Veo 3.1 Preview в Gemini API закрыт 22.10.26 → Omni; Google Cloud отдельно публикует Veo 3.1.",
+  "fit": "Для заставки.",
+  "delivery": "Cloud API, пакетно, 4/6/8 с — длина материала, не ожидание. Проверить модель и регион проекта.",
+  "costs": "Cloud таблица 720/1080: $0,40 video+audio, $0,20 video на указанную единицу count. Не подставляю как цену готовой минуты. Договор Cloud. Для заставки.",
+  "language_audio_pair": "Cloud: prompt EN; не считать диктором RU по нашему WAV. Два персонажа в сцене ≠ два канала.",
+  "uncertain": [
+    "Not benchmarked: Russian identity, latency, rights of specific account."
+  ]
+}

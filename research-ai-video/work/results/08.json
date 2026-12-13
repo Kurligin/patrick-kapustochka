@@ -1,0 +1,16 @@
+{
+  "name": "Pika",
+  "category": "A C",
+  "evidence": [
+    "https://pika.art/pricing",
+    "https://pika.art/faq"
+  ],
+  "function": "Короткие эффекты и Pikaformance; оживление отдельного лица, не сцена с двумя сессиями.",
+  "fit": "Не строить на эффекте весь урок.",
+  "delivery": "Готовые клипы, API указан в FAQ. Лимиты режима в таблице.",
+  "costs": "Starter $10/мес. Коммерция Starter/Creator/Fancy, не Free; текущие экспорты без водяного знака. Не строить на эффекте весь урок.",
+  "language_audio_pair": "Подача звука для performance, RU без обещания; двух лучше развести.",
+  "uncertain": [
+    "Not benchmarked: Russian identity, latency, rights of specific account."
+  ]
+}

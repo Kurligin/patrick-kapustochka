@@ -1,0 +1,18 @@
+{
+  "name": "Beyond Presence",
+  "category": "D C",
+  "evidence": [
+    "https://www.beyondpresence.ai/pricing",
+    "https://docs.bey.dev/llms.txt",
+    "https://docs.bey.dev/concepts/avatars/custom.md",
+    "https://www.beyondpresence.ai/terms-of-service"
+  ],
+  "function": "Custom из исходника, агент или визуальный слой. Проверять глаза и границу кадра.",
+  "fit": "Резерв.",
+  "delivery": "API, задержку измерить; лимиты плана важнее fps демо.",
+  "costs": "На витрине ступень €49 и €0,175/мин; €0,03 только при масштабе. Свой договор, consent. Резерв.",
+  "language_audio_pair": "Свой голос через интеграцию уточнить; RU и две независимые сессии только после теста.",
+  "uncertain": [
+    "Not benchmarked: Russian identity, latency, rights of specific account."
+  ]
+}

@@ -1,0 +1,29 @@
+fields:
+  basic_info:
+  - name: name
+    description: Name
+    detail_level: brief
+  - name: category
+    description: Pipeline class A-H
+    detail_level: brief
+  - name: evidence
+    description: Official public sources and demos
+    detail_level: detailed
+  technical_features:
+  - name: function
+    description: Inputs and control
+    detail_level: moderate
+  - name: fit
+    description: Role in the product and constraints
+    detail_level: detailed
+  - name: delivery
+    description: Runtime vs offline
+    detail_level: brief
+  - name: language_audio_pair
+    description: RU, audio input, two hosts
+    detail_level: detailed
+  business_info:
+  - name: costs
+    description: Price or license basis
+    detail_level: moderate
+uncertain: []

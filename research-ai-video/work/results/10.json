@@ -1,0 +1,17 @@
+{
+  "name": "HeyGen",
+  "category": "B C F",
+  "evidence": [
+    "https://www.heygen.com/pricing",
+    "https://developers.heygen.com/docs/image-to-video.md",
+    "https://www.heygen.com/terms"
+  ],
+  "function": "Digital Twin и фото по скрипту; стабилен один мастер, не круговой облёт.",
+  "fit": "Записанные реплики.",
+  "delivery": "Video API асинхронно. Живой продукт см. LiveAvatar.",
+  "costs": "Creator $29/мес веб, не квота API. Согласие и права ввода. Записанные реплики.",
+  "language_audio_pair": "Есть audio_url или audio_asset_id. RU тестировать на WAV; для точного диалога отдельные jobs.",
+  "uncertain": [
+    "Not benchmarked: Russian identity, latency, rights of specific account."
+  ]
+}

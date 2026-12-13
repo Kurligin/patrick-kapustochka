@@ -1,0 +1,8 @@
+-r requirements-test.txt
+# Offline asset generators (not needed to run the studio)
+numpy>=2,<3
+scipy>=1.15
+numba>=0.61,<0.70
+opencv-python-headless>=4.11
+torch>=2.6,<2.11
+omegaconf==2.3.0

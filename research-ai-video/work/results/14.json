@@ -1,0 +1,19 @@
+{
+  "name": "Sync Labs",
+  "category": "E",
+  "evidence": [
+    "https://sync.so/docs/developer-guides/speaker-selection.md",
+    "https://sync.so/docs/product/generation-times.md",
+    "https://sync.so/docs/product/billing.md",
+    "https://sync.so/docs/free-trial.md",
+    "https://sync.so/terms"
+  ],
+  "function": "Записанный видеомастер + новый голос, сохраняется исходная пластика. Выбор конкретного лица, возможен дрейф зубов.",
+  "fit": "Только фиксированные ходы.",
+  "delivery": "API; пример 10 с sync-3 → ~30 с, lipsync-2 → 30–60 с. Очередь возможна.",
+  "costs": "При 25 fps $0,04–0,05/с lipsync-2, $0,107–0,133 sync-3. Free 3×15 с/мес, не обещание прав публичного показа. Только фиксированные ходы.",
+  "language_audio_pair": "Свой звук, RU-проба обязательна. Для двух лиц выделять говорящего по сегментам или отдельными проходами.",
+  "uncertain": [
+    "Not benchmarked: Russian identity, latency, rights of specific account."
+  ]
+}

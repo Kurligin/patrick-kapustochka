@@ -1,0 +1,19 @@
+{
+  "name": "LiveAvatar",
+  "category": "D C",
+  "evidence": [
+    "https://docs.liveavatar.com/docs/lite-mode/overview.md",
+    "https://docs.liveavatar.com/docs/faq/credits.md",
+    "https://docs.liveavatar.com/docs/sandbox-mode.md",
+    "https://docs.liveavatar.com/docs/lite-mode/events.md",
+    "https://www.liveavatar.com/"
+  ],
+  "function": "LITE — видео к передаваемой речи, Sandbox ~1 мин без кредитов, FULL — разговорный конвейер. Аватар один на соединение.",
+  "fit": "Оставить свой мозг.",
+  "delivery": "WebSocket и видеосессия; agent.interrupt. Удалённая очередь не гарантирует мгновенного локального стопа.",
+  "costs": "Lite 1, Full 2 кредита/мин; Essential $99 за 1100 + 10, custom отдельно. Лимиты/согласие проверить. Оставить свой мозг.",
+  "language_audio_pair": "Свой звук через LITE, RU от нашего TTS. Две независимые сессии, не единая сцена.",
+  "uncertain": [
+    "Not benchmarked: Russian identity, latency, rights of specific account."
+  ]
+}

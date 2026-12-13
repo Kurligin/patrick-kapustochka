@@ -1,0 +1,17 @@
+{
+  "name": "Captions / Mirage",
+  "category": "B H",
+  "evidence": [
+    "https://www.captions.ai/pricing",
+    "https://mirage.app/",
+    "https://mirage.app/legal/captions-terms"
+  ],
+  "function": "Captions — редактор и AI Creator, Mirage — семейство инструментов. Монтаж, титры, не стабильная сценография.",
+  "fit": "Ускорить тизер.",
+  "delivery": "Веб/приложение; публичный живой API именно редактора не подтверждён.",
+  "costs": "Max $29,99/мес, 500 кредитов. Условия Mirage. Ускорить тизер.",
+  "language_audio_pair": "Русский и WAV именно в актёрском режиме не подтверждены. Пара как монтаж.",
+  "uncertain": [
+    "Not benchmarked: Russian identity, latency, rights of specific account."
+  ]
+}

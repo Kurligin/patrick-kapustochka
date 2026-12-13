@@ -1,0 +1,17 @@
+{
+  "name": "MiniMax Hailuo",
+  "category": "A",
+  "evidence": [
+    "https://platform.minimax.io/docs/pricing/overview.md",
+    "https://platform.minimax.io/docs/api-reference/video-generation-i2v.md",
+    "https://hailuoai.video/"
+  ],
+  "function": "I2V с первым кадром, 2.3/Fast. Освещение удерживать исходником, лица могут поплыть.",
+  "fit": "Дешёвые немые движения.",
+  "delivery": "API, 6/10 с в зависимости от качества; рендер в очереди.",
+  "costs": "2.3 Fast I2V 768p 6 с $0,19, обычный $0,28. Права API сверить. Дешёвые немые движения.",
+  "language_audio_pair": "Для этого запроса не TTS; сведение двух записей отдельно. RU у Speech, не вывод о видео.",
+  "uncertain": [
+    "Not benchmarked: Russian identity, latency, rights of specific account."
+  ]
+}

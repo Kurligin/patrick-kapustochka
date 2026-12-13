@@ -1,0 +1,16 @@
+{
+  "name": "NotebookLM / Gemini Notebook",
+  "category": "H",
+  "evidence": [
+    "https://support.google.com/notebooklm/answer/16212820?hl=en",
+    "https://support.google.com/notebooklm/answer/16454555?hl=en"
+  ],
+  "function": "Два ведущих по источникам. Video Overviews собирает визуальное объяснение, не живые лица.",
+  "fit": "Сравнить поведение: мы меняем следующий пример и контроль, не только возвращаемся.",
+  "delivery": "Join → ответ → продолжение исходного обзора. API такого двухлицевого плеера не подтверждён.",
+  "costs": "Цена/права зависят от доступа Google. Сравнить поведение: мы меняем следующий пример и контроль, не только возвращаемся.",
+  "language_audio_pair": "Interactive Audio только EN. RU есть в Explainer Video, но Cinematic только EN. Вопрос голосом не равен прямой подаче своего WAV на рот.",
+  "uncertain": [
+    "Not benchmarked: Russian identity, latency, rights of specific account."
+  ]
+}

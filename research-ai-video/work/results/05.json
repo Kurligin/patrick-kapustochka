@@ -1,0 +1,19 @@
+{
+  "name": "Kling AI",
+  "category": "A F",
+  "evidence": [
+    "https://klingai.com/global/",
+    "https://higgsfield.ai/kling-4-0-intro",
+    "https://open.higgsfield.ai/pricing",
+    "https://higgsfield.ai/creator-hub/help-center/ai-models/how-do-i-use-lipsync-voiceover-and-aspect-ratios",
+    "https://higgsfield.ai/terms-of-use-agreement"
+  ],
+  "function": "4.0: ключевые кадры, позы, контроль референсами. Подходит для сложной смены планов, не гарантирует личность.",
+  "fit": "Не тариф Kuaishou.",
+  "delivery": "Сайт перечисляет 4.0, но точную прямую ставку не подтверждаю. 3.0/4.0 в открытом каталоге API посредника, пакетно.",
+  "costs": "Через Higgsfield от $0,071/0,126 за с; условия канала + модели. Не тариф Kuaishou.",
+  "language_audio_pair": "TTS RU не доказан. Audio референс и отдельный Lipsync не равны live. Двоих снимать отдельно.",
+  "uncertain": [
+    "Not benchmarked: Russian identity, latency, rights of specific account."
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Tavus CVI",
+  "category": "D C",
+  "evidence": [
+    "https://www.tavus.io/pricing",
+    "https://docs.tavus.io/sections/conversational-video-interface/quickstart/pipeline-modes.md",
+    "https://docs.tavus.io/sections/event-schemas/conversation-interrupt",
+    "https://www.tavus.io/terms-of-service"
+  ],
+  "function": "Replica, perception и Echo. Реалистичная реакция в кадре возможна, управлять сюжетом извне.",
+  "fit": "Проверить допустимость вымышленных реплик и согласия.",
+  "delivery": "conversation.interrupt и echo; проверить режим и подтверждение события. Сеть и декодер.",
+  "costs": "Starter $59/мес: 100 CVI-мин, 3 обучения и до 3 потоков. Не путать с 10 мин генерации. Проверить допустимость вымышленных реплик и согласия.",
+  "language_audio_pair": "Echo принимает текст/аудио; для RU свой WAV/PCM по схеме. Для пары считать 2 streams.",
+  "uncertain": [
+    "Not benchmarked: Russian identity, latency, rights of specific account."
+  ]
+}

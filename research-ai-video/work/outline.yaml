@@ -1,0 +1,5 @@
+topic: Interactive two-host educational video podcast / Popravka v efire
+date: '2026-12-13'
+items: [Higgsfield, Veo, Sora, Runway, Kling, Seedance, Luma, Pika, Hailuo, HeyGen, Synthesia, Tavus, D-ID, Hedra, Captions, Sync, ElevenLabs, LivePortrait, MuseTalk, Wav2Lip, SadTalker, ComfyUI, MLX, ONNX, Metal]
+execution: {batch_size: 1, items_per_agent: all, output_dir: results, method: 'Single researcher, parallel public document reads; no agent tool'}
+additional_items: [Simli, Anam, Beyond Presence, MiniMax Speech, LiveAvatar, Runway Characters, NotebookLM, Podcastfy, Wondercraft, LiveTalking, Open-LLM-VTuber, MultiTalk, InfiniteTalk, HeadAudio, Rhubarb, LatentSync]

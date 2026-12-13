@@ -1,0 +1,17 @@
+{
+  "name": "Hedra",
+  "category": "B C",
+  "evidence": [
+    "https://www.hedra.com/pricing",
+    "https://www.hedra.com/docs/api-reference/v3/run-a-model/run-omnihuman-15-omnihuman-15.md",
+    "https://www.hedra.com/docs/pages/developer/v3/billing.md"
+  ],
+  "function": "В публичной v3 документации есть OmniHuman 1.5: одно изображение + аудио. Не полагаться на старое название Character-3.",
+  "fit": "Дубль до эфира.",
+  "delivery": "Документация для существующих клиентов; сайт разделяет research, custom и Play. Новую регистрацию API не предполагаем.",
+  "costs": "USD-кошелёк v3 отдельно. Точная стоимость по каталогу клиента; проверка договора и прав модели. Дубль до эфира.",
+  "language_audio_pair": "Наш звук, русский проверять. Для пары — два задания.",
+  "uncertain": [
+    "Not benchmarked: Russian identity, latency, rights of specific account."
+  ]
+}

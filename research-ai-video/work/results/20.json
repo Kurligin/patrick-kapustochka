@@ -1,0 +1,20 @@
+{
+  "name": "Simli Trinity-2",
+  "category": "D C",
+  "evidence": [
+    "https://docs.simli.com/api-reference/javascript.md",
+    "https://docs.simli.com/api-reference/trinity-2.md",
+    "https://docs.simli.com/api-reference/javascript/trinity-2.md",
+    "https://docs.simli.com/api-reference/trinity-2/backgrounds.md",
+    "https://www.simli.com/pricing",
+    "https://www.simli.com/legal/terms-of-service"
+  ],
+  "function": "Один портрет → по пояс, камера, фон и передний план. Реальный кандидат на замену слоя мимики, не всей сцены.",
+  "fit": "L4 после пилота.",
+  "delivery": "Клиент с ClearBuffer, до 1366×768 для 16:9. Командные анимации помечены Coming soon.",
+  "costs": "Free личный, 1 поток; Hobby $10 и 1 custom; Pro $49, 5 custom, 5500 минут. Проверить условия Pro для коммерции. L4 после пилота.",
+  "language_audio_pair": "PCM16 16 кГц mono; RU в вашей записи. Два постоянных лица → два сеанса, два custom.",
+  "uncertain": [
+    "Not benchmarked: Russian identity, latency, rights of specific account."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "OpenAI Sora",
+  "category": "A",
+  "evidence": [
+    "https://help.openai.com/en/articles/20001152-sora-discontinuation-what-you-need-to-know",
+    "https://developers.openai.com/api/docs/deprecations/"
+  ],
+  "function": "Веб и приложение прекращены 26.04, API 24.09.26; карточка посредника могла остаться.",
+  "fit": "Архив не даёт прав на новую генерацию.",
+  "delivery": "Videos API больше не опора.",
+  "costs": "Нет актуального прямого заказа. Архив не даёт прав на новую генерацию.",
+  "language_audio_pair": "Входы, RU, два лица — не планировать.",
+  "uncertain": [
+    "Not benchmarked: Russian identity, latency, rights of specific account."
+  ]
+}

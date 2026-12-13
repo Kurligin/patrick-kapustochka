@@ -1,0 +1,17 @@
+{
+  "name": "D-ID",
+  "category": "D C",
+  "evidence": [
+    "https://docs.d-id.com/docs/echo-sessions-quickstart.md",
+    "https://www.d-id.com/pricing/api/",
+    "https://docs.d-id.com/llms.txt"
+  ],
+  "function": "Echo Sessions через WebRTC для своего агента, сохранение конкретного presenter.",
+  "fit": "Запросить цену, права ведущего и лимиты; резерв.",
+  "delivery": "SDK, токен, прерывание проверить по выбранной версии. Время сети н/д.",
+  "costs": "На полученной API-витрине нет надёжной цифры за поток. Запросить цену, права ведущего и лимиты; резерв.",
+  "language_audio_pair": "Аудио извне; RU зависит от голоса. Для двух — два подключения или монтаж.",
+  "uncertain": [
+    "Not benchmarked: Russian identity, latency, rights of specific account."
+  ]
+}

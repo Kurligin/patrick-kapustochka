@@ -1,0 +1,19 @@
+{
+  "name": "Runway Characters",
+  "category": "D F",
+  "evidence": [
+    "https://docs.dev.runwayml.com/characters.md",
+    "https://docs.dev.runwayml.com/characters/livekit.md",
+    "https://docs.dev.runwayml.com/characters/concepts.md",
+    "https://docs.dev.runwayml.com/guides/pricing/",
+    "https://runwayml.com/terms-of-use"
+  ],
+  "function": "GWM-1, стилизуемый character, свой агент LiveKit. Не тот же продукт, что Gen-4.",
+  "fit": "Сильная альтернатива, если важна стилизация.",
+  "delivery": "Realtime session, проверять автовыход, очередь и право на стоп.",
+  "costs": "2 кредита сразу + 2 за 6 с, $0,01/кредит. Маркировка API. Сильная альтернатива, если важна стилизация.",
+  "language_audio_pair": "Своя TTS через LiveKit, RU тестировать. Два места — два бюджета.",
+  "uncertain": [
+    "Not benchmarked: Russian identity, latency, rights of specific account."
+  ]
+}

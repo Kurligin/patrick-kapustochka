@@ -1,0 +1,19 @@
+{
+  "name": "ByteDance Seedance",
+  "category": "A F",
+  "evidence": [
+    "https://seed.bytedance.com/en/seedance2_5",
+    "https://higgsfield.ai/creator-hub/help-center/ai-models/how-do-i-use-seedance",
+    "https://higgsfield.ai/blog/seedance-2-5-pricing-2026",
+    "https://open.higgsfield.ai/pricing",
+    "https://higgsfield.ai/terms-of-use-agreement"
+  ],
+  "function": "2.5: единая генерация картинки и звука, привязка видео, мультимодальные референсы, история до 30 с.",
+  "fit": "L3.",
+  "delivery": "Сайт производителя и API через Higgsfield; не realtime.",
+  "costs": "От $0,118/с через посредника; не смешивать с веб-кредитами. Права канала и входов. L3.",
+  "language_audio_pair": "Аудио как референс в поддерживаемом режиме; не гарантирует два независимых RU-трека. Два героя в монтаже.",
+  "uncertain": [
+    "Not benchmarked: Russian identity, latency, rights of specific account."
+  ]
+}
