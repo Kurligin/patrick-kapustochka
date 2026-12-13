@@ -69,6 +69,12 @@ uv run pytest
 uv run ruff check app tests && uv run black --check app tests
 ```
 
+## «Перекличка» · отдельный прототип в `studio/`
+
+[Код и запуск](studio/README.md) · [Отчёт «Живой разбор» с эскизами](studio/docs/vision/README.md) · [Испытания](studio/docs/TEST-RESULTS.md)
+
+У студии собственный запуск и база. В ней уже можно собрать курс по документу и перебить ведущих. Изменяемые схемы в отчёте пока на обсуждении.
+
 ## Концепция и материалы прототипа
 
 - **[Концепция продукта](docs/research/CONCEPT.md)** · [Гипотезы и что отбросили](docs/research/HYPOTHESES.md) · [Независимое ревью идеи](docs/research/r11-independent-review.md)
