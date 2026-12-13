@@ -69,6 +69,15 @@ uv run pytest
 uv run ruff check app tests && uv run black --check app tests
 ```
 
+## Концепция и материалы прототипа
+
+- **[Концепция продукта](docs/research/CONCEPT.md)** · [Гипотезы и что отбросили](docs/research/HYPOTHESES.md) · [Независимое ревью идеи](docs/research/r11-independent-review.md)
+- [Карточка проекта и сроки](docs/project.md) · [Журнал решений](docs/decisions.md) · [Кейсы организаторов](docs/inbox/)
+- [Контракт прототипа: данные, API, правила](docs/prototype-spec.md) · [Макет](docs/design/mockup.html) · [Скриншоты](docs/design/prototype/) · [Пробы голосов](docs/design/voices/)
+- [Опрос студентов](docs/research/survey/README.md) · [План ресёрча и выводы](docs/research/PLAN.md)
+
+Отчёты: [мировые продукты](docs/research/r1-global-products.md) · [спрос и цифры](docs/research/r2-demand-numbers.md) · [технологии](docs/research/r3-tech-stack.md) · [Россия и пользователи](docs/research/r4-russia-and-users.md) · [интегратор 1С](docs/research/r5-1c-integrator.md) · [педагогика двух ведущих](docs/research/r6-pedagogy-two-hosts.md) · [экономика](docs/research/r7-economics-archive.md) · [разбор ситуаций](docs/research/r8-debate-cases.md) · [знания экспертов](docs/research/r9-expert-knowledge.md) · [обучение без рук](docs/research/r10-frontline-handsfree.md)
+
 ## Исследование: «Поправка в эфире»
 
 **[Бриф для команды (PDF)](research-round-2/product-brief-v2-humanized.pdf)** · [Читать в браузере](research-round-2/product-brief-v2-humanized.md) · [Что изменилось после первого раунда](research-round-2/changes-from-v1.md)
