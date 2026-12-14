@@ -5,7 +5,7 @@ from playwright.sync_api import sync_playwright
 
 D = pathlib.Path(__file__).resolve().parent
 OUT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else None
-font = "".join(re.findall(r"@font-face\{.*?\}", (D.parent / "design/live/index.html").read_text()))
+font = "".join(re.findall(r"@font-face\{.*?\}", (D.parent / "design/live/index.html").read_text("utf-8")))
 CSS = """*{box-sizing:border-box;margin:0}body{background:#dfe3ea;font:500 30px/1.35 Manrope,sans-serif;color:#161c2d;overflow:hidden;font-variant-numeric:tabular-nums}
 section{position:absolute;width:1920px;height:1080px;padding:70px 110px;background:#fff;display:none;transform-origin:0 0}section.on{display:block}
 .top{font-size:23px;font-weight:650;color:#2457e0;margin-bottom:12px}h2{font-size:55px;line-height:1.12;letter-spacing:-.035em;font-weight:750;white-space:nowrap}
@@ -18,7 +18,7 @@ table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:17px 18p
 img{display:block;width:100%;border-radius:16px;box-shadow:0 0 0 2px #dde2ec,0 18px 44px rgba(25,40,80,.13)}svg{position:absolute;left:0;top:0;overflow:visible}.ab{position:absolute}section.dk{background:radial-gradient(1200px 900px at 74% 46%,#1b2d63,transparent 72%),#0a0e19;color:#f3f6ff}section.dk .g{color:#a3aec8}section.dk .src,section.dk .pg{color:#8f9bb5}h2.w{white-space:normal;text-wrap:balance;font-size:66px;line-height:1.08;max-width:1500px}
 .cmp td{padding-block:13px!important}.dots{display:grid;grid-template-columns:repeat(10,29px);gap:7.8px}.dots i{width:29px;height:29px;border-radius:50%;background:#dde2ec}iframe{position:absolute;left:0;top:0;width:1440px;height:810px;border:0;transform:scale(1.33334);transform-origin:0 0}.bx{position:absolute;border-radius:16px;background:#eff3fb;padding:20px 24px}.bx b{font-size:28px;line-height:1.2;display:block;font-weight:720}.bx span{font-size:22px;line-height:1.3;color:#5d6780;display:block;margin-top:6px}"""
 S = []
-live = (D.parent / "design/live/index.html").read_text()
+live = (D.parent / "design/live/index.html").read_text("utf-8")
 PERSON = live[live.index("const LOOK="):live.index("const $=s=>")].replace('viewBox="30 18 140 140"', 'viewBox="0 0 200 240"')
 
 def dark(html): S.append("<!--dk-->" + html)
@@ -139,7 +139,7 @@ light("Пилот и&nbsp;основные риски",
 S = [x.replace('"MM"', f'"m{i}"').replace("#MM)", f"#m{i})") for i, x in enumerate(S)]
 body = "".join(f'<section class="{"dk" if s.startswith("<!--dk") else ""}">{s}{"" if i in (0, 2) else f'<span class="pg">{i+1}</span>'}</section>' for i, s in enumerate(S))
 JS = PERSON + "document.querySelectorAll('[data-p]').forEach(e=>e.innerHTML=person(e.dataset.p));addEventListener('message',e=>{const m=/^deck:(-?1)$/.exec(e.data);m&&(g(+m[1]),focus())});const s=[...document.querySelectorAll('section')];let i=Math.max(0,(+location.hash.slice(1)||1)-1);function f(){const k=Math.min(innerWidth/1920,innerHeight/1080);s.forEach((e,j)=>{e.classList.toggle('on',j===i);e.style.transform=`translate(${(innerWidth-1920*k)/2}px,${(innerHeight-1080*k)/2}px) scale(${k})`});history.replaceState(0,'','#'+(i+1));const q=s[i].querySelector('iframe');q?setTimeout(()=>q.focus(),50):focus()}function g(d){i=Math.min(s.length-1,Math.max(0,i+d));f()}addEventListener('resize',f);addEventListener('keydown',e=>{const d={ArrowRight:1,PageDown:1,' ':1,ArrowLeft:-1,PageUp:-1}[e.key];if(d){e.preventDefault();g(d)}});addEventListener('click',()=>g(1));f()"
-(D / "index.html").write_text(f'<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><title>Живой разбор</title><style>{font}{CSS}</style></head><body>{body}<script>{JS}</script></body></html>')
+(D / "index.html").write_text(f'<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><title>Живой разбор</title><style>{font}{CSS}</style></head><body>{body}<script>{JS}</script></body></html>', encoding="utf-8")
 
 CHECK = """()=>{const q=document.querySelector('section.on'),out=[],end=q.querySelector('.end'),b=q.querySelector('.body');
 if(b)for(const e of b.querySelectorAll('p,h3,table,img,.bx,.bar')){const r=e.getBoundingClientRect();if(r.bottom>b.getBoundingClientRect().bottom+3||r.right>1812||(e.classList.contains('bx')&&e.scrollHeight>e.clientHeight+2)||(end&&!end.contains(e)&&r.bottom>end.getBoundingClientRect().top-6))out.push(e.textContent.slice(0,45)||e.src)}
