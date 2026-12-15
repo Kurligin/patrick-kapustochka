@@ -52,7 +52,7 @@ body.light{background:#f6f7fa;color:#192032}body.light header{background:#fff;bo
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style></head><body>
 <svg hidden><symbol id="plane" viewBox="0 0 24 24"><path d="M21 3L10 14M21 3l-7 18-4-7-7-4z"/></symbol><symbol id="seal" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M9.5 9l2 2 3.2-3.6M8.5 14.2L7 22l5-2.6L17 22l-1.5-7.8"/></symbol><symbol id="ask" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 01-12.6 7.4L3 21l2.1-5.4A8.5 8.5 0 1121 11.5z"/><path d="M9.8 9.2a2.3 2.3 0 114 1.6c-.9.8-1.6 1.2-1.6 2.2M12.1 15.6v.1"/></symbol><symbol id="doc" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8zM14 3v5h5M9 13h6M9 17h4"/></symbol><symbol id="mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3"/></symbol><symbol id="pl" viewBox="0 0 24 24"><path d="M7 4l14 8-14 8z"/></symbol><symbol id="pa" viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></symbol><symbol id="dn" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol><symbol id="rt" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol><symbol id="ok" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol><symbol id="cl" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol></svg>
-<header><div class="crs"><button data-k="buy">Закупки</button><button data-k="sec">Безопасность</button></div><div class="sp"></div><div class="role"><button data-v="learn">Слушатель</button><button data-v="author">Автор</button></div></header>
+<header><div class="crs"><button data-k="buy">Закупки</button><button data-k="sec">Безопасность</button></div><div class="sp"></div><span class="demo-tag">Макет · без микрофона</span><div class="sp"></div><div class="role"><button data-v="learn">Слушатель</button><button data-v="author">Автор</button></div></header>
 <main id="learn">
  <div class="top"><div><div class="lab" id="lab"></div><h1 id="ttl"></h1></div><div class="hosts" id="hosts"></div></div>
  <div style="display:grid;min-height:0">
@@ -113,20 +113,42 @@ const Q={opened:{q:'А если я его уже открыл?',set:{open:1},l:[
  pre:{q:'А если поставщик просит 10 % авансом?',set:{pre:10},hint:'b',l:[L(0,'Сумма та же, но появился аванс. Теперь заявка идёт к контролёру.')]},
  fine:{q:'А какой штраф за ошибку?',gap:1,l:[L(0,'Про штраф в регламенте ничего нет. Я передала вопрос автору курса.')]},
  big:{q:'А если сумма 120 тысяч?',set:{sum:12e4},hint:'b',l:[L(0,'Сумма выше ста тысяч, поэтому без контролёра уже нельзя.')]}};
-let S,last=performance.now(),typer;
+let S,last=performance.now(),pending,notice;
+// Один таймер на весь вопрос. Выбор другого варианта отменяет и набор, и отложенный ответ.
+function cancelQuestion(){clearTimeout(pending)}
+function reset(k='buy'){
+ cancelQuestion();clearTimeout(notice);
+ $('.toast')?.remove();document.querySelectorAll('.menu.open').forEach(m=>m.classList.remove('open'));
+ S=fresh(k);draw();
+}
 const fresh=(k='buy')=>({v:'learn',k,plan:CRS[k].plan.map(id=>({id,k:id,from:0})),i:0,t:0,mode:'pause',c:{...SEG[CRS[k].plan[0]].c},hide:1,step:0,marks:[],asked:[],gap:'',draft:0,hot:''});
 const seg=p=>SEG[p.id],dur=p=>(p.to??seg(p).l.reduce((n,l)=>n+l.d,0))-p.from,cur=()=>S.plan[S.i],total=()=>S.plan.reduce((n,p)=>n+dur(p),0),start=i=>S.plan.slice(0,i).reduce((n,p)=>n+dur(p),0);
 function line(){let t=S.t+cur().from;const l=seg(cur()).l;for(let i=0;i<l.length;i++){if(t<l[i].d||i===l.length-1)return i;t-=l[i].d}}
 function scene(){const s=seg(cur());S.c={...(s.c||S.c)};S.hide=0;S.hot='';for(let i=0;i<=line();i++){const x=s.l[i].set;if(x){if('hide'in x)S.hide=x.hide;if(x.sum)S.c.sum=x.sum;if('step'in x)S.step=x.step}}}
-function go(i,t=0){S.i=i;S.t=t;S.reply=null;scene();S.mode='play';draw()}
+function go(i,t=0){cancelQuestion();S.i=i;S.t=t;S.reply=null;scene();S.mode='play';draw()}
 function next(){const s=seg(cur());if(s.quiz&&!S.solved){S.mode='quiz';draw();return}S.i<S.plan.length-1?go(S.i+1):(S.mode='end',draw())}
 /* вопрос */
-function listen(k){if(S.mode==='end')return;clearInterval(typer);S.back??={mode:S.mode==='free'||S.mode==='reply'?'play':S.mode};S.mode='listen';S.heard='';S.reply=null;draw();
- const key=k||CRS[S.k].q.find(x=>!S.asked.includes(x))||CRS[S.k].q[0],q=Q[key].q;let n=0;setTimeout(()=>{if(S.mode!=='listen')return;typer=setInterval(()=>{if(S.mode!=='listen')return clearInterval(typer);S.heard=q.slice(0,++n);say();if(n>=q.length){clearInterval(typer);setTimeout(()=>S.mode==='listen'&&think(key),650)}},34)},k?80:1300)}
-function think(k){S.mode='think';S.q=k;draw();setTimeout(()=>{if(S.mode==='think')reply(k)},900)}
+function listen(k){
+ if(S.mode==='end')return;
+ cancelQuestion();
+ S.back??={mode:S.mode==='free'||S.mode==='reply'?'play':S.mode};
+ S.mode='listen';S.heard='';S.reply=null;draw();
+ const key=k||CRS[S.k].q.find(x=>!S.asked.includes(x))||CRS[S.k].q[0],q=Q[key].q;
+ function type(){
+  if(S.mode!=='listen')return;
+  S.heard=q.slice(0,S.heard.length+1);say();
+  pending=S.heard.length<q.length?setTimeout(type,34):setTimeout(()=>think(key),650);
+ }
+ pending=setTimeout(type,k?80:1300);
+}
+function think(k){
+ if(S.mode!=='listen')return;
+ S.mode='think';S.q=k;draw();
+ pending=setTimeout(()=>{if(S.mode==='think')reply(k)},900);
+}
 function reply(k){const q=Q[k];if(!S.asked.includes(k))S.asked.push(k);S.reply=k;S.mode='reply';S.hide=0;S.rt=0;S.marks.push({p:cur().k,at:S.t+cur().from,w:q.gap?'wait':''});
  if(S.k==='sec'){S.c={open:0};S.step=2}else if(seg(cur()).k!=='case'||seg(cur()).quiz)S.c={sum:8e4,pre:0};if(q.set){Object.assign(S.c,q.set);S.hot='pre'in q.set?'pre':'sum'}if(q.gap&&!S.gap)S.gap='sent';draw()}
-function resume(){const b=S.back?.mode;S.back=null;S.reply=null;scene();S.mode=b==='quiz'?'quiz':'play';draw()}
+function resume(){cancelQuestion();const b=S.back?.mode;S.back=null;S.reply=null;scene();S.mode=b==='quiz'?'quiz':b==='pause'?'pause':'play';draw()}
 function now(){const c=cur(),at=S.t+c.from,j=S.plan.findIndex((p,i)=>i>S.i&&p.id==='b');S.back=null;const rest={id:c.id,k:c.k+'r',from:seg(c).l.slice(0,line()).reduce((n,l)=>n+l.d,0),rest:1};
  S.plan[j]={id:'cov',k:'cov',from:0};c.to=Math.max(at,.8);S.plan.splice(S.i+1,0,{id:'b',k:'b',from:0,own:1},rest);go(S.i+1);toast('Тему «Когда нужен контролёр» разбираем сейчас')}
 function pick(d){S.pick=d;S.c={...SEG.c.c};if(d==='ask'){S.solved=1;S.hide=0;S.mode='right'}else S.mode='wrong';draw()}
@@ -134,7 +156,7 @@ function answer(){S.plan=S.plan.filter(p=>p.id!=='ans');const c=cur();let i=S.i+
 /* отрисовка */
 function toast(t,b,fn){$('.toast')?.remove();const e=document.createElement('div');e.className='toast';e.setAttribute('role','status');e.innerHTML=`<span>${t}</span>${b?`<button>${b}</button>`:''}`;if(b)e.lastChild.onclick=()=>{e.remove();fn()};document.body.append(e);b||setTimeout(()=>e.remove(),2800)}
 const speaker=()=>S.mode==='play'?seg(cur()).l[line()]:S.mode==='reply'?Q[S.reply].l[0]:S.mode==='right'?L(0,'Верно. Пустое поле — это не «Нет». Сначала узнаём про аванс, потом выбираем маршрут.'):S.mode==='wrong'?L(1,S.pick==='normal'?'Сумма подходит, но про аванс мы ничего не знаем. Пустое поле — это ещё не «Нет».':'К контролёру ведёт аванс, а здесь про него ничего не сказано.'):S.mode==='free'&&S.k==='sec'?L(0,S.c.open?Q.opened.l[0].text:'Не открываем и пересылаем в службу безопасности.'):S.mode==='free'?L(0,{normal:'Сумма в пределах ста тысяч, аванса нет. Обычный маршрут.',ctrl:S.c.pre?'Есть аванс, поэтому сначала к контролёру.':'Сумма выше ста тысяч, поэтому сначала к контролёру.',ask:'Про аванс ничего не сказано. Сначала спросим.'}[rule(S.c)]):null;
-function say(){const sp=speaker(),l=S.mode==='pause'||S.mode==='quiz'?seg(cur()).l[line()]:sp;$('#say').innerHTML=S.mode==='listen'?`<div class="hear"><div class="wave">${'<i></i>'.repeat(7)}</div><span class="${S.heard?'':'ph'}">${S.heard||'Слушаю вас'}</span></div>`:S.mode==='think'?'<span style="color:var(--mut)">Сверяюсь с регламентом…</span>':S.mode==='end'||!l?'':`<p><b>${NAME[l.who]}:</b> ${l.text}</p>`}
+function say(){const sp=speaker(),l=S.mode==='pause'||S.mode==='quiz'?seg(cur()).l[line()]:sp;$('#say').innerHTML=S.mode==='listen'?`<div class="hear"><div class="wave">${'<i></i>'.repeat(7)}</div><span class="${S.heard?'':'ph'}">${S.heard||'Пример вопроса…'}</span></div>`:S.mode==='think'?'<span style="color:var(--mut)">Сверяюсь с регламентом…</span>':S.mode==='end'||!l?'':`<p><b>${NAME[l.who]}:</b> ${l.text}</p>`}
 function ways(){const box=$('#case').getBoundingClientRect(),p=$('.paper').getBoundingClientRect(),sv=$('#ways');if(!box.width)return;const x0=p.right-box.left+6,y0=p.top+p.height/2-box.top,r=S.hide||S.mode==='quiz'||S.mode==='wrong'||Q[S.reply]?.gap?'':rule(S.c);
  const html=[...document.querySelectorAll('.dest:not([hidden])')].map(d=>{const b=d.getBoundingClientRect(),x1=b.left-box.left-22,y1=b.top+b.height/2-box.top,m=x0+46,on=d.dataset.d===r;return{on,h:`<path class="way ${on?'on '+(S.drawn!==r?'go':''):''}" d="M${x0} ${y0}H${m}C${(m+x1)/2+20} ${y0} ${(m+x1)/2-30} ${y1} ${x1} ${y1}"/>${on?`<path class="way on" style="filter:none" d="M${x1-11} ${y1-10}l12 10-12 10"/>`:''}`}}).sort((a,b)=>a.on-b.on).map(x=>x.h).join('');
  const k=html+r;if(S.wk!==k){S.wk=k;sv.innerHTML=html+`<circle cx="${x0+46}" cy="${y0}" r="8" fill="#0a0e19" stroke="${r?'var(--c)':'rgba(150,170,220,.6)'}" stroke-width="4"/>`}S.drawn=r}
@@ -162,19 +184,38 @@ function draw(){
  $('#kb').innerHTML=m==='play'?'<kbd>Пробел</kbd>перебить':'';tick();requestAnimationFrame(ways);setTimeout(ways,560)}
 function tick(){const T=S.mode==='end'?total():start(S.i)+S.t;$('#time').textContent=mmss(T)+' / '+mmss(total());document.querySelectorAll('.seg .rail i').forEach((e,i)=>e.style.transform=`scaleX(${S.mode==='end'||i<S.i?1:i>S.i?0:Math.min(1,S.t/dur(cur()))})`)}
 function author(){const n=S.asked.includes('fine')?4:3;$('#author').innerHTML=S.gap==='done'||S.gap==='seen'?`<h1>Ответ добавлен в курс</h1><p class="mut" style="margin:12px 0 24px;font-size:18px">В регламенте появился § 4. Ответ увидят ${n} человека, которые спрашивали.</p><button class="btn pri" style="color:#fff" data-v="learn">Вернуться в урок</button>`
- :`<p class="mut">Вопрос без ответа · спросили ${n} человека</p><h1>Какой штраф за ошибку?</h1><div class="ag"><div class="cd"><h2>Ответьте своими словами</h2><textarea aria-label="Ответ">штрафа нет, просто вернём на доработку</textarea><button class="btn ${S.draft?'':'pri'}" style="${S.draft?'':'color:#fff'}" data-a="draft">${S.draft?'Оформить заново':'Оформить'}</button></div>${S.draft?`<div class="cd"><h2>Так будет в уроке</h2><div class="prev"><strong>Без штрафа</strong><span>Заявку вернут на доработку</span></div><p><b>§ 4.</b> За ошибку в маршруте штрафа нет. Заявку возвращают на доработку.</p><button class="btn pri" style="color:#fff" data-a="add">Добавить в курс</button></div>`:''}</div>`}
-const A={listen:()=>listen(),resume,now,next:()=>next(),toggle(){S.mode=S.mode==='play'?'pause':'play';draw()},again(){S=fresh(S.k);go(0)},draft(){S.draft=1;draw()},add(){S.gap='done';draw()}};
+ :`<p class="mut">Вопрос без ответа · спросили ${n} человека</p><h1>Какой штраф за ошибку?</h1><div class="ag"><div class="cd"><h2>Пример ответа автора</h2><textarea readonly aria-label="Пример ответа">штрафа нет, просто вернём на доработку</textarea><button class="btn ${S.draft?'':'pri'}" style="${S.draft?'':'color:#fff'}" data-a="draft">${S.draft?'Оформить заново':'Оформить'}</button></div>${S.draft?`<div class="cd"><h2>Так будет в уроке</h2><div class="prev"><strong>Без штрафа</strong><span>Заявку вернут на доработку</span></div><p><b>§ 4.</b> За ошибку в маршруте штрафа нет. Заявку возвращают на доработку.</p><button class="btn pri" style="color:#fff" data-a="add">Добавить в курс</button></div>`:''}</div>`}
+const A={listen:()=>listen(),resume,now,next:()=>next(),toggle(){S.mode=S.mode==='play'?'pause':'play';draw()},again(){reset(S.k);go(0)},draft(){S.draft=1;draw()},add(){S.gap='done';draw()}};
 document.addEventListener('click',e=>{const b=e.target.closest('button');document.querySelectorAll('.menu').forEach(m=>{if(!b||b.dataset.m!==m.id)m.classList.remove('open')});if(!b)return;const d=b.dataset;
- if(d.v){const was=S.v;S.v=d.v;if(S.mode==='play')S.mode='pause';draw();if(d.v==='learn'&&was==='author'&&S.gap==='done')setTimeout(()=>toast('Автор ответил про штраф','Посмотреть',answer),500)}
- else if(d.k){clearInterval(typer);S=fresh(d.k);S.wk='';draw()}else if('o'in d){S.back??={mode:S.mode};S.c.open=S.c.open?0:1;S.step=2;S.mode='free';S.reply=null;draw()}
+ if(d.v){const was=S.v;clearTimeout(notice);
+  if(S.mode==='listen'||S.mode==='think')resume();
+  S.v=d.v;if(S.mode==='play')S.mode='pause';draw();if(d.v==='learn'&&was==='author'&&S.gap==='done')notice=setTimeout(()=>toast('Автор ответил про штраф','Посмотреть',answer),500)}
+ else if(d.k){reset(d.k)}else if('o'in d){S.back??={mode:S.mode};S.c.open=S.c.open?0:1;S.step=2;S.mode='free';S.reply=null;draw()}
  else if(d.q)listen(d.q);else if(d.m)$('#'+d.m).classList.toggle('open');
  else if(d.sum||d.pre){S.back??={mode:S.mode};if(d.sum){S.c.sum=+d.sum;S.hot='sum'}else{S.c.pre=d.pre==='x'?null:+d.pre;S.hot='pre'}S.mode='free';S.reply=null;S.hide=0;draw()}
  else if(d.d&&(S.mode==='quiz'||S.mode==='wrong'))pick(d.d);else if(d.s){S.back=null;S.solved=0;go(+d.s)}else if(d.a)A[d.a]()});
-document.addEventListener('keydown',e=>{if(e.code==='Space'&&S.v==='learn'&&!/TEXTAREA/.test(e.target.tagName)){e.preventDefault();if(!e.repeat)S.mode==='listen'?(clearInterval(typer),resume()):['think','end'].includes(S.mode)||listen()}if(e.key==='Escape'&&S.mode==='listen'){clearInterval(typer);resume()}});
-if(parent!==window)document.addEventListener('keydown',e=>{const d={ArrowRight:1,PageDown:1,ArrowLeft:-1,PageUp:-1}[e.key];d&&parent.postMessage('deck:'+d,'*')});
-document.addEventListener('keyup',e=>e.code==='Space'&&S.v==='learn'&&e.preventDefault());
+function interrupt(){
+ if(S.v!=='learn')return;
+ if(S.mode==='listen')resume();else if(!['think','end'].includes(S.mode))listen();
+}
+document.addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.altKey||e.metaKey||e.target.closest('textarea,input,select,[contenteditable]'))return;
+ if(e.code==='Space'&&S.v==='learn'){
+  e.preventDefault();
+  if(!e.repeat)interrupt();
+ }
+ if(e.key==='Escape'&&S.mode==='listen')resume();
+ const d={ArrowRight:1,PageDown:1,ArrowLeft:-1,PageUp:-1}[e.key];
+ if(d&&parent!==window){e.preventDefault();if(!e.repeat)parent.postMessage('deck:'+d,'*')}
+});
+if(parent!==window)addEventListener('message',e=>{
+ if(e.source!==parent)return;
+ if(e.data==='deck:reset')reset();
+ if(e.data==='deck:space')interrupt();
+});
 $('#hosts').innerHTML=['mira','lev'].map((k,i)=>`<div class="host"><div class="ava" style="background:${LOOK[k].bg}">${person(k)}</div>${NAME[i]}</div>`).join('');
 $('#ms').innerHTML=[46e3,8e4,1e5,12e4].map(n=>`<button data-sum="${n}">${rub(n)}</button>`).join('');$('#mp').innerHTML=[['0','Нет'],['10','10 %'],['x','Не указано']].map(([k,t])=>`<button data-pre="${k}">${t}</button>`).join('');
+if(parent!==window)$('.demo-tag').hidden=true;
 S=fresh();draw();addEventListener('resize',()=>{S.wk='';draw()});document.fonts.ready.then(()=>{S.wk='';ways()});
 (function loop(n){const dt=Math.min(.1,(n-last)/1000);last=n;if(S.v==='learn'){if(S.mode==='play'){const b=line();S.t+=dt;if(S.t>=dur(cur()))next();else{if(line()!==b){const o=S.hide+'|'+S.c.sum;scene();if(o.split('|')[1]!=S.c.sum)S.hot='sum';draw()}else tick()}}
  const sp=S.mode==='pause'?null:speaker();if(['reply','right','wrong','free'].includes(S.mode))S.rt=(S.rk===S.mode+S.reply+S.pick+JSON.stringify(S.c)?S.rt:0)+dt,S.rk=S.mode+S.reply+S.pick+JSON.stringify(S.c);
