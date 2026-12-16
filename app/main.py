@@ -117,7 +117,7 @@ def create_app(
         if settings.tts_model and settings.llm_api_key.get_secret_value():
             engines = {settings.tts_model: Cloud(settings, budget=budget)} | engines
         voice = speech or Speech(engines, audio_dir)
-        service = Service(store, teacher or Teacher(llm), voice)
+        service = Service(store, teacher or Teacher(llm), voice, warm=not demo)
         service.recover()
         app.state.service = service
         yield
@@ -225,7 +225,7 @@ def create_app(
     async def publish(course_id: str) -> dict[str, Any]:
         return public(service().publish(course_id))
 
-    @app.post("/api/courses/{course_id}/sessions")
+    @app.post("/api/courses/{course_id}/sessions", dependencies=[Depends(often)])
     async def start(course_id: str) -> dict[str, Any]:
         return public(service().create_session(course_id))
 

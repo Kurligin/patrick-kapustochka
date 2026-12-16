@@ -38,8 +38,13 @@ class Window:
     def __init__(self, count: int, seconds: float) -> None:
         self._count, self._seconds = count, seconds
         self._hits: dict[str, deque[float]] = {}
+        self._lock = threading.Lock()  # синхронные зависимости FastAPI идут в пуле потоков
 
     def hit(self, key: str) -> None:
+        with self._lock:
+            self._hit(key)
+
+    def _hit(self, key: str) -> None:
         now = time.monotonic()
         for name in [k for k, v in self._hits.items() if v[-1] < now - self._seconds]:
             del self._hits[name]  # старые адреса не копим

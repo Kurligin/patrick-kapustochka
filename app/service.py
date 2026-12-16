@@ -104,8 +104,9 @@ def split_lines(text: str) -> list[str]:
 
 
 class Service:
-    def __init__(self, store: Store, teacher: Teacher, speech: Speech) -> None:
+    def __init__(self, store: Store, teacher: Teacher, speech: Speech, warm: bool = True) -> None:
         self.store = store
+        self.warm = warm  # будить модель при старте урока: нужно только локальной
         self.teacher = teacher
         self.speech = speech
         self._tasks: set[asyncio.Task[None]] = set()
@@ -391,7 +392,8 @@ class Service:
                 recaps=course.recaps,
             )
             self.store.save(session)
-        self.spawn(self.teacher.warm())
+        if self.warm:
+            self.spawn(self.teacher.warm())
         return session
 
     def set_cursor(self, session_id: str, cursor: Cursor) -> Cursor:
