@@ -33,6 +33,7 @@
 
 ## Артефакты для жюри
 
+- **Выпуск v0.1: презентация, ролики, текст выступления одним архивом** — https://github.com/Kurligin/patrick-kapustochka/releases/tag/v0.1
 - **Работающий стенд** — https://ledokol.kurligin.ru
 - **Презентация, PDF** — [docs/defense/strict/Живой разбор.pdf](docs/defense/strict/Живой%20разбор.pdf)
 - **Презентация, PPTX** — [docs/defense/strict/Живой разбор.pptx](docs/defense/strict/Живой%20разбор.pptx)
