@@ -18,3 +18,10 @@ class Settings(BaseSettings):
     data_dir: Path = ROOT / "data"
     voices_dir: Path = ROOT / "voices"
     web_dir: Path = ROOT / "web"
+    host: str = "127.0.0.1"
+    port: int = 8017
+    # открытый показ: без загрузки документов, правки курса по паролю, платные вызовы под лимитом
+    demo_mode: bool = False
+    demo_author_password: SecretStr = SecretStr("")
+    demo_daily_llm_calls: int = 300
+    demo_ip_questions: int = 20  # за 10 минут с одного адреса

@@ -2,11 +2,12 @@
 
 import logging
 import re
+import secrets
 from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
 from typing import Annotated, Any
 
-from fastapi import FastAPI, File, Request, UploadFile
+from fastapi import Depends, FastAPI, File, Request, UploadFile
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import FileResponse, JSONResponse, Response
 from fastapi.staticfiles import StaticFiles
@@ -16,6 +17,7 @@ from starlette.exceptions import HTTPException
 from app.config import Settings
 from app.documents import MAX_FILE_BYTES
 from app.errors import AppError
+from app.limits import Budget, Window
 from app.llm import LLM
 from app.models import (
     PRIVATE_COURSE,
@@ -103,14 +105,17 @@ def create_app(
 ) -> FastAPI:
     settings = settings or Settings()
     audio_dir = settings.data_dir / "audio"
+    demo = settings.demo_mode
+    budget = Budget(settings.demo_daily_llm_calls if demo else None)
+    questions_window = Window(settings.demo_ip_questions, 600)
 
     @asynccontextmanager
     async def lifespan(app: FastAPI) -> AsyncIterator[None]:
-        llm = LLM(settings)
+        llm = LLM(settings, budget=budget)
         store = Store(settings.data_dir / "app.db")
         engines: dict[str, Synthesize] = {"piper": Piper(settings.voices_dir)}
         if settings.tts_model and settings.llm_api_key.get_secret_value():
-            engines = {settings.tts_model: Cloud(settings)} | engines
+            engines = {settings.tts_model: Cloud(settings, budget=budget)} | engines
         voice = speech or Speech(engines, audio_dir)
         service = Service(store, teacher or Teacher(llm), voice)
         service.recover()
@@ -125,6 +130,25 @@ def create_app(
 
     def service() -> Service:
         return app.state.service
+
+    def author(request: Request) -> None:
+        """На открытом показе курс меняют и тратят деньги на модель только по паролю автора."""
+        if not demo:
+            return
+        given = request.headers.get("X-Author-Password", "").encode()
+        password = settings.demo_author_password.get_secret_value().encode()
+        if not password or not secrets.compare_digest(given, password):
+            raise AppError("Нужен пароль автора", 401)
+
+    def often(request: Request) -> None:
+        if demo:
+            questions_window.hit(request.client.host if request.client else "")
+
+    def no_uploads() -> None:
+        if demo:
+            raise AppError("Новые документы здесь не загружаются: откройте готовые курсы", 403)
+
+    authored = [Depends(author)]
 
     @app.exception_handler(AppError)
     async def app_error(_: Request, error: AppError) -> JSONResponse:
@@ -145,6 +169,10 @@ def create_app(
     async def crash(_: Request, error: Exception) -> JSONResponse:
         return JSONResponse({"detail": "Внутренняя ошибка сервера"}, 500)
 
+    @app.get("/api/features")
+    async def features() -> dict[str, bool]:
+        return {"uploads": not demo, "voice": service().speech.can_recognize()}
+
     @app.get("/api/presets")
     async def presets() -> dict[str, Any]:
         voices = [{"id": k, "title": v.title, "gender": v.gender} for k, v in VOICES.items()]
@@ -157,7 +185,7 @@ def create_app(
             for c in reversed(service().store.all(Course))
         ]
 
-    @app.post("/api/courses")
+    @app.post("/api/courses", dependencies=[Depends(no_uploads)])
     async def upload(
         files: Annotated[list[UploadFile] | None, File()] = None,
         file: Annotated[UploadFile | None, File()] = None,
@@ -181,19 +209,19 @@ def create_app(
     async def course(course_id: str) -> dict[str, Any]:
         return public(service().store.get(Course, course_id))
 
-    @app.put("/api/courses/{course_id}/hosts")
+    @app.put("/api/courses/{course_id}/hosts", dependencies=authored)
     async def hosts(course_id: str, body: HostsIn) -> dict[str, Any]:
         return public(service().set_hosts(course_id, body.hosts))
 
-    @app.put("/api/courses/{course_id}/issues/{issue_id}")
+    @app.put("/api/courses/{course_id}/issues/{issue_id}", dependencies=authored)
     async def issue(course_id: str, issue_id: str, body: AnswerIn) -> dict[str, Any]:
         return public(await service().answer_issue(course_id, issue_id, body.answer))
 
-    @app.put("/api/courses/{course_id}/topics/{topic_id}")
+    @app.put("/api/courses/{course_id}/topics/{topic_id}", dependencies=authored)
     async def topic(course_id: str, topic_id: str, body: TopicIn) -> dict[str, Any]:
         return public(service().set_topic(course_id, topic_id, body.enabled))
 
-    @app.post("/api/courses/{course_id}/publish")
+    @app.post("/api/courses/{course_id}/publish", dependencies=authored)
     async def publish(course_id: str) -> dict[str, Any]:
         return public(service().publish(course_id))
 
@@ -209,12 +237,12 @@ def create_app(
     async def cursor(session_id: str, body: Cursor) -> Cursor:
         return service().set_cursor(session_id, body)
 
-    @app.post("/api/stt")
+    @app.post("/api/stt", dependencies=[Depends(often)])
     async def stt(request: Request) -> dict[str, str]:
         data = await read_limited(request, MAX_STT_BYTES)
         return {"text": await service().speech.recognize(data)}
 
-    @app.post("/api/sessions/{session_id}/ask")
+    @app.post("/api/sessions/{session_id}/ask", dependencies=[Depends(often)])
     async def ask(session_id: str, body: AskIn) -> dict[str, Any]:
         return await service().ask(session_id, body.text, body.item_id)
 
@@ -222,7 +250,7 @@ def create_app(
     async def tell_now(session_id: str, body: TellNowIn) -> dict[str, Any]:
         return service().tell_now(session_id, body.topic_id, body.item_id)
 
-    @app.post("/api/sessions/{session_id}/quiz/{quiz_id}")
+    @app.post("/api/sessions/{session_id}/quiz/{quiz_id}", dependencies=[Depends(often)])
     async def quiz(session_id: str, quiz_id: str, body: QuizIn) -> dict[str, Any]:
         return await service().answer_quiz(session_id, quiz_id, body.choice, body.text, body.skip)
 
@@ -230,11 +258,11 @@ def create_app(
     async def questions(course_id: str) -> list[dict[str, Any]]:
         return [public(question) for question in service().questions(course_id)]
 
-    @app.post("/api/questions/{question_id}/draft")
+    @app.post("/api/questions/{question_id}/draft", dependencies=authored)
     async def draft(question_id: str, body: NotesIn) -> dict[str, str | None]:
         return await service().draft(question_id, body.notes)
 
-    @app.post("/api/questions/{question_id}/approve")
+    @app.post("/api/questions/{question_id}/approve", dependencies=authored)
     async def approve(question_id: str, body: ApproveIn) -> dict[str, Any]:
         return public(await service().approve(question_id, body.title, body.text))
 

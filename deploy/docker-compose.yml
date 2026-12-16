@@ -1,0 +1,20 @@
+name: ledokol
+services:
+  lesson:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    image: patrick-kapustochka:stand
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8100:8000"
+    volumes:
+      - ./data:/data
+    env_file: .env
+    environment:
+      DEMO_MODE: "1"
+      HTTPS_PROXY: ${HTTPS_PROXY:-}
+      NO_PROXY: localhost,127.0.0.1
+      FORWARDED_ALLOW_IPS: "*" # адрес ученика берём из X-Forwarded-For от Caddy
+    mem_limit: 1500m
+    cpus: 1.5

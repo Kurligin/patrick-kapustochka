@@ -4,9 +4,11 @@ import logging
 
 import uvicorn
 
+from app.config import Settings
 from app.main import create_app
 
 if __name__ == "__main__":
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s %(message)s")
     logging.getLogger("httpx").setLevel(logging.WARNING)
-    uvicorn.run(create_app(), host="127.0.0.1", port=8017)
+    settings = Settings()
+    uvicorn.run(create_app(settings), host=settings.host, port=settings.port)

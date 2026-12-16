@@ -1,8 +1,8 @@
 """Строгая версия защиты:
-uv run -q --no-project --with playwright --with pillow --with python-pptx python build.py [папка снимков]
+uv run -q --no-project --with playwright --with pillow --with python-pptx --with segno python build.py [папка снимков]
 
 Собирает index.html, «Живой разбор.pdf» и «Живой разбор.pptx» (слайды картинками, ролики встроены,
-текст выступления из speech.md в заметках). Палитра РТУ МИРЭА и акцент «Лоции», шрифты Geologica
+текст выступления из speech.md в заметках). QR стенда — segno. Палитра РТУ МИРЭА и акцент «Лоции», шрифты Geologica
 и Golos. Фон тёмных слайдов — bg.py, ролики — films/.
 """
 
@@ -11,6 +11,7 @@ import sys
 from io import BytesIO
 from pathlib import Path
 
+import segno
 from playwright.sync_api import sync_playwright
 from pptx import Presentation
 from pptx.util import Emu
@@ -58,7 +59,6 @@ svg,img{display:block}
 .dk .pg{color:var(--sky)}
 .hr{border-top:2px solid var(--line)}
 .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:56px}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:28px}
 .s{font-size:24px;color:var(--muted);font-weight:400;line-height:1.29}
 .dk{background:var(--navy);color:white}
 .dk h2{color:white}
@@ -400,7 +400,7 @@ light(
 )
 # Технические схемы: сплошной контур — прототип, пунктир — план на семестр.
 CSS += """
-.pilot>svg,.body>svg{position:absolute;inset:0;overflow:visible}
+.body>svg{position:absolute;inset:0;overflow:visible}
 .node,.bx{position:absolute;display:flex;flex-direction:column;justify-content:center;line-height:1.2;padding:0 20px;background:#F5F8FC;border:2px solid var(--line);border-radius:8px}
 .node p:first-child,.bx b{font-size:30px;font-weight:600;letter-spacing:-.01em}
 .node p+p,.bx span{font-size:25px;margin-top:8px;line-height:1.24;color:var(--muted)}
@@ -439,44 +439,29 @@ CSS += """
 .local{position:absolute;bottom:0;left:0;right:0;display:grid;grid-template-columns:224px repeat(4,1fr);gap:30px;align-items:center;background:var(--wash);padding:28px 32px;border-radius:10px;font-size:25px}
 .local h3{font-size:28px;color:var(--blue)}
 .local b{line-height:1.6}
-/* Проверка кейса и этапы пилота */
-.proof{display:grid;grid-template-columns:546px 1fr;gap:68px}
-.shots img{width:100%;height:304px;object-fit:cover;object-position:top;border-radius:8px;border:2px solid var(--line);box-shadow:0 14px 30px #0B2D5012}
-.shots p{margin:14px 0 40px;font-size:26px;font-weight:500}
-.items{display:grid;grid-template-columns:1fr 1fr;gap:26px 34px;margin-top:32px}
-.items>div{display:flex;align-items:center;gap:16px;line-height:1.24;font-size:27px}
-.proof h3{font-size:38px}
-.proof .hr{padding-top:37px;margin-top:44px}
-.road{display:flex;gap:18px}
-.phase{position:relative;padding-left:28px;display:grid;gap:10px;align-content:start}
-.phase:before{content:'';position:absolute;top:22px;left:32px;right:12px;height:2px;background:var(--line)}
-.phase:first-child{padding-left:0}
-.phase:last-child:before{display:none}
-.phase b{position:relative;width:max-content;background:white;padding-right:28px;color:var(--blue);font:600 32px var(--disp)}
-.phase h3{margin-top:15px;font-size:34px}
-.phase p{padding-right:28px;font-size:27px}
-.phase:not(:last-child):after{content:'';position:absolute;width:16px;height:16px;right:13px;border:solid var(--blue);border-width:2px 2px 0 0;transform:rotate(45deg);top:14px}
-.team{position:absolute;inset:273px 0 auto;padding-top:27px}
-.team>div{display:grid;grid-template-columns:repeat(5,1fr);gap:38px;margin-top:26px}
-.team b{display:block;font-size:30px;letter-spacing:-.01em;margin:12px 0 7px}
-.team p{font-size:26px;color:var(--muted)}
-.scope{position:absolute;inset:auto 0 0;background:var(--wash);border-radius:10px;padding:30px 38px;gap:65px;font-size:27px}
-.scope h3{font-size:31px;margin-bottom:8px;color:var(--blue)}
-.pilot{position:absolute;inset:0 auto auto 0;width:892px}
-.pilot h3,.risks h3{font-size:38px}
-.pilot .bx{padding:0 20px}
-.pilot .bx b{font-size:28px}
-.pilot .bx span{font-size:24px}
-.pilot .day{background:var(--violet);border-color:var(--violet);color:white}
-.pilot .day span{color:#EFE6FE}
-.metric{position:absolute;top:539px;left:0;width:885px;font-size:27px;font-weight:500;color:var(--violet)}
-.risks{position:absolute;inset:0 0 auto 954px}
-.risks div{padding:18px 0}
-.risks b{font-size:30px}
-.risks p{margin-top:6px;font-size:27px;color:var(--muted)}
-.needs{position:absolute;inset:auto 0 0;display:grid;grid-template-columns:.94fr .9fr 1.18fr 1fr;gap:24px;color:white;background:var(--navy);padding:38px 44px;border-radius:12px}
-.needs b{font:600 40px var(--disp);color:var(--lilac);letter-spacing:-.02em}
-.needs p{font-size:26px;margin-top:7px;color:var(--wash)}
+/* Финал: план, пилот, риски и стенд на тёмном фоне. */
+.dk .symbol{color:var(--sky)}
+.dk .body h3{font-size:32px}
+.weeks{position:absolute;left:0;right:470px;top:0;display:flex;gap:28px}
+.weeks>div{border-top:4px solid var(--lilac);padding-top:16px}
+.weeks b{font:600 28px var(--disp);color:var(--lilac)}
+.weeks h3{margin-top:6px}
+.weeks p,.crew p,.trial p,.threat p{font-size:24px;color:var(--sky);margin-top:6px;line-height:1.28}
+.crew{position:absolute;left:0;right:470px;top:232px;padding-top:24px;border-top:2px solid #ffffff30}
+.crew>div{display:grid;grid-template-columns:repeat(5,1fr);gap:26px;margin-top:18px}
+.crew b{display:flex;align-items:center;gap:12px;font-size:27px;white-space:nowrap}
+.trial{position:absolute;left:0;width:610px;top:452px;padding-top:24px;border-top:2px solid #ffffff30}
+.groups{display:flex;gap:12px;margin:18px 0 8px}
+.groups span{border:2px solid var(--sky);border-radius:8px;padding:8px 16px;font-size:25px;font-weight:500;white-space:nowrap}
+.groups .ours{background:var(--violet);border-color:var(--violet)}
+.threat{position:absolute;left:660px;right:470px;top:452px;padding-top:24px;border-top:2px solid #ffffff30}
+.threat div{margin-top:10px}
+.threat b{font-size:26px}
+.threat p{margin-top:2px}
+.qr{position:absolute;right:0;top:0;width:420px;background:white;border-radius:20px;padding:40px 40px 34px;color:var(--navy);text-align:center}
+.qr svg{width:340px;height:340px}
+.qr p{font:600 32px var(--disp);margin-top:24px}
+.qr span{display:block;font-size:22px;margin-top:4px;color:var(--muted)}
 @media screen and (prefers-reduced-motion:no-preference){section.on .body,section.on .player,section.on .scene{animation:appear .24s ease-out}
 @keyframes appear{from{opacity:0;transform:translateY(12px)}}
 }
@@ -529,7 +514,7 @@ light(
         416,
         14,
         800,
-        '<h3 style="font-size:34px">Сервер <span class="g" style="font-weight:600">&nbsp;Python, FastAPI · в плане Pipecat</span></h3>',
+        '<h3 style="font-size:34px">Сервер <span class="g" style="font-weight:600">&nbsp;Python, FastAPI · Pipecat за семестр</span></h3>',
     )
     + ab(
         416,
@@ -550,9 +535,9 @@ light(
         ab(1340, 74 + 140 * k, 360, 130, t, d)
         for k, (t, d) in enumerate(
             [
-                ("Языковая", "Qwen, GPT по API · в плане YandexGPT"),
+                ("Языковая", "Qwen, GPT по API · YandexGPT за семестр"),
                 ("Распознавание", "GigaAM, Whisper"),
-                ("Голоса", "Silero, Piper, ElevenLabs · в плане SpeechKit"),
+                ("Голоса", "Silero, Piper, ElevenLabs · SpeechKit за семестр"),
             ]
         )
     )
@@ -724,50 +709,9 @@ light(
 )
 
 
-def tick(c):
-    return f'<svg style="position:static;flex:none" width="36" height="36" viewBox="0 0 50 50" fill="none" stroke="{c}" stroke-linecap="round" stroke-linejoin="round"><circle cx="25" cy="25" r="22" stroke-width="3"/><path d="M15 25.5l7 7 13-14" stroke-width="3.6"/></svg>'
-
-
-todo = '<svg style="position:static;flex:none" width="36" height="36" viewBox="0 0 50 50"><circle cx="25" cy="25" r="22" fill="none" stroke="#8FA3B8" stroke-width="3" stroke-dasharray="6 5"/></svg>'
-
-
-def row(ic, t):
-    return f"<div>{ic}<p>{t}</p></div>"
-
-
-done = [
-    "Двое ведущих на экране",
-    "Вопрос прямо во время речи",
-    "Отмена старого продолжения",
-    "Перестройка плана",
-    "Ответ с пунктом документа",
-    "Сообщение, что ответа нет",
-    "Пауза и продолжение",
-    "Проверка понимания",
-    "Создание и публикация курса",
-    "Замена языковой модели",
-]
-left = [
-    "Голосовой диалог без кнопки",
-    "Смена условия на экране",
-    "Вход и три роли",
-    "Лимит расходов на человека",
-    "Гибридный поиск и реранкер",
-    "Работа многих слушателей сразу",
-]
-light(
-    "Соответствие требованиям кейса",
-    '<div class="proof"><div class="shots"><img src="../img/p-studio.jpg" alt="Редактор курса"><p>«Перекличка»: редактор курса</p><img src="../img/p-later.jpg" alt="Плеер урока"><p>Видеоурок: плеер с вопросами</p></div>'
-    + '<div><h3 class="b">Работает в двух прототипах</h3><div class="items">'
-    + "".join(row(tick("var(--blue)"), x) for x in done)
-    + '</div><h3 class="g hr">План на семестр</h3><div class="items">'
-    + "".join(row(todo, x) for x in left)
-    + "</div></div></div>",
-)
-
-ph = [
+weeks = [
     (4, "1–4", "Перебить и перестроить", "Живой голос без кнопки, вопрос меняет сцену"),
-    (5, "5–9", "Портал целиком", "Вход, роли, прогресс, RAG, лимиты"),
+    (5, "5–9", "Портал для одной компании", "Вход, роли, прогресс, RAG, лимиты на одном сервере"),
     (5, "10–14", "Пилот", "Сравниваем наш урок с записью и чатом"),
 ]
 team = [
@@ -775,66 +719,33 @@ team = [
     ("ИИ и поиск", "RAG, замеры, план урока, расходы"),
     ("Интерфейс", "Сцены, ведущие, кабинет автора"),
     ("Речь и качество", "Перебивание, голоса, задержки, тесты"),
-    ("Методика", "Курсы, задачи для проверки, пилот"),
+    ("Методика", "Курсы, задачи, пилот"),
 ]
-scope = [
-    ("Первая версия (MVP)", "Одна компания и полный путь: документ, урок, вопрос, ответ автора"),
-    ("Полный продукт", "Много компаний, установка у заказчика, связь с его системой обучения"),
+risk = [
+    ("ИИ ошибётся в ответе", "Покажем источник, спорное передадим автору"),
+    ("Автор не отвечает", "Покажем ему сначала самые частые вопросы"),
+    ("Ответ приходит долго", "Урок озвучен заранее, вживую — только ответ"),
 ]
-light(
-    "План работ и&nbsp;распределение задач",
-    '<div class="road">'
+STAND = "https://ledokol.kurligin.ru"
+qr = segno.make(STAND, error="m").svg_inline(dark="#0B2D50", scale=1, border=0, omitsize=True)
+S.append(
+    '<!--dk--><img class="bg" src="assets/bg-dark.jpg" alt=""><h2>План работ, пилот и&nbsp;риски</h2><div class="body">'
+    + '<div class="weeks">'
     + "".join(
-        f'<div class="phase" style="flex:{w}"><b>Недели {n}</b><h3>{t}</h3><p>{d}</p></div>'
-        for w, n, t, d in ph
+        f'<div style="flex:{w}"><b>Недели {n}</b><h3>{t}</h3><p>{d}</p></div>' for w, n, t, d in weeks
     )
-    + "</div>"
-    + '<div class="hr team"><h3>Распределение задач</h3><div>'
+    + '</div><div class="crew"><h3>Команда из 5 человек</h3><div>'
     + "".join(
-        f"<div>{icon(pic, 45)}<b>{a}</b><p>{b}</p></div>"
+        f"<div><b>{icon(pic, 36)}{a}</b><p>{b}</p></div>"
         for (a, b), pic in zip(team, ("server", "search", "screen", "audio", "book"), strict=True)
     )
-    + "</div></div>"
-    + '<div class="split scope">'
-    + "".join(f"<div><h3>{a}</h3><p>{b}</p></div>" for a, b in scope)
-    + "</div>",
-)
-
-risk = [
-    ("Голос учит не лучше чата", "Проверим, помогает ли перестройка плана"),
-    ("ИИ ошибётся в ответе", "Покажем источник, спорное передадим автору"),
-    ("Автор не отвечает", "Сначала показываем ему самые частые вопросы"),
-    ("Ответ приходит долго", "Урок озвучен заранее, вживую готовим только ответ"),
-]
-needs = [
-    ("5 человек", "в команде на семестр"),
-    ("1 сервер", "для первой версии"),
-    ("45–60 человек", "на пилот, по 15–20 в группе"),
-    ("Модели по API", "с лимитом расходов"),
-]
-light(
-    "Пилот и&nbsp;основные риски",
-    '<div class="pilot"><svg width="890" height="520">'
-    + ar
-    + "".join(ln(f"M322 {y}H371") for y in (144, 294, 444))
-    + ln("M611 294H655")
-    + "</svg><h3>Пилот</h3>"
-    + nb(0, 80, 315, 128, "Запись", "Обычный видеокурс")
-    + nb(0, 230, 315, 128, "Текст и чат", "Регламент и вопросы к ИИ")
-    + nb(0, 380, 315, 128, "Живой разбор", "Наш урок", accent=True)
-    + nb(380, 80, 225, 428, "Сразу", "Новая заявка, без подсказок")
-    + nb(664, 80, 225, 428, "Через неделю", "Повторная проверка на другой заявке")
+    + '</div></div><div class="trial"><h3>Пилот: 3 группы по 15–20 человек</h3><div class="groups">'
+    + "".join(f"<span{c}>{g}</span>" for g, c in (("Запись", ""), ("Текст и чат", ""), ("Живой разбор", ' class="ours"')))
+    + "</div><p>Новая заявка без подсказок сразу и через неделю. Сравним долю верных решений со ссылкой на регламент</p></div>"
+    + '<div class="threat"><h3>Главные риски</h3>'
+    + "".join(f"<div><b>{a}</b><p>{b}</p></div>" for a, b in risk)
     + "</div>"
-    + '<p class="metric">Сравним долю верных решений с обоснованием по регламенту.</p>'
-    + '<div class="risks"><h3>Основные риски</h3>'
-    + "".join(
-        f'<div class="{"hr" if i else ""}"><b>{a}</b><p>{b}</p></div>'
-        for i, (a, b) in enumerate(risk)
-    )
-    + "</div>"
-    + '<div class="needs">'
-    + "".join(f"<div><b>{a}</b><p>{b}</p></div>" for a, b in needs)
-    + "</div>",
+    + f'<div class="qr">{qr}<p>Работающий стенд</p><span>{STAND.removeprefix("https://")}</span></div></div>'
 )
 
 # Изолируем id маркеров разных схем в одном документе.

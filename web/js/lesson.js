@@ -1,5 +1,5 @@
 /* Урок: показ сцен, перебивание вопросом, тесты, перестройка дорожки. */
-import { api, loadSession, newSession, saved } from "./api.js";
+import { api, features, loadSession, newSession, saved } from "./api.js";
 import { $, calm, hideToast, html, icon, mmss, toast } from "./dom.js";
 import { moveMouths } from "./hosts.js";
 import { cancelMic, mic, startMic, stopMic } from "./mic.js";
@@ -247,6 +247,7 @@ function lesson({ session, render, back, viewOnly = false }) {
     pressed = true;
     interrupt();
     refresh();
+    if (!features.voice) return; // без распознавания удержание просто открывает чат
     pressTimer = setTimeout(() => {
       chat = true;
       record("hold", "#q");
@@ -624,9 +625,18 @@ function lesson({ session, render, back, viewOnly = false }) {
       ></textarea>
       <div class="acts">
         <button class="btn pri" ${busy ? "disabled" : ""}>${busy ? "Разбираем…" : "Ответить"}</button>
-        <button type="button" class="btn ${on ? "rec" : ""}" data-a="sitmic" ${busy ? "disabled" : ""}>
-          ${icon("mic")}${on ? (mic.state === "rec" ? "Готово" : "Секунду…") : "Сказать"}
-        </button>
+        ${
+          features.voice
+            ? html`<button
+                type="button"
+                class="btn ${on ? "rec" : ""}"
+                data-a="sitmic"
+                ${busy ? "disabled" : ""}
+              >
+                ${icon("mic")}${on ? (mic.state === "rec" ? "Готово" : "Секунду…") : "Сказать"}
+              </button>`
+            : ""
+        }
         ${button("skip", "Пропустить")}
       </div>
     </form>`;
@@ -671,20 +681,26 @@ function lesson({ session, render, back, viewOnly = false }) {
                     ${m.text}${m.note ? html`<small>${m.note}</small>` : ""}
                   </div>`,
               )
-            : html`<div class="mut">Спросите голосом или напишите</div>`
+            : html`<div class="mut">
+                ${features.voice ? "Спросите голосом или напишите" : "Напишите вопрос"}
+              </div>`
         }
       </div>
       ${on ? html`<div class="michint" role="status">${micHint(mic.owner)}</div>` : ""}
       <form class="ask" data-a="send">
         <textarea id="q" rows="1" maxlength="500" placeholder="Ваш вопрос" aria-label="Ваш вопрос"></textarea>
-        <button
-          type="button"
-          class="round ${on ? "rec" : ""}"
-          data-a="chatmic"
-          aria-label="${mic.state === "rec" ? "Закончить запись" : "Сказать голосом"}"
-        >
-          ${icon("mic")}
-        </button>
+        ${
+          features.voice
+            ? html`<button
+                type="button"
+                class="round ${on ? "rec" : ""}"
+                data-a="chatmic"
+                aria-label="${mic.state === "rec" ? "Закончить запись" : "Сказать голосом"}"
+              >
+                ${icon("mic")}
+              </button>`
+            : ""
+        }
         <button class="round pri" aria-label="Отправить">${icon("send")}</button>
       </form>
     </aside>`;
@@ -760,7 +776,7 @@ function lesson({ session, render, back, viewOnly = false }) {
                 data-ask
                 title="Пробел"
               >
-                ${icon("mic")}Спросить
+                ${features.voice ? icon("mic") : ""}Спросить
               </button>`
         }
       </div>

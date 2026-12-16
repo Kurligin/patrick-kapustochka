@@ -1,5 +1,5 @@
 /* Экраны ученика до урока: список курсов и страница курса. */
-import { api, loadSession, newSession, saved } from "./api.js";
+import { api, features, loadSession, newSession, saved } from "./api.js";
 import { html, mmss, plural } from "./dom.js";
 import { duo } from "./hosts.js";
 import { buildEntries, indexOfItem, topicOn, topicTitle, totalOf } from "./timeline.js";
@@ -23,7 +23,7 @@ export async function openHome() {
                 )}
               </div>`
             : html`<p class="mut" style="margin:16px 0 24px">Готовых уроков пока нет</p>
-                <a class="btn pri" href="#/owner/new">Создать курс</a>`
+                ${features.uploads ? html`<a class="btn pri" href="#/owner/new">Создать курс</a>` : ""}`
         }
       </div>`,
   };

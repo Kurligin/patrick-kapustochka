@@ -10,6 +10,7 @@ from fastapi.testclient import TestClient
 
 from app.config import Settings
 from app.errors import AppError
+from app.limits import Budget
 from app.llm import LLM
 from app.main import create_app
 from app.models import Course, Issue, Source, Spot
@@ -444,3 +445,29 @@ def test_wrong_scene_is_rewritten_once(tmp_path):
 
     assert asyncio.run(Teacher(Model())._checked("s", "u", GenLesson)).recap == "хорошо"
     assert made == []
+
+
+def test_demo_mode_closes_uploads_and_guards_author(tmp_path, speech):
+    demo = settings(tmp_path, demo_mode=True, demo_author_password="pw", demo_ip_questions=2)
+    with TestClient(create_app(demo, FakeTeacher(), speech)) as client:
+        assert client.get("/api/features").json()["uploads"] is False
+        files = {"file": ("doc.md", DOCUMENT.encode())}
+        assert client.post("/api/courses", files=files).status_code == 403
+        assert client.post("/api/courses/x/publish").status_code == 401
+        wrong = {"X-Author-Password": "nope"}
+        assert client.post("/api/courses/x/publish", headers=wrong).status_code == 401
+        right = {"X-Author-Password": "pw"}
+        assert client.post("/api/courses/x/publish", headers=right).status_code == 404
+        body = {"text": "где пропуск", "item_id": "s1-a"}
+        codes = [client.post("/api/sessions/x/ask", json=body).status_code for _ in range(3)]
+        assert codes == [404, 404, 429]
+
+
+def test_budget_stops_paid_calls_for_the_day():
+    budget = Budget(2)
+    budget.spend()
+    budget.spend()
+    with pytest.raises(AppError) as error:
+        budget.spend()
+    assert error.value.status == 429
+    Budget().spend()  # без лимита не мешает

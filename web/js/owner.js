@@ -1,5 +1,5 @@
 /* Кабинет владельца: курсы, загрузка, план, озвучка, вопросы без ответа. */
-import { api, saved, sessionKey } from "./api.js";
+import { api, features, saved, sessionKey } from "./api.js";
 import { $, html, icon, mmss, plural, toast } from "./dom.js";
 import { cancelMic, mic, startMic, stopMic } from "./mic.js";
 import { fit, focusField, preview } from "./stage.js";
@@ -68,7 +68,7 @@ export async function openOwner() {
         <div style="display:flex;align-items:center">
           <h1>Курсы</h1>
           <div class="sp"></div>
-          <a class="btn pri" href="#/owner/new">Новый курс</a>
+          ${features.uploads ? html`<a class="btn pri" href="#/owner/new">Новый курс</a>` : ""}
         </div>
         <div class="own">
           <div class="col">
@@ -117,6 +117,7 @@ export async function openOwner() {
 const uploaded = new Map(); // имена файлов, пока курс разбирается
 
 export async function openUpload(render) {
+  if (!features.uploads) throw new Error("Новые документы здесь не загружаются");
   let sending = null;
   let over = false;
   async function upload(files) {
@@ -226,7 +227,7 @@ export async function openPlan(id, render) {
       ${back()}
       <h1 style="margin-top:12px">Не удалось разобрать материалы</h1>
       <p style="margin:14px 0 24px;font-size:18px">${course.error}</p>
-      <a class="btn pri" href="#/owner/new">Загрузить другие файлы</a>
+      ${features.uploads ? html`<a class="btn pri" href="#/owner/new">Загрузить другие файлы</a>` : ""}
     </div>`;
 
   function issueView(issue) {
@@ -519,6 +520,7 @@ export async function openQuestion(courseId, questionId, render) {
     }
   }
   function micButton(owner, field) {
+    if (!features.voice) return "";
     const on = mic.owner === owner;
     return html`<button
       type="button"

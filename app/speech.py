@@ -18,6 +18,7 @@ import httpx
 
 from app.config import Settings
 from app.errors import AppError
+from app.limits import Budget
 from app.models import Host, Line
 
 Synthesize = Callable[[str, str], bytes]
@@ -71,8 +72,14 @@ def _options(threads: int) -> Any:
 class Cloud:
     """Синтез через API, совместимый с OpenAI."""
 
-    def __init__(self, settings: Settings, transport: httpx.BaseTransport | None = None) -> None:
+    def __init__(
+        self,
+        settings: Settings,
+        transport: httpx.BaseTransport | None = None,
+        budget: Budget | None = None,
+    ) -> None:
         self._model = settings.tts_model
+        self._budget = budget or Budget()
         self._http = httpx.Client(
             base_url=settings.llm_base_url,
             headers={"Authorization": f"Bearer {settings.llm_api_key.get_secret_value()}"},
@@ -87,8 +94,10 @@ class Cloud:
             "voice": VOICES[voice].cloud,
             "response_format": "pcm",
         }
+        self._budget.spend()  # кончился бюджет — скажет следующий синтез, Piper
         reply = self._http.post("/audio/speech", json=body)
         if reply.status_code == 429 or reply.status_code >= 500:
+            self._budget.spend()
             reply = self._http.post("/audio/speech", json=body)
         # тело ошибки не показываем: в нём бывает кусок ключа
         if reply.status_code != 200 or not reply.content:
@@ -182,6 +191,10 @@ class Speech:
         draft = path.with_suffix(f".{threading.get_ident()}.part")
         draft.write_bytes(data)
         os.replace(draft, path)
+
+    @staticmethod
+    def can_recognize() -> bool:
+        return any(GIGAAM.glob("*/v3_e2e_ctc.onnx"))
 
     async def recognize(self, data: bytes) -> str:
         try:

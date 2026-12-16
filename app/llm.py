@@ -10,6 +10,7 @@ from pydantic import BaseModel, ValidationError
 
 from app.config import Settings
 from app.errors import AppError
+from app.limits import Budget
 
 log = logging.getLogger(__name__)
 T = TypeVar("T", bound=BaseModel)
@@ -20,9 +21,13 @@ MODES = [(True, True), (True, False), (False, True), (False, False)]
 
 class LLM:
     def __init__(
-        self, settings: Settings, transport: httpx.AsyncBaseTransport | None = None
+        self,
+        settings: Settings,
+        transport: httpx.AsyncBaseTransport | None = None,
+        budget: Budget | None = None,
     ) -> None:
         key = settings.llm_api_key.get_secret_value()
+        self._budget = budget or Budget()
         self._model = settings.llm_model
         self._http = httpx.AsyncClient(
             base_url=settings.llm_base_url.rstrip("/") + "/",
@@ -92,6 +97,7 @@ class LLM:
         mode, retried = self._mode, False
         while True:
             body = self._body(system, user, schema, max_tokens, explain, mode)
+            self._budget.spend()
             try:
                 response = await self._http.post("chat/completions", json=body, timeout=timeout)
                 if response.status_code in (400, 422) and mode + 1 < len(MODES):
