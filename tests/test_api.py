@@ -463,6 +463,12 @@ def test_demo_mode_closes_uploads_and_guards_author(tmp_path, speech):
         assert codes == [404, 404, 429]
 
 
+def test_demo_mode_without_password_lets_anyone_be_author(tmp_path, speech):
+    demo = settings(tmp_path, demo_mode=True)
+    with TestClient(create_app(demo, FakeTeacher(), speech)) as client:
+        assert client.post("/api/courses/x/publish").status_code == 404
+
+
 def test_budget_stops_paid_calls_for_the_day():
     budget = Budget(2)
     budget.spend()

@@ -132,12 +132,12 @@ def create_app(
         return app.state.service
 
     def author(request: Request) -> None:
-        """На открытом показе курс меняют и тратят деньги на модель только по паролю автора."""
-        if not demo:
+        """Пароль автора на показе — только если он задан; без него автором входит любой."""
+        password = settings.demo_author_password.get_secret_value().encode()
+        if not demo or not password:
             return
         given = request.headers.get("X-Author-Password", "").encode()
-        password = settings.demo_author_password.get_secret_value().encode()
-        if not password or not secrets.compare_digest(given, password):
+        if not secrets.compare_digest(given, password):
             raise AppError("Нужен пароль автора", 401)
 
     def often(request: Request) -> None:
