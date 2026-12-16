@@ -6,6 +6,7 @@ uv run -q --no-project --with playwright --with pillow --with python-pptx --with
 и Golos. Фон тёмных слайдов — bg.py, ролики — films/.
 """
 
+import os
 import re
 import sys
 from io import BytesIO
@@ -426,38 +427,42 @@ CSS += """
 .price{margin-top:19px}
 .price p{font-size:26px;font-weight:500}
 .price div{display:flex;align-items:center;gap:12px;margin-top:4px;font-size:25px;line-height:1.1}
-.price i{height:18px;border-radius:0 3px 3px 0}
-.zones{display:grid;grid-template-columns:repeat(3,1fr);margin-top:32px}
-.zone{padding:0 16px}
-.zone:first-child{padding-left:0}
-.zone+.zone{border-left:2px solid var(--line);padding-left:24px}
-.zone h3{color:var(--blue);font-size:30px;white-space:nowrap}
-.zone p{font-size:25px;margin-top:20px;min-height:122px}
-.zone b{font:600 38px var(--disp);letter-spacing:-.025em;white-space:nowrap}
-.zone .s{margin-top:12px;font-size:24px}
+.price i{height:20px;border-radius:0 4px 4px 0}
+.zones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:26px}
+.zone{display:flex;flex-direction:column;padding:26px 22px 24px;border-radius:14px;background:var(--wash)}
+.zone h3{color:var(--violet);font-size:30px;white-space:nowrap}
+.zone p{font-size:24px;margin-top:12px;line-height:1.3}
+.zone .sum{margin-top:auto;padding-top:18px;color:var(--violet);white-space:nowrap}
+.zone b{font:600 72px/1 var(--disp);letter-spacing:-.04em}
+.zone .sum span{font:600 26px var(--disp);margin-left:8px}
+.zone .s{margin-top:10px;font-size:22px}
+.zone.pick{background:var(--violet);color:white}
+.zone.pick h3,.zone.pick .sum{color:white}
+.zone.pick .s{color:#E6DAFD}
+.price b{color:var(--muted)}
+.price div:first-of-type b{color:var(--violet);font-weight:700}
 .budget-note{position:absolute;bottom:158px;font-size:24px;color:var(--muted)}
-.local{position:absolute;bottom:0;left:0;right:0;display:grid;grid-template-columns:224px repeat(4,1fr);gap:30px;align-items:center;background:var(--wash);padding:28px 32px;border-radius:10px;font-size:25px}
-.local h3{font-size:28px;color:var(--blue)}
+.local{position:absolute;bottom:0;left:0;right:0;display:grid;grid-template-columns:224px repeat(4,1fr);gap:30px;align-items:center;background:#F4EEFE;padding:28px 32px;border-radius:10px;font-size:25px}
+.local h3{font-size:28px;color:var(--violet)}
 .local b{line-height:1.6}
 /* Финал: план, пилот, риски и стенд на тёмном фоне. */
 .dk .symbol{color:var(--sky)}
 .dk .body h3{font-size:32px}
 .weeks{position:absolute;left:0;right:470px;top:0;display:flex;gap:28px}
-.weeks>div{border-top:4px solid var(--lilac);padding-top:16px}
+.weeks>div{border-top:6px solid var(--lilac);padding-top:18px}
+.weeks>div:last-child{border-color:var(--violet)}
 .weeks b{font:600 28px var(--disp);color:var(--lilac)}
-.weeks h3{margin-top:6px}
-.weeks p,.crew p,.trial p,.threat p{font-size:24px;color:var(--sky);margin-top:6px;line-height:1.28}
-.crew{position:absolute;left:0;right:470px;top:232px;padding-top:24px;border-top:2px solid #ffffff30}
-.crew>div{display:grid;grid-template-columns:repeat(5,1fr);gap:26px;margin-top:18px}
-.crew b{display:flex;align-items:center;gap:12px;font-size:27px;white-space:nowrap}
-.trial{position:absolute;left:0;width:610px;top:452px;padding-top:24px;border-top:2px solid #ffffff30}
-.groups{display:flex;gap:12px;margin:18px 0 8px}
-.groups span{border:2px solid var(--sky);border-radius:8px;padding:8px 16px;font-size:25px;font-weight:500;white-space:nowrap}
+.weeks h3{margin-top:8px;font-size:38px}
+.crew{position:absolute;left:0;right:470px;top:214px;padding-top:28px;border-top:2px solid #ffffff30}
+.crew>div{display:flex;justify-content:space-between;margin-top:22px}
+.crew b{display:flex;align-items:center;gap:12px;font-size:28px;white-space:nowrap}
+.trial{position:absolute;left:0;width:600px;top:438px;padding-top:28px;border-top:2px solid #ffffff30}
+.groups{display:flex;gap:12px;margin-top:22px}
+.groups span{border:2px solid var(--sky);border-radius:8px;padding:10px 18px;font-size:27px;font-weight:500;white-space:nowrap}
 .groups .ours{background:var(--violet);border-color:var(--violet)}
-.threat{position:absolute;left:660px;right:470px;top:452px;padding-top:24px;border-top:2px solid #ffffff30}
-.threat div{margin-top:10px}
-.threat b{font-size:26px}
-.threat p{margin-top:2px}
+.threat{position:absolute;left:660px;right:470px;top:438px;padding-top:28px;border-top:2px solid #ffffff30}
+.threat p{font-size:28px;margin-top:18px}
+.threat p span{color:var(--sky)}
 .qr{position:absolute;right:0;top:0;width:420px;background:white;border-radius:20px;padding:40px 40px 34px;color:var(--navy);text-align:center}
 .qr svg{width:340px;height:340px}
 .qr p{font:600 32px var(--disp);margin-top:24px}
@@ -587,66 +592,137 @@ light(
     + at(270, 158, 594, "ответы автора на вопросы слушателей → новые статьи", "text-align:center;font-size:24px;color:var(--muted);white-space:nowrap;display:flex;justify-content:center"),
 )
 
-def R(n, g=26):
-    return [(210 + k * ((1490 + g) / n), (1490 + g) / n - g) for k in range(n)]
-
-
-rag = [
-    (
-        0,
-        "До урока",
-        [
-            ("Разбираем файлы", "PDF, Word, презентации, текст", 0),
-            ("Делим на пункты", "Помним раздел и страницу", 0),
-            ("Ищем противоречия", "Разные сроки и суммы разберёт автор", 0),
-            ("Строим два индекса", "По смыслу (BGE-M3) и по точным словам", 1),
-        ],
-    ),
-    (
-        206,
-        "Вопрос",
-        [
-            ("Уточнение", "К «а если аванс?» добавляем тему урока", 1),
-            ("Гибридный поиск", "По смыслу и по словам, 30 пунктов", 1),
-            ("Реранкер", "Оставляет 5 лучших из 30", 1),
-            ("Пишем ответ", "По найденным фрагментам", 0),
-        ],
-    ),
-    (
-        412,
-        "Проверка",
-        [
-            ("Сверяем цитату", "Код ищет её в документе дословно", 0),
-            ("Есть опора", "Показываем ответ и пункт документа", 0),
-            ("Ответа нет", "Обозначаем пробел. Вопрос — автору", 0),
-            ("Автор ответил", "После публикации пункт доступен в поиске", 0),
-        ],
-    ),
+# Слайд RAG в трёх компоновках; стрелки только короткие и прямые. Выбор — RAG_LAYOUT.
+RAG_LAYOUT = os.environ.get("RAG_LAYOUT", "a")  # a — поток, b — лестница, c — карточки
+CSS += """
+.lane{position:absolute;border-radius:16px;background:var(--wash)}
+.lane .bx:not(.plan),.card .bx:not(.plan){background:white}
+.card{position:absolute;border:2px solid var(--line);border-radius:16px;background:#F5F8FC}
+.tag{position:absolute;font:600 30px var(--disp);color:var(--blue);white-space:nowrap}
+.metric{position:absolute;border-top:2px solid var(--line);padding-top:20px}
+.metric b{font-size:30px;color:var(--blue)}
+.metric p{font-size:28px;line-height:1.36;margin-top:6px}
+.tight .bx{padding:0 14px}
+"""
+prep = [
+    ("Разбираем файлы", "PDF, Word, презентации, текст", 0),
+    ("Делим на пункты", "Помним раздел и страницу", 0),
+    ("Ищем противоречия", "Разные сроки и суммы разберёт автор", 0),
+    ("Строим два индекса", "По смыслу (BGE-M3) и по точным словам", 1),
 ]
-light(
-    "Поиск ответов по&nbsp;документам (RAG)",
-    '<svg width="1750" height="700">'
-    + ar
-    + "".join(
-        ln(f"M{x + w + 2:.0f} {y + 76}H{x + w + 20:.0f}")
-        for y, _, b in rag
-        for k, (x, w) in enumerate(R(len(b))[:-1])
-        if not (y == 412 and k == 1)
+ask = [
+    ("Уточнение", "К «а если аванс?» добавляем тему урока", 1),
+    ("Гибридный поиск", "По смыслу и по словам, 30 пунктов", 1),
+    ("Реранкер", "Оставляет 5 лучших из 30", 1),
+    ("Пишем ответ", "По найденным фрагментам", 0),
+]
+quote = ("Сверяем цитату", "Код ищет её в документе дословно", 0)
+found = ("Есть опора", "Показываем ответ и пункт документа", 0)
+gap = ("Ответа нет", "Обозначаем пробел. Вопрос — автору", 0)
+reply = ("Автор ответил", "После публикации пункт доступен в поиске", 0)
+METRIC = "30–50 контрольных вопросов. Смотрим, нашёлся ли нужный пункт, верна ли цитата и признались ли ведущие, когда ответа нет"
+
+
+def right(x, y, x2):
+    return ln(f"M{x + 4} {y}H{x2 - 4}")
+
+
+def down(x, y, y2):
+    return ln(f"M{x} {y + 4}V{y2 - 4}")
+
+
+def tag(x, y, text):
+    return f'<div class="tag" style="left:{x}px;top:{y}px">{text}</div>'
+
+
+def metric(x, y, w):
+    return f'<div class="metric" style="left:{x}px;top:{y}px;width:{w}px"><b>Замеры</b><p>{METRIC}</p></div>'
+
+
+def prep_band(h):
+    """Подготовка документа одной полосой сверху: 4 шага слева направо."""
+    w, g, bh = 386, 40, h - 82
+    boxes = "".join(nb(32 + k * (w + g), 62, w, bh, *s) for k, s in enumerate(prep))
+    arrows = "".join(right(32 + w + k * (w + g), 62 + bh // 2, 32 + (k + 1) * (w + g)) for k in range(3))
+    return f'<div class="lane" style="left:0;top:0;width:1728px;height:{h}px">{tag(32, 14, "До урока")}{boxes}</div>', arrows
+
+
+def svg(arrows):
+    # Стрелки последним слоем: фон полос и карточек их не закрывает.
+    return '<svg width="1728" height="786">' + ar + arrows + "</svg>"
+
+
+def rag_a():
+    """Один поток вопроса слева направо, развилка уходит вниз под сверкой."""
+    band, arrows = prep_band(216)
+    w, g, y, h = 263, 30, 298, 170
+    x = [k * (w + g) for k in range(6)]
+    row = ask + [quote, found]
+    boxes = '<div class="tight">' + "".join(nb(x[k], y, w, h, *s) for k, s in enumerate(row))
+    arrows += "".join(right(x[k] + w, y + h // 2, x[k + 1]) for k in range(5))
+    y2 = y + h + 64
+    boxes += nb(x[4], y2, w, h, *gap) + nb(x[5], y2, w, h, *reply) + "</div>"
+    arrows += down(x[4] + w // 2, y + h, y2) + right(x[4] + w, y2 + h // 2, x[5])
+    return band + tag(0, 250, "Вопрос") + boxes + metric(0, y2, 760) + legend(824 + 24, y2 + 36 + 22) + svg(arrows)
+
+
+def rag_b():
+    """Лестница: каждый шаг вопроса спускается на ступень, развилка внизу."""
+    pw, bw, bh, bg = 420, 372, 132, 44
+    py = [64 + k * (bh + bg) for k in range(4)]
+    lane = (
+        f'<div class="lane" style="left:0;top:0;width:{pw}px;height:748px">{tag(24, 14, "До урока")}'
+        + "".join(nb(24, py[k], bw, bh, *s) for k, s in enumerate(prep))
+        + "</div>"
     )
-    + ln("M1523 364V386H387V404")
-    + ln("M386 570V604H1140V572")
-    + ln("M1702 488H1738V76H1708")
-    + "</svg>"
-    + "".join(
-        at(0, y + 54, 190, t, "font:600 30px var(--disp);color:var(--blue)")
-        + "".join(
-            nb(round(x), y, round(w), 152, *b) for (x, w), b in zip(R(len(bs)), bs, strict=True)
-        )
-        for y, t, bs in rag
+    arrows = "".join(down(24 + bw // 2, py[k] + bh, py[k + 1]) for k in range(3))
+    w, h = 288, 150
+    cx = [480 + c * (w + 32) for c in range(4)]
+    ry = [56 + r * (h + 40) for r in range(4)]
+    steps = [  # (строка, колонка, шаг)
+        (0, 0, ask[0]), (0, 1, ask[1]),
+        (1, 1, ask[2]), (1, 2, ask[3]),
+        (2, 2, quote), (2, 3, found),
+        (3, 2, gap), (3, 3, reply),
+    ]
+    boxes = "".join(nb(cx[c], ry[r], w, h, *s) for r, c, s in steps)
+    for r in range(4):
+        c = 0 if r == 0 else 1 if r == 1 else 2
+        arrows += right(cx[c] + w, ry[r] + h // 2, cx[c + 1])
+    arrows += down(cx[1] + w // 2, ry[0] + h, ry[1]) + down(cx[2] + w // 2, ry[1] + h, ry[2]) + down(cx[2] + w // 2, ry[2] + h, ry[3])
+    return lane + tag(480, 0, "Вопрос") + boxes + metric(480, ry[2], 608) + legend(cx[3] + 24, 70 + 22) + svg(arrows)
+
+
+def rag_c():
+    """Три крупных шага вопроса карточками; внутри карточки шаги сверху вниз."""
+    band, arrows = prep_band(196)
+    cw, cg, cy, ch = 533, 64, 222, 446
+    cards = ""
+    stacks = [("Поиск", ask[:3]), ("Ответ", [ask[3], quote])]
+    for k, (name, items) in enumerate(stacks):
+        x = k * (cw + cg)
+        n, ig = len(items), 26
+        bh = (ch - 72 - (n - 1) * ig) // n
+        cards += f'<div class="card" style="left:{x}px;top:{cy}px;width:{cw}px;height:{ch}px">{tag(24, 12, name)}'
+        cards += "".join(nb(20, 56 + j * (bh + ig), cw - 40, bh, *s) for j, s in enumerate(items)) + "</div>"
+        arrows += "".join(down(x + cw // 2, cy + 56 + j * (bh + ig) + bh, cy + 56 + (j + 1) * (bh + ig)) for j in range(n - 1))
+        arrows += right(x + cw, cy + ch // 2, x + cw + cg)
+    x, bh, ig = 2 * (cw + cg), (ch - 72 - 52) // 3, 26
+    ys = [56 + j * (bh + ig) for j in range(3)]
+    cards += (
+        f'<div class="card" style="left:{x}px;top:{cy}px;width:{cw}px;height:{ch}px">{tag(24, 12, "Итог")}'
+        + "".join(nb(20, y, cw - 40, bh, *s) for y, s in zip(ys, (found, gap, reply)))
+        + "</div>"
     )
-    + '<div class="hr ab" style="left:0;right:0;top:650px;padding-top:24px;display:grid;grid-template-columns:190px 1fr 315px;gap:20px;align-items:center"><b style="font-size:30px" class="b">Замеры</b><p style="font-size:28px;line-height:1.36">30–50 контрольных вопросов. Смотрим, нашёлся ли нужный пункт, верна ли цитата и признались ли ведущие, когда ответа нет</p></div>'
-    + legend(1424, 687),
-)
+    arrows += down(x + cw // 2, cy + ys[1] + bh, cy + ys[2])
+    bottom = (
+        '<div class="hr ab" style="left:0;right:0;top:686px;padding-top:20px;display:grid;grid-template-columns:190px 1fr 315px;gap:20px;align-items:center">'
+        f'<b style="font-size:30px" class="b">Замеры</b><p style="font-size:28px;line-height:1.36">{METRIC}</p></div>'
+    )
+    return band + cards + bottom + legend(1424, 718) + svg(arrows)
+
+
+light("Поиск ответов по&nbsp;документам (RAG)", {"a": rag_a, "b": rag_b, "c": rag_c}[RAG_LAYOUT]())
 
 cost = [
     ("GigaChat 3.5, без учёта рассуждений", 24, 89),
@@ -659,21 +735,21 @@ zones = [
         "Облако в России",
         "Все модели по API",
         "Документы и голос уходят в облако",
-        "24–77 тыс. ₽",
+        "24–77",
         "при активном диалоге<br>89–288 тыс. ₽",
     ),
     (
         "Гибрид",
         "Распознавание и поиск у себя, ответы и голоса в облаке",
         "Уходят вопрос, выдержки и текст для озвучки",
-        "22–75 тыс. ₽",
+        "22–75",
         "и небольшой сервер у компании",
     ),
     (
         "Свой контур",
         "Все модели у себя, карта на 96 ГБ",
         "Документы и голос в контуре компании",
-        "≈ 210 тыс. ₽",
+        "≈ 210",
         "аренда сервера, за реплики не платим",
     ),
 ]
@@ -687,18 +763,20 @@ bars = "".join(
     f'<div class="price"><p>{name}</p>'
     + "".join(
         f'<div><i style="width:{v * 1.82:.1f}px;background:{color}"></i><b>{v}</b></div>'
-        for v, color in ((x, "var(--blue)"), (y, "var(--navy)"))
+        for v, color in ((x, "var(--violet)"), (y, "var(--lilac)"))
     )
     + "</div>"
     for name, x, y in cost
 )
 options = "".join(
-    f'<div class="zone"><h3>{n}</h3><p>{w}</p><p>{d}</p><b>{m}</b><div class="s">{e}</div></div>'
-    for n, w, d, m, e in zones
+    # Первым вариантом выделено облако: с него начинаем, если компания разрешит.
+    f'<div class="zone{" pick" if k == 0 else ""}"><h3>{n}</h3><p>{w}</p><p>{d}</p>'
+    f'<div class="sum"><b>{m}</b><span>тыс. ₽</span></div><div class="s">{e}</div></div>'
+    for k, (n, w, d, m, e) in enumerate(zones)
 )
 light(
     "Оценка затрат и&nbsp;варианты размещения",
-    '<div class="budget"><div><h3>Час урока на человека, ₽</h3><div class="key"><span><i style="background:var(--blue)"></i>8 вопросов</span><span><i style="background:var(--navy)"></i>30 реплик, активный диалог</span></div>'
+    '<div class="budget"><div><h3>Час урока на человека, ₽</h3><div class="key"><span><i style="background:var(--violet)"></i>8 вопросов</span><span><i style="background:var(--lilac)"></i>30 реплик, активный диалог</span></div>'
     + bars
     + '</div><div><h3>В месяц на 500 человек, по 2 часа каждому</h3><div class="zones">'
     + options
@@ -710,40 +788,28 @@ light(
 
 
 weeks = [
-    (4, "1–4", "Перебить и перестроить", "Живой голос без кнопки, вопрос меняет сцену"),
-    (5, "5–9", "Портал для одной компании", "Вход, роли, прогресс, RAG, лимиты на одном сервере"),
-    (5, "10–14", "Пилот", "Сравниваем наш урок с записью и чатом"),
+    (4, "1–4", "Перебить и перестроить"),
+    (5, "5–9", "Портал для одной компании"),
+    (5, "10–14", "Пилот"),
 ]
-team = [
-    ("Сервер", "Вход, роли, сессии, прогресс"),
-    ("ИИ и поиск", "RAG, замеры, план урока, расходы"),
-    ("Интерфейс", "Сцены, ведущие, кабинет автора"),
-    ("Речь и качество", "Перебивание, голоса, задержки, тесты"),
-    ("Методика", "Курсы, задачи, пилот"),
-]
+team = [("Сервер", "server"), ("ИИ и поиск", "search"), ("Интерфейс", "screen"), ("Речь", "audio"), ("Методика", "book")]
 risk = [
-    ("ИИ ошибётся в ответе", "Покажем источник, спорное передадим автору"),
-    ("Автор не отвечает", "Покажем ему сначала самые частые вопросы"),
-    ("Ответ приходит долго", "Урок озвучен заранее, вживую — только ответ"),
+    ("ИИ ошибётся", "покажем источник"),
+    ("Автор молчит", "сначала частые вопросы"),
+    ("Ответ долгий", "урок озвучен заранее"),
 ]
 STAND = "https://ledokol.kurligin.ru"
 qr = segno.make(STAND, error="m").svg_inline(dark="#0B2D50", scale=1, border=0, omitsize=True)
 S.append(
     '<!--dk--><img class="bg" src="assets/bg-dark.jpg" alt=""><h2>План работ, пилот и&nbsp;риски</h2><div class="body">'
     + '<div class="weeks">'
-    + "".join(
-        f'<div style="flex:{w}"><b>Недели {n}</b><h3>{t}</h3><p>{d}</p></div>' for w, n, t, d in weeks
-    )
+    + "".join(f'<div style="flex:{w}"><b>Недели {n}</b><h3>{t}</h3></div>' for w, n, t in weeks)
     + '</div><div class="crew"><h3>Команда из 5 человек</h3><div>'
-    + "".join(
-        f"<div><b>{icon(pic, 36)}{a}</b><p>{b}</p></div>"
-        for (a, b), pic in zip(team, ("server", "search", "screen", "audio", "book"), strict=True)
-    )
+    + "".join(f"<b>{icon(pic, 36)}{a}</b>" for a, pic in team)
     + '</div></div><div class="trial"><h3>Пилот: 3 группы по 15–20 человек</h3><div class="groups">'
     + "".join(f"<span{c}>{g}</span>" for g, c in (("Запись", ""), ("Текст и чат", ""), ("Живой разбор", ' class="ours"')))
-    + "</div><p>Новая заявка без подсказок сразу и через неделю. Сравним долю верных решений со ссылкой на регламент</p></div>"
-    + '<div class="threat"><h3>Главные риски</h3>'
-    + "".join(f"<div><b>{a}</b><p>{b}</p></div>" for a, b in risk)
+    + '</div></div><div class="threat"><h3>Главные риски</h3>'
+    + "".join(f"<p><b>{a}</b> <span>→ {b}</span></p>" for a, b in risk)
     + "</div>"
     + f'<div class="qr">{qr}<p>Работающий стенд</p><span>{STAND.removeprefix("https://")}</span></div></div>'
 )
