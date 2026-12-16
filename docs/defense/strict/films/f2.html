@@ -1,0 +1,35 @@
+<!doctype html><html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=1920, height=1080"><title>Перебил — урок перестроился</title><script src="gsap.min.js"></script><link rel="stylesheet" href="film.css"></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-width="1920" data-height="1080" data-duration="17.5"><div class="sky"></div>
+<div class="stage"><div class="world">
+<div class="item" id="les"><div class="pane"><img src="a/lesson.png" alt=""><img id="ask" src="a/ask.png" alt="" style="opacity:0"><img id="after" src="a/replan.png" alt="" style="clip-path:inset(0 0 100% 0)"></div><svg class="cur" id="c1" viewBox="0 0 24 24" width="96" height="96"><path d="M5 2.5 19.2 14l-6.6.7 3.7 7-2.9 1.5-3.6-7.1L5 20.6z" fill="#0B2D50" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+</div></div>
+<p class="title" id="t">Перебил — урок перестроился</p><img class="logo" src="../assets/mirea-w.png" alt=""><p class="title" id="e" style="opacity:0">Вопрос меняет план урока</p>
+<p class="cap" id="q1">Заявка 80 000 ₽ — обычный маршрут</p><p class="cap" id="q2">Слушатель перебивает</p><p class="cap" id="q2b">Ведущие замолкают и слушают</p><p class="cap r" id="q3">§ 2: любая предоплата — через контролёра</p><p class="cap" id="q4">Нужная тема переехала вперёд</p></div>
+<script src="film.js"></script><script>
+const D=17.5;sky(D);
+const B={request:[85,424,540,331],routeN:[665,459,540,120],routeC0:[665,601,540,119],ask:[880,1063,258,76],question:[85,802,1750,105],
+  prepay:[467,642,121,56],routeC:[665,576,540,120],clause:[1245,350,590,430],theme:[437,989,342,52],chip:[437,950,200,40]};
+const lesW={x:0,y:130,s:.44,ry:10,rx:3},F={x:0,y:0,z:0,s:.5,ry:0,rx:0};
+const les=item("#les",lesW);
+const r={routeN:ring("#les","rn",B.routeN),ask:ring("#les","ra",B.ask,true,10),question:ring("#les","rq",B.question,true,8),
+  prepay:ring("#les","rp",B.prepay,true,8),routeC:ring("#les","rc",B.routeC),clause:ring("#les","rcl",B.clause),theme:ring("#les","rt",B.theme,true,10)};
+tl.fromTo(cam,{z:-140,ry:-4},{z:0,ry:0,duration:2.1,ease:"power2.out"},0);
+fade("#t",0,2.0,.4);fade(".logo",0,2.0,.4);
+// заявка и обычный маршрут
+go(les,F,2.0,1.6);go(cam,atB(les,F,[B.request,B.routeN,B.routeC0],1.65,0,-50),2.0,1.6);
+frame(r.routeN,3.6,1.6);cap("#q1",3.5,1.8);
+// нажатие «Спросить»
+go(cam,atB(les,F,[B.ask],2.1,0,100),5.4,1.2);
+cur("#c1",2250,2050,B.ask,5.8);ping(r.ask,6.85);cap("#q2",5.8,1.5);
+fade("#ask",1,7.0,.3);fade("#c1",0,7.2,.25);
+go(cam,atB(les,F,[B.question],1.3,0,-40),7.2,1.3);frame(r.question,8.0,1.2);cap("#q2b",7.6,1.5);
+// шторка: урок перестроился
+tl.to("#after",{clipPath:"inset(0 0 0% 0)",duration:.6,ease:"power2.inOut"},9.3);
+go(cam,atB(les,F,[B.prepay,B.routeC,B.clause],1.65,0,-40),9.3,1.5);
+frame(r.prepay,10.8,2.1);frame(r.routeC,11.1,1.8);frame(r.clause,11.4,1.5);cap("#q3",11.0,2.0);
+go(cam,atB(les,F,[B.theme,B.chip],2.1,0,-60),13.1,1.2);frame(r.theme,14.1,1.2);cap("#q4",13.9,1.4);
+// общий план и вывод
+go(cam,{x:0,y:0,z:0,rx:0,ry:0},15.4,1.5);go(les,{x:0,y:150,s:.42,ry:-8,rx:2},15.4,1.5);
+fade("#e",1,16.0,.5);fade(".logo",1,16.0,.5);go(cam,{z:50},16.6,0.9,"sine.out");
+done();
+</script></body></html>

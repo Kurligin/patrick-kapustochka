@@ -1,0 +1,20 @@
+@font-face{font-family:Geologica;src:url(../fonts/geologica-cyrillic-wght-normal.woff2) format("woff2");font-weight:100 900;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Geologica;src:url(../fonts/geologica-latin-wght-normal.woff2) format("woff2");font-weight:100 900;unicode-range:U+0000-00FF,U+2000-206F,U+20BD,U+2190-21FF,U+2212}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#061B31}
+#root{position:relative;width:100%;height:100%;overflow:hidden;background:#061B31;font-family:Geologica,sans-serif;color:#fff;-webkit-font-smoothing:antialiased}
+.sky{position:absolute;inset:-60px;background:url(../assets/bg-cover.jpg) center/cover}
+.stage{position:absolute;inset:0;perspective:1800px}
+.world{position:absolute;left:960px;top:540px;width:0;height:0;transform-style:preserve-3d}
+.item{position:absolute;transform-style:preserve-3d}
+.pane{position:absolute;inset:0;border-radius:30px;overflow:hidden;background:#fff;box-shadow:0 0 0 5px #C9D8E7,0 4px 0 11px #2F4F73,0 110px 190px rgba(2,12,24,.6)}
+.pane img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.title{position:absolute;left:96px;top:72px;width:1300px;font-weight:600;font-size:66px;line-height:1.08;letter-spacing:-.025em;text-shadow:0 2px 30px rgba(4,18,34,.6)}
+.logo{position:absolute;right:96px;top:62px;height:88px}
+/* кольца: фиолетовый «Лоции»; .sq — рамка по элементу, без класса — круг */
+.ring{position:absolute;border:9px solid #7B37F2;border-radius:999px;opacity:0;box-shadow:0 0 0 3px rgba(255,255,255,.85),0 0 40px rgba(123,55,242,.45)}
+.ring.sq{border-radius:24px}
+.cur{position:absolute;left:0;top:0;opacity:0;filter:drop-shadow(0 10px 16px rgba(2,12,24,.45))}
+.cap{position:absolute;left:96px;bottom:96px;max-width:1300px;opacity:0;background:#0B2D50;padding:24px 40px 28px;border-radius:24px;border-left:10px solid #7B37F2;box-shadow:0 24px 70px rgba(2,12,24,.5);font-weight:600;font-size:54px;line-height:1.12;letter-spacing:-.02em}
+.cap.r{left:auto;right:96px}
+#trail{position:absolute;overflow:visible}

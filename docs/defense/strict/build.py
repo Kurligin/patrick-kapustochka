@@ -1,18 +1,24 @@
-"""Строгая версия защиты: uv run -q --no-project --with playwright --with pillow python build.py [папка снимков]
+"""Строгая версия защиты:
+uv run -q --no-project --with playwright --with pillow --with python-pptx python build.py [папка снимков]
 
-Содержание и порядок слайдов те же, что в ../build.py; меняется только оформление
-(палитра РТУ МИРЭА и акцент «Лоции», шрифты Geologica и Golos). Фон тёмных слайдов — bg.py.
+Собирает index.html, «Живой разбор.pdf» и «Живой разбор.pptx» (слайды картинками, ролики встроены,
+текст выступления из speech.md в заметках). Палитра РТУ МИРЭА и акцент «Лоции», шрифты Geologica
+и Golos. Фон тёмных слайдов — bg.py, ролики — films/.
 """
 
+import re
 import sys
+from io import BytesIO
 from pathlib import Path
 
 from playwright.sync_api import sync_playwright
+from pptx import Presentation
+from pptx.util import Emu
 
 D = Path(__file__).resolve().parent
 OUT = Path(sys.argv[1]) if len(sys.argv) > 1 else None
 # Логотип партнёра кейса: положить файл сюда, и он появится на титуле рядом с МИРЭА.
-PARTNER_LOGO = D / "assets/loodsen.svg"
+PARTNER_LOGO = D / "assets/loodsen-w.png"
 
 FONT = "".join(
     f"@font-face{{font-family:{family};src:url(fonts/{file}-{script}-wght-normal.woff2) format('woff2');"
@@ -36,6 +42,10 @@ b,strong{font-weight:600}
 h2,h3{font-family:var(--disp);font-weight:600}
 h2{position:relative;font-size:64px;line-height:1.1;letter-spacing:-.025em;width:max-content;max-width:1480px;white-space:nowrap}
 h3{font-size:34px;line-height:1.18;letter-spacing:-.015em}
+.vh{position:absolute;width:1px!important;height:1px;overflow:hidden;clip-path:inset(50%)}
+/* Ролик на весь слайд: заголовок и логотип уже внутри кадра. */
+.film{position:absolute;inset:0;width:1920px;height:1080px;object-fit:cover}
+img.film{display:none}
 .body{position:absolute;inset:218px 96px 76px}
 .body p{text-wrap:pretty}
 svg,img{display:block}
@@ -57,7 +67,7 @@ svg,img{display:block}
 /* Титул: интерфейс урока в двух окнах, как на титуле ОПД. */
 .logos{position:absolute;left:96px;top:72px;display:flex;align-items:center;gap:40px}
 .logos img:first-child{height:124px}
-.logos img+img{height:52px;padding-left:40px;border-left:2px solid #ffffff40}
+.logos img+img{height:44px;box-sizing:content-box;padding:20px 0 20px 40px;border-left:2px solid #ffffff40}
 .cover-title{position:absolute;left:92px;top:262px;font:600 156px/1.0 var(--disp);letter-spacing:-.04em}
 .lead{position:absolute;left:96px;top:608px;width:760px;font-size:40px;font-weight:500;letter-spacing:-.01em;line-height:1.28;text-wrap:balance}
 .credit{position:absolute;left:96px;bottom:84px;color:var(--sky);font-size:25px;line-height:1.55}
@@ -68,7 +78,7 @@ svg,img{display:block}
 .win .bar i{width:9px;height:9px;border-radius:50%;background:#4F6880}
 .win.back{left:120px;top:0;width:820px;transform:rotateY(-14deg) rotateX(4deg);transform-origin:100% 50%;opacity:.9}
 .win.front{left:0;top:250px;width:900px;transform:rotateY(-14deg) rotateX(4deg);transform-origin:100% 50%}
-/* Проблема и переход к макету. */
+/* Проблема типового видеокурса. */
 .player{position:absolute;left:96px;top:248px;width:1110px;border-radius:14px;background:#070e20;overflow:hidden;box-shadow:0 0 0 2px #35587D,0 34px 70px rgba(2,12,24,.5)}
 .player img{width:100%}
 .playbar{display:flex;align-items:center;gap:25px;padding:22px 34px;font-size:25px}
@@ -81,14 +91,6 @@ svg,img{display:block}
 .request b{background:#F1EAFE;color:#5B21C9;border-radius:6px;padding:8px 20px}
 .quote{position:absolute;left:1292px;top:690px;width:540px;font-size:42px;font-weight:500;line-height:1.24;letter-spacing:-.01em}
 .quote span{display:inline-block;color:var(--lilac);margin-bottom:18px;font-size:39px;font-family:var(--disp);font-weight:600}
-iframe{position:absolute;top:0;left:0;width:1440px;height:810px;border:0;transform:scale(calc(4 / 3));transform-origin:0 0}
-/* Управление макетом занимает свободную середину его шапки. */
-.live{background:#0a0e19}
-.demo-nav,.still b{position:absolute;top:13px;left:50%;transform:translateX(-50%);border-radius:8px;display:flex;align-items:center;gap:20px;padding:8px 18px;font-size:23px;background:var(--navy);border:1px solid #2F74B980;color:var(--wash);font-weight:500;white-space:nowrap}
-.demo-nav button{background:none;border:0;color:white;cursor:pointer;font:inherit;padding:8px}
-.demo-nav button:hover,.demo-nav button:focus-visible{color:var(--lilac);text-decoration:underline}
-.still{display:none}
-.still b{top:21px}
 /* Исследования и сравнение */
 .facts{display:grid;height:100%;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:0 76px}
 .fact{display:grid;grid-template-columns:275px 1fr;align-items:center;gap:42px}
@@ -187,10 +189,20 @@ S.append("""<!--dk--><img class="bg" src="assets/bg-dark.jpg" alt=""><h2>Про�
 <div class="request"><p class="g">Моя заявка</p><strong>80 000 ₽</strong><div>Предоплата <b>10 %</b></div></div>
 <p class="quote"><span>«А мою куда отправлять?»</span><br>Спросить некого,<br>видео идёт дальше</p>""")
 
-S.append("""<!--live--><iframe src="../../design/live/index.html" title="Макет урока"></iframe>
-<nav class="demo-nav" aria-label="Управление показом">
-<button data-step="-1">← Назад</button><span>Макет · без микрофона</span><button data-step="1">Далее →</button>
-</nav>""")
+
+
+def film(name, title):
+    # В печати и PPTX вместо ролика — постер (кадр кульминации).
+    S.append(
+        f'<!--film--><h2 class="vh">{title}</h2>'
+        f'<video class="film" src="assets/{name}.mp4" poster="assets/{name}.jpg" muted playsinline preload="auto"></video>'
+        f'<img class="film" src="assets/{name}.jpg" alt="{title}">'
+    )
+
+
+film("f1", "Регламент стал уроком")
+film("f2", "Перебил — урок перестроился")
+film("f3", "Ответа нет — курс дополнился")
 
 
 def dots(n, color):
@@ -472,9 +484,8 @@ CSS += """
 @media print{html,body{height:auto;overflow:visible;background:white}
 section,section.on{display:block;position:relative;transform:none!important;break-after:page;break-inside:avoid}
 section:last-of-type{break-after:auto}
-section.live{display:none}
-.still{display:block;position:relative;width:1920px;height:1080px;break-after:page;break-inside:avoid}
-.still img{width:100%;height:100%}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+video.film{display:none}
+img.film{display:block}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
 """
 
 
@@ -512,7 +523,7 @@ light(
         300,
         410,
         "Два прототипа",
-        "Урок со сценами, кабинет автора и настройки. Объединение — в плане",
+        "Урок со сценами, кабинет автора и настройки",
     )
     + at(
         416,
@@ -557,6 +568,39 @@ light(
     + legend(1424, 654),
 )
 
+
+# Встраивание в продукты «Лоции»: предложение, названия продуктов только текстом.
+CSS += """
+.contour{position:absolute;inset:0;border:2px solid var(--line);border-radius:24px}
+.contour-head{position:absolute;left:40px;top:30px;display:flex;align-items:center;gap:26px;font-size:26px;color:var(--muted)}
+.contour-head img{height:40px;padding-right:26px;border-right:2px solid var(--line)}
+.node.accent{background:var(--violet);border-color:var(--violet);color:white}
+.node.accent p+p{color:#EFE6FE}
+"""
+light(
+    "Как встраивается в&nbsp;продукты «Лоции»",
+    '<div class="contour"></div><svg width="1728" height="786">'
+    + ar
+    + "".join(ln(d) for d in ("M482 420H650", "M1076 420H1244", "M864 318V204H270V316"))
+    + ln("M864 523V597", 'marker-start="url(#MM)"')
+    + "</svg>"
+    + at(
+        40,
+        30,
+        1000,
+        '<div class="contour-head"><img src="assets/loodsen-n.png" alt="Лоция">'
+        "<span>Закрытый контур компании, как в LooC</span></div>",
+    )
+    + ab(60, 320, 420, 200, "ИТого", "База знаний компании", 0, "#fff")
+    + '<div class="node accent" style="left:654px;top:320px;width:420px;height:200px">'
+    "<p>Живой разбор</p><p>Делает из статей уроки с&nbsp;ведущими</p></div>"
+    + ab(1248, 320, 420, 200, "LINK", "Корпоративный портал, раздел онбординга", 0, "#fff")
+    + ab(654, 600, 420, 150, "«Строка»", "ИИ-платформа: языковые и&nbsp;речевые модели", 0, "#fff")
+    + at(482, 372, 168, "статьи", "text-align:center;font-size:24px;color:var(--muted)")
+    + at(1078, 372, 166, "урок", "text-align:center;font-size:24px;color:var(--muted)")
+    + at(890, 540, 300, "модели", "font-size:24px;color:var(--muted)")
+    + at(270, 158, 594, "ответы автора на вопросы слушателей → новые статьи", "text-align:center;font-size:24px;color:var(--muted);white-space:nowrap;display:flex;justify-content:center"),
+)
 
 def R(n, g=26):
     return [(210 + k * ((1490 + g) / n), (1490 + g) / n - g) for k in range(n)]
@@ -705,7 +749,7 @@ done = [
 ]
 left = [
     "Голосовой диалог без кнопки",
-    "Смена условия на экране, пока в макете",
+    "Смена условия на экране",
     "Вход и три роли",
     "Лимит расходов на человека",
     "Гибридный поиск и реранкер",
@@ -798,14 +842,8 @@ S = [x.replace('"MM"', f'"m{i}"').replace("#MM)", f"#m{i})") for i, x in enumera
 
 
 def section(index, content):
-    if content.startswith("<!--live"):
-        return (
-            f'<section class="live">{content}</section>'
-            '<div class="still"><img src="../img/live-a.jpg" alt="Обычный маршрут">'
-            "<b>Макет · до вопроса</b></div>"
-            '<div class="still"><img src="../img/live-b.jpg" alt="Маршрут через контролёра">'
-            "<b>Макет · после вопроса</b></div>"
-        )
+    if content.startswith("<!--film"):
+        return f'<section class="dk">{content}</section>'
     dark = content.startswith("<!--dk")
     page = "" if index == 1 else f'<span class="pg">{index}</span>'
     mark = "" if index == 1 else f'<img class="mark" src="assets/mirea-{"w" if dark else "n"}.png" alt="РТУ МИРЭА">'
@@ -820,41 +858,27 @@ let index = 0;
 function g(delta) {
   const previous = slides[index];
   index = Math.min(slides.length-1, Math.max(0, index+delta));
-  if (previous !== slides[index]) {
-    previous.querySelector('iframe')?.contentWindow.postMessage('deck:reset', '*');
-  }
   const k = Math.min(innerWidth / 1920, innerHeight / 1080);
   slides.forEach((s,j) => {
     s.classList.toggle('on', j===index);
     s.style.transform = `translate(${(innerWidth-1920*k)/2}px,${(innerHeight-1080*k)/2}px) scale(${k})`;
   });
+  // Ролик всегда с начала при входе на слайд и на паузе после ухода: так он совпадает с речью.
+  if (previous !== slides[index]) {
+    previous.querySelectorAll('video').forEach(v => v.pause());
+    slides[index].querySelectorAll('video').forEach(v => { v.currentTime = 0; v.play().catch(() => {}); });
+  }
   history.replaceState(null, '', '#' + (index+1));
-  const demo = slides[index].querySelector('iframe');
-  if (demo) requestAnimationFrame(() => { if (demo.closest('.on')) demo.focus() });
-  else window.focus();
 }
 function fromHash() { const n = Number.parseInt(location.hash.slice(1),10) || 1; g(n-1-index) }
-addEventListener('message', e => {
-  const frame = slides[index].querySelector('iframe');
-  if (!frame || e.source !== frame.contentWindow) return;
-  if (e.data === 'deck:1' || e.data === 'deck:-1') g(Number(e.data.slice(5)));
-});
 addEventListener('keydown', e => {
   if(e.ctrlKey || e.metaKey || e.altKey || e.repeat) return;
-  const demo = slides[index].querySelector('iframe');
-  if (e.key === ' ' && demo) {
-    e.preventDefault(); demo.focus(); demo.contentWindow.postMessage('deck:space','*'); return;
-  }
   const delta = {ArrowRight:1,PageDown:1,' ':1,ArrowLeft:-1,PageUp:-1}[e.key];
   if (delta) { e.preventDefault(); g(delta); }
 });
 addEventListener('resize', () => g(0));
 addEventListener('hashchange', fromHash);
-addEventListener('click', e => {
-  const button = e.target.closest('[data-step]');
-  if (button) g(Number(button.dataset.step));
-  else if (!slides[index].classList.contains('live') && !window.getSelection().toString()) g(1);
-});
+addEventListener('click', () => { if (!window.getSelection().toString()) g(1); });
 fromHash();
 """
 )
@@ -882,11 +906,45 @@ CHECK = """() => {
 }"""
 
 
+def notes():
+    """Тексты слайдов из speech.md: по блоку на слайд, по порядку."""
+    text = (D / "speech.md").read_text(encoding="utf-8").split("\n## ")[0]
+    found = re.findall(r"\*\*Слайд (\d+)\..*?\*\* · \d+:\d\d\n\n(.*?)(?=\n---|\Z)", text, re.DOTALL)
+    if [int(n) for n, _ in found] != list(range(1, len(S) + 1)):
+        raise ValueError(f"speech.md: {len(found)} блоков на {len(S)} слайдов")
+    return [x.strip() for _, x in found]
+
+
+def pptx(shots):
+    deck = Presentation()
+    deck.slide_width, deck.slide_height = W, H = Emu(12192000), Emu(6858000)
+    for shot, content, say in zip(shots, S, notes(), strict=True):
+        slide = deck.slides.add_slide(deck.slide_layouts[6])
+        if movie := re.search(r'src="assets/(f\d)\.mp4"', content):
+            name = movie[1]
+            slide.shapes.add_movie(
+                str(D / f"assets/{name}.mp4"),
+                0,
+                0,
+                W,
+                H,
+                poster_frame_image=str(D / f"assets/{name}.jpg"),
+                mime_type="video/mp4",
+            )
+        else:
+            slide.shapes.add_picture(BytesIO(shot), 0, 0, W, H)
+        slide.notes_slide.notes_text_frame.text = say
+    out = BytesIO()
+    deck.save(out)
+    return out.getvalue()
+
+
 def render():
     index = D / "index.html"
     # Проверяем ещё не записанную версию, не оставляя битые файлы при сбое.
     if OUT:
         OUT.mkdir(exist_ok=True, parents=True)
+    shots = []
     with sync_playwright() as pw:
         # Системный Chrome подходит и без загрузки отдельного Chromium.
         options = {} if Path(pw.chromium.executable_path).exists() else {"channel": "chrome"}
@@ -905,10 +963,10 @@ def render():
             page.evaluate("(i) => g(i-index)", i)
             if bad := page.evaluate(CHECK):
                 raise ValueError(f"Слайд {i + 1}: не помещается {bad}")
+            shots.append(page.screenshot(type="jpeg", quality=92))
             if OUT:
-                if i == 2:
-                    page.wait_for_timeout(350)
                 page.screenshot(path=OUT / f"n{i + 1}.png")
+        page.evaluate("g(-index)")
         page.emulate_media(media="print")
         page.evaluate("Promise.all([...document.images].map(img=>img.decode()))")
         page.evaluate("document.fonts.ready")
@@ -916,8 +974,10 @@ def render():
         browser.close()
     if errors:
         raise ValueError(errors)
+    deck = pptx(shots)
     index.write_text(HTML, encoding="utf-8")
     (D / "Живой разбор.pdf").write_bytes(pdf)
+    (D / "Живой разбор.pptx").write_bytes(deck)
 
 
 if __name__ == "__main__":
