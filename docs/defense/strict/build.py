@@ -442,28 +442,41 @@ CSS += """
 .local{position:absolute;bottom:0;left:0;right:0;display:grid;grid-template-columns:224px repeat(4,1fr);gap:30px;align-items:center;background:#F4EEFE;padding:28px 32px;border-radius:10px;font-size:25px}
 .local h3{font-size:28px;color:var(--violet)}
 .local b{line-height:1.6}
-/* Финал: план, пилот, риски и стенд на тёмном фоне. */
-.dk .symbol{color:var(--sky)}
-.dk .body h3{font-size:32px}
-.weeks{position:absolute;left:0;right:470px;top:0;display:flex;gap:28px}
-.weeks>div{border-top:6px solid var(--lilac);padding-top:18px}
+/* План на семестр и пилот. */
+.weeks{display:flex;gap:28px}
+.weeks>div{border-top:6px solid var(--sky);padding-top:16px}
 .weeks>div:last-child{border-color:var(--violet)}
-.weeks b{font:600 28px var(--disp);color:var(--lilac)}
-.weeks h3{margin-top:8px;font-size:38px}
-.crew{position:absolute;left:0;right:470px;top:214px;padding-top:28px;border-top:2px solid #ffffff30}
-.crew>div{display:flex;justify-content:space-between;margin-top:22px}
-.crew b{display:flex;align-items:center;gap:12px;font-size:28px;white-space:nowrap}
-.trial{position:absolute;left:0;width:600px;top:438px;padding-top:28px;border-top:2px solid #ffffff30}
-.groups{display:flex;gap:12px;margin-top:22px}
-.groups span{border:2px solid var(--sky);border-radius:8px;padding:10px 18px;font-size:27px;font-weight:500;white-space:nowrap}
-.groups .ours{background:var(--violet);border-color:var(--violet)}
-.threat{position:absolute;left:660px;right:470px;top:438px;padding-top:28px;border-top:2px solid #ffffff30}
-.threat p{font-size:28px;margin-top:18px}
-.threat p span{color:var(--sky)}
-.qr{position:absolute;right:0;top:0;width:420px;background:white;border-radius:20px;padding:40px 40px 34px;color:var(--navy);text-align:center}
-.qr svg{width:340px;height:340px}
-.qr p{font:600 32px var(--disp);margin-top:24px}
-.qr span{display:block;font-size:22px;margin-top:4px;color:var(--muted)}
+.weeks b{font:600 26px var(--disp);color:var(--blue)}
+.weeks>div:last-child b{color:var(--violet)}
+.weeks h3{margin-top:6px;font-size:36px}
+.crew{display:flex;align-items:center;justify-content:space-between;margin-top:34px;padding-top:26px;border-top:2px solid var(--line)}
+.crew h3{font-size:30px}
+.crew b{display:flex;align-items:center;gap:12px;font-size:28px;font-weight:500;white-space:nowrap}
+.trial{position:absolute;left:0;right:0;bottom:0;height:484px;border-radius:16px;background:var(--wash);padding:42px 44px}
+.trial>h3{font-size:38px}
+.steps{display:grid;grid-template-columns:1fr 56px 1fr 56px 1fr;align-items:center;margin-top:36px}
+.steps>svg{justify-self:center;color:var(--blue)}
+.step{align-self:start}
+.step>p{font:600 28px var(--disp);color:var(--blue);margin-bottom:20px}
+.grp{display:flex;justify-content:space-between;align-items:center;background:white;border:2px solid var(--line);border-radius:10px;padding:12px 22px;font-size:29px;font-weight:600}
+.grp+.grp{margin-top:14px}
+.grp span{font-size:23px;font-weight:400;color:var(--muted)}
+.grp.ours{background:var(--violet);border-color:var(--violet);color:white}
+.grp.ours span{color:#E6DAFD}
+.task{background:white;border-radius:10px;border-top:6px solid var(--blue);padding:22px 26px;font-size:32px;font-weight:600}
+.when{position:relative;display:flex;justify-content:space-between;margin-top:34px}
+.when:before{content:'';position:absolute;left:14px;right:14px;top:12px;height:4px;background:var(--blue)}
+.when div{position:relative;display:flex;flex-direction:column;align-items:flex-start;font-size:27px;font-weight:500}
+.when div:last-child{align-items:flex-end}
+.when i{width:28px;height:28px;border-radius:50%;background:var(--blue);border:5px solid var(--wash);box-sizing:content-box;margin:-5px -5px 8px}
+.score b{display:block;font:600 58px/1.12 var(--disp);letter-spacing:-.03em;color:var(--violet)}
+.score b+p{font:400 30px/1.3 Golos,Arial,sans-serif;color:var(--ink);margin:14px 0 0}
+/* Финал: стенд и QR на тёмном фоне, логотипы как на титуле. */
+.end-lead{position:absolute;left:96px;top:608px;width:780px;font-size:40px;font-weight:500;letter-spacing:-.01em;line-height:1.28;text-wrap:balance}
+.qr{position:absolute;left:1130px;top:150px;width:694px;background:white;border-radius:24px;padding:56px 0 44px;color:var(--navy);text-align:center}
+.qr svg{width:540px;height:540px;margin:0 auto}
+.qr p{font:600 44px var(--disp);letter-spacing:-.015em;margin-top:34px}
+.qr span{display:block;font-size:32px;margin-top:6px;color:var(--muted)}
 @media screen and (prefers-reduced-motion:no-preference){section.on .body,section.on .player,section.on .scene{animation:appear .24s ease-out}
 @keyframes appear{from{opacity:0;transform:translateY(12px)}}
 }
@@ -803,25 +816,34 @@ weeks = [
     (5, "10–14", "Пилот"),
 ]
 team = [("Сервер", "server"), ("ИИ и поиск", "search"), ("Интерфейс", "screen"), ("Речь", "audio"), ("Методика", "book")]
-risk = [
-    ("ИИ ошибётся", "покажем источник"),
-    ("Автор молчит", "сначала частые вопросы"),
-    ("Ответ долгий", "урок озвучен заранее"),
-]
+groups = [("Запись", ""), ("Текст и чат", ""), ("Живой разбор", " ours")]
+step_arrow = '<svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg>'
+light(
+    "План на семестр и&nbsp;пилот",
+    '<div class="weeks">'
+    + "".join(f'<div style="flex:{w}"><b>Недели {n}</b><h3>{t}</h3></div>' for w, n, t in weeks)
+    + '</div><div class="crew"><h3>Команда из 5 человек</h3>'
+    + "".join(f"<b>{icon(pic, 36)}{a}</b>" for a, pic in team)
+    + '</div><div class="trial"><h3>Пилот: учит ли «Живой разбор» лучше записи и&nbsp;чата?</h3><div class="steps">'
+    + '<div class="step"><p>1. Учат один регламент</p>'
+    + "".join(f'<div class="grp{c}">{g}<span>15–20 сотрудников</span></div>' for g, c in groups)
+    + f"</div>{step_arrow}"
+    + '<div class="step"><p>2. Решают новую заявку</p><div class="task">Без подсказок</div>'
+    + '<div class="when"><div><i></i>Сразу</div><div><i></i>Через неделю</div></div></div>'
+    + step_arrow
+    + '<div class="step score"><p>3. Сравниваем группы</p><b>Доля верных решений</b><p>со ссылкой на пункт регламента</p></div>'
+    + "</div></div>",
+)
+
 STAND = "https://ledokol.kurligin.ru"
 qr = segno.make(STAND, error="m").svg_inline(dark="#0B2D50", scale=1, border=0, omitsize=True)
 S.append(
-    '<!--dk--><img class="bg" src="assets/bg-dark.jpg" alt=""><h2>План работ, пилот и&nbsp;риски</h2><div class="body">'
-    + '<div class="weeks">'
-    + "".join(f'<div style="flex:{w}"><b>Недели {n}</b><h3>{t}</h3></div>' for w, n, t in weeks)
-    + '</div><div class="crew"><h3>Команда из 5 человек</h3><div>'
-    + "".join(f"<b>{icon(pic, 36)}{a}</b>" for a, pic in team)
-    + '</div></div><div class="trial"><h3>Пилот: 3 группы по 15–20 человек</h3><div class="groups">'
-    + "".join(f"<span{c}>{g}</span>" for g, c in (("Запись", ""), ("Текст и чат", ""), ("Живой разбор", ' class="ours"')))
-    + '</div></div><div class="threat"><h3>Главные риски</h3>'
-    + "".join(f"<p><b>{a}</b> <span>→ {b}</span></p>" for a, b in risk)
-    + "</div>"
-    + f'<div class="qr">{qr}<p>Работающий стенд</p><span>{STAND.removeprefix("https://")}</span></div></div>'
+    f"""<!--dk--><img class="bg" src="assets/bg-cover.jpg" alt="">
+<div class="logos"><img src="assets/mirea-w.png" alt="РТУ МИРЭА">{partner}</div>
+<h2 class="cover-title">Живой<br>разбор</h2>
+<p class="end-lead">Можно перебить ведущих и&nbsp;разобрать свою рабочую ситуацию</p>
+<div class="qr">{qr}<p>Работающий стенд</p><span>{STAND.removeprefix("https://")}</span></div>
+"""
 )
 
 # Изолируем id маркеров разных схем в одном документе.
@@ -832,8 +854,10 @@ def section(index, content):
     if content.startswith("<!--film"):
         return f'<section class="dk">{content}</section>'
     dark = content.startswith("<!--dk")
-    page = "" if index == 1 else f'<span class="pg">{index}</span>'
-    mark = "" if index == 1 else f'<img class="mark" src="assets/mirea-{"w" if dark else "n"}.png" alt="РТУ МИРЭА">'
+    # Титул и финал несут логотипы сами: без номера и знака в углу.
+    bare = '<div class="logos">' in content
+    page = "" if bare else f'<span class="pg">{index}</span>'
+    mark = "" if bare else f'<img class="mark" src="assets/mirea-{"w" if dark else "n"}.png" alt="РТУ МИРЭА">'
     return f'<section class="{"dk" if dark else ""}">{content}{mark}{page}</section>'
 
 
