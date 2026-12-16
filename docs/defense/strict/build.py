@@ -406,9 +406,6 @@ CSS += """
 .node p:first-child,.bx b{font-size:30px;font-weight:600;letter-spacing:-.01em}
 .node p+p,.bx span{font-size:25px;margin-top:8px;line-height:1.24;color:var(--muted)}
 .node.white{background:white}
-.node.primary{background:var(--navy);color:white;border-color:var(--navy);padding:0 28px}
-.node.primary p:first-child{font:600 40px var(--disp);letter-spacing:-.02em}
-.node.primary p+p{color:var(--wash);font-size:28px}
 .plan{background:white;border:2px dashed var(--plan)}
 .plan p:first-child,.plan b{color:var(--muted)}
 .bx b{font-size:27px}
@@ -493,69 +490,82 @@ def legend(x, y):
     )
 
 
-def ab(x, y, w, h, t, d, plan=0, bg=None, big=0):
-    kind = "plan" if plan else "primary" if big else "white" if bg == "#fff" else ""
+def ab(x, y, w, h, t, d, plan=0, bg=None):
+    kind = "plan" if plan else "white" if bg == "#fff" else ""
     return f'<div class="node {kind}" style="left:{x}px;top:{y}px;width:{w}px;height:{h}px"><p>{t}</p><p>{d}</p></div>'
 
 
+# Архитектура: рамки — группы, на стрелках протоколы, фиолетовым — ядро продукта.
+CSS += """
+.frame{position:absolute;border:2px solid var(--line);border-radius:20px}
+.frame>span{position:absolute;left:26px;top:-25px;padding:0 12px;background:white;font:600 34px/46px var(--disp);letter-spacing:-.015em;white-space:nowrap}
+.col{position:absolute;font:600 34px/46px var(--disp);letter-spacing:-.015em}
+.wire{position:absolute;font-size:24px;font-weight:600;color:var(--muted);white-space:nowrap;text-align:center}
+.node.big p:first-child{font:600 40px var(--disp);letter-spacing:-.02em}
+.node.big p+p{font-size:28px}
+.soon{display:inline-block;font-style:normal;font-size:22px;line-height:1.3;border:2px dashed var(--plan);border-radius:6px;padding:0 10px;margin-top:6px}
+"""
+
+
+def frame(x, y, w, h, label):
+    return f'<div class="frame" style="left:{x}px;top:{y}px;width:{w}px;height:{h}px"><span>{label}</span></div>'
+
+
+def wire(cx, y, text):
+    return f'<div class="wire" style="left:{cx - 100}px;top:{y}px;width:200px">{text}</div>'
+
+
+def soon(name):
+    return f'<br><i class="soon">{name} за семестр</i>'
+
+
+FT, FB = 24, 716  # верх и низ рамок
+BW, SX, SW, MX, MW = 280, 380, 800, 1340, 388  # браузер, рамки сервера и моделей
+IX, IW = SX + 32, SW - 64  # ряд блоков сервера
+MOD = (IW - 40) // 3  # модуль сервера: три в ряд с шагом 20
+MID = 80 + 208 + 93  # середина среднего блока моделей
+BX = (BW + SX) // 2  # подписи стрелок — в зазоре до рамки сервера
 light(
     "Архитектура решения",
-    '<div class="ab" style="left:380px;top:0;width:880px;height:540px;border-radius:30px;background:var(--wash)"></div><svg width="1700" height="720">'
+    frame(SX, FT, SW, FB - FT, 'Сервер <span class="g">&nbsp;Python, FastAPI</span>')
+    + frame(MX, FT, MW, FB - FT, "Сменные модели")
+    + '<div class="col" style="left:0;top:2px">Браузер</div>'
+    + '<svg width="1728" height="786">'
     + ar
-    + "".join(
-        ln(d, 'marker-start="url(#MM)"') for d in ("M312 290H368", "M1272 290H1328", "M820 552V596")
-    )
+    + ln(f"M{BW + 4} 150H{IX - 4}")
+    + ln(f"M{BW + 4} 214H{IX - 4}", 'stroke-dasharray="8 7"')
+    + ln(f"M{BW + 4} 384H{IX - 4}")
+    + ln(f"M{SX + SW + 4} {MID}H{MX - 4}")
+    + ln(f"M{IX + MOD // 2} 474V544")
     + "</svg>"
-    + at(0, 14, 300, '<h3 style="font-size:34px">Браузер</h3>')
-    + ab(
-        0,
-        74,
-        300,
-        410,
-        "Два прототипа",
-        "Урок со сценами, кабинет автора и настройки",
-    )
-    + at(
-        416,
-        14,
-        800,
-        '<h3 style="font-size:34px">Сервер <span class="g" style="font-weight:600">&nbsp;Python, FastAPI · Pipecat за семестр</span></h3>',
-    )
-    + ab(
-        416,
-        74,
-        808,
-        180,
-        "Режиссёр урока",
-        "Помнит план и место слушателя, решает, что будет после вопроса",
-        0,
-        "#2457e0",
-        1,
-    )
-    + ab(416, 276, 256, 208, "Подготовка", "Общий сценарий и озвучка урока", 0, "#fff")
-    + ab(692, 276, 256, 208, "RAG", "Поиск по словам и проверка цитат", 0, "#fff")
-    + ab(968, 276, 256, 208, "Контроль", "Вход, роли, лимит расходов", 1)
-    + at(1340, 14, 360, '<h3 style="font-size:34px">Сменные модели</h3>')
+    + wire(BX, 104, "HTTP")
+    + wire(BX, 222, "Pipecat")
+    + wire(BX, 338, "HTTP")
+    + wire((SX + SW + MX) // 2, MID - 80, "API или<br>локально")
+    + f'<div class="wire" style="left:{IX + MOD // 2 + 18}px;top:492px;text-align:left">SQL, файлы</div>'
+    + ab(0, 80, BW, 190, "Урок", "Сцены и вопросы ведущим")
+    + ab(0, 298, BW, 172, "Кабинет автора", "Документ, проверка, публикация")
+    + f'<div class="node accent big" style="left:{IX}px;top:80px;width:{IW}px;height:190px;padding:0 28px">'
+    "<p>Режиссёр урока</p><p>Помнит план и место слушателя, решает, что после вопроса</p></div>"
     + "".join(
-        ab(1340, 74 + 140 * k, 360, 130, t, d)
+        ab(IX + k * (MOD + 20), 298, MOD, 172, t, d, k == 2, "#fff")
+        for k, (t, d) in enumerate(
+            [("Подготовка", "Сценарий и озвучка"), ("RAG", "Поиск и сверка цитат"), ("Контроль", "Вход, роли, лимит расходов")]
+        )
+    )
+    + ab(IX, 548, 2 * MOD + 20, 136, "SQLite и файлы", "Курсы, занятия, озвучка", 0, "#fff")
+    + ab(IX + 2 * (MOD + 20), 548, MOD, 136, "PostgreSQL", "Вместо SQLite", 1)
+    + "".join(
+        ab(MX + 24, 80 + k * 208, MW - 48, 186, t, d, 0, "#fff")
         for k, (t, d) in enumerate(
             [
-                ("Языковая", "Qwen, GPT по API · YandexGPT за семестр"),
+                ("Языковая", "Qwen, GPT по API" + soon("YandexGPT")),
                 ("Распознавание", "GigaAM, Whisper"),
-                ("Голоса", "Silero, Piper, ElevenLabs · SpeechKit за семестр"),
+                ("Голоса", "Silero, Piper, ElevenLabs" + soon("SpeechKit")),
             ]
         )
     )
-    + ab(
-        380,
-        608,
-        880,
-        136,
-        "PostgreSQL и файловое хранилище",
-        "Курсы, прогресс, поисковый индекс, озвучка",
-        1,
-    )
-    + legend(1424, 654),
+    + legend(24, 572),
 )
 
 
